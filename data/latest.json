@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T02:45:42.168Z",
+  "generated_at": "2026-11-30T03:04:06.811Z",
   "stale_sections": [],
   "market": {
     "stocks": [
@@ -62,70 +62,70 @@
       {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "price": 59232,
-        "change_pct": -1.24635
+        "price": 60433,
+        "change_pct": 1.80492
       },
       {
         "symbol": "ETH",
         "name": "Ethereum",
-        "price": 1641.18,
-        "change_pct": -1.32383
-      },
-      {
-        "symbol": "FIGR_HELOC",
-        "name": "Figure Heloc",
-        "price": 1.062,
-        "change_pct": 5.69356
-      },
-      {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 423.93,
-        "change_pct": 2.78598
-      },
-      {
-        "symbol": "LEO",
-        "name": "LEO Token",
-        "price": 9.14,
-        "change_pct": 0.92712
-      },
-      {
-        "symbol": "USDT",
-        "name": "Tether",
-        "price": 0.999372,
-        "change_pct": 0.00626
-      },
-      {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "price": 723.55,
-        "change_pct": -4.27213
+        "price": 1672.04,
+        "change_pct": 1.55395
       },
       {
         "symbol": "HYPE",
         "name": "Hyperliquid",
-        "price": 62.45,
-        "change_pct": -2.95884
+        "price": 66.23,
+        "change_pct": 5.44521
       },
       {
-        "symbol": "LINK",
-        "name": "Chainlink",
-        "price": 9.06,
-        "change_pct": -2.85243
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "price": 768.78,
+        "change_pct": 4.89258
+      },
+      {
+        "symbol": "DOGE",
+        "name": "Dogecoin",
+        "price": 0.057734,
+        "change_pct": 2.18193
+      },
+      {
+        "symbol": "WBT",
+        "name": "WhiteBIT Coin",
+        "price": 60.9,
+        "change_pct": 1.97176
+      },
+      {
+        "symbol": "XMR",
+        "name": "Monero",
+        "price": 411.88,
+        "change_pct": -3.24062
+      },
+      {
+        "symbol": "FIGR_HELOC",
+        "name": "Figure Heloc",
+        "price": 1.056,
+        "change_pct": -0.64463
       },
       {
         "symbol": "XLM",
         "name": "Stellar",
-        "price": 0.122946,
-        "change_pct": -2.77292
+        "price": 0.122368,
+        "change_pct": -0.57565
+      },
+      {
+        "symbol": "TRX",
+        "name": "TRON",
+        "price": 0.297945,
+        "change_pct": -0.46677
       }
     ]
   },
   "insight": {
     "paragraphs_ko": [
-      "오늘 미국 주식시장은 기술주를 중심으로 혼조세를 보였다. S&P 500 ETF(SPY)는 1.62% 상승하며 완만한 상승세를 유지했으나, 나스닥100 ETF(QQQ)는 2.69% 오르며 상대적으로 강한 모습을 나타냈다. 이는 AI 수요 확대에 따른 기술주 선호 심리가 지속되고 있음을 시사한다.",
-      "테슬라(TSLA)가 5.22%의 큰 낙폭을 기록했으며, 아마존(AMZN)과 메타(META)도 각각 3.96%, 3.13% 상승하며 엇갈린 움직임을 보였다. 테슬라의 하락은 전기차 시장 경쟁 심화와 거시경제 불확실성에 대한 우려로 해석되는 반면, 아마존과 메타는 AI 투자 확대와 클라우드·광고 사업 성장 기대감이 지지했을 것으로 보인다.",
-      "암호화폐 시장은 전반적으로 약세를 보였다. 비트코인(BTC)과 이더리움(ETH)이 각각 1.25%, 1.32% 하락한 것은 글로벌 인플레이션 우려와 ECB의 추가 금리 인상 가능성이 위험자산 회피 심리를 자극했기 때문으로 보인다. 특히 프라이버시 코인인 모네로(XMR)가 2.79% 상승한 반면 지캐시(ZEC)가 4.27% 하락한 것은 규제 리스크에 대한 시장의 엇갈린 평가를 반영하는 것으로 해석된다. 본 내용은 투자 조언이 아닙니다."
+      "오늘 미국 주식시장은 기술주 중심으로 혼조세를 보였다. S&P 500과 나스닥100 ETF가 각각 1.6%, 2.7% 상승하며 완만한 상승세를 유지했으나, 개별 종목별로는 뚜렷한 쏠림 현상이 나타났다. 에너지·인프라 관련 뉴스와 AI 산업 재편 우려가 시장 심리에 영향을 미친 것으로 해석된다.",
+      "테슬라와 아마존이 각각 5.2%, 3.9% 급등하며 강세를 주도했다. 테슬라의 경우 전기차 시장 회복 기대와 에너지 인프라 투자 확대 전망이 긍정적으로 작용한 것으로 보이며, 아마존은 클라우드·AI 사업 성장성이 재평가되면서 상승 압력을 받은 것으로 해석된다. 메타도 3.1% 상승하며 AI 투자 수익성에 대한 낙관론을 반영했다.",
+      "소프트웨어 대형사 SAP의 대규모 구조조정 뉴스는 AI 시대 소프트웨어 산업의 고용 구조 변화를 시사하며, 이는 전통 소프트웨어 기업들의 실적 불확실성을 높일 수 있다. 한편 프라이버시 코인인 모네로(XMR)가 3.2% 하락한 것은 규제 강화 우려와 암호화폐 시장의 리스크 회피 심리가 작용한 것으로 보이며, 이는 글로벌 인플레이션 우려와 맞물려 있다. 본 내용은 투자 조언이 아닙니다."
     ],
     "movers": [
       {
@@ -134,7 +134,7 @@
         "price": 400,
         "change_pct": 5.2244,
         "type": "stock",
-        "reason_ko": "전기차 경쟁 심화, 거시경제 불확실성"
+        "reason_ko": "에너지 인프라 투자 기대감"
       },
       {
         "symbol": "AMZN",
@@ -142,7 +142,7 @@
         "price": 254.12,
         "change_pct": 3.9643,
         "type": "stock",
-        "reason_ko": "AI 투자 확대, 클라우드 사업 성장"
+        "reason_ko": "클라우드·AI 사업 성장성 재평가"
       },
       {
         "symbol": "META",
@@ -150,37 +150,51 @@
         "price": 628.96,
         "change_pct": 3.1268,
         "type": "stock",
-        "reason_ko": "AI 기술 투자, 광고 사업 회복"
+        "reason_ko": "AI 투자 수익성 낙관론"
       },
       {
-        "symbol": "BTC",
-        "name": "Bitcoin",
-        "price": 59232,
-        "change_pct": -1.24635,
+        "symbol": "XMR",
+        "name": "Monero",
+        "price": 411.88,
+        "change_pct": -3.24062,
         "type": "crypto",
-        "reason_ko": "인플레이션 우려, 금리 인상 리스크"
-      },
-      {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "price": 723.55,
-        "change_pct": -4.27213,
-        "type": "crypto",
-        "reason_ko": "규제 리스크 심화"
+        "reason_ko": "규제 강화 우려 및 리스크 회피"
       }
     ]
   },
   "news": [
+    {
+      "headline": "COMMENTARY: OPEC+ fails to agree on how to handle an oil market that doesn't exist - Reuters",
+      "summary": "COMMENTARY: OPEC+ fails to agree on how to handle an oil market that doesn't exist  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMFRZSGEyS00tRF9OcEhxMlJnM3p0WUJudnRPM2NteExfTDd5ZnU4cjg5RDM4UGZKVE5vTzR3RlJiMnZhTkZwaDNlbFRPdW1JS25KdWxvN0k3WDlZOXl4emRYR3J3QnVLdzMzNW8wM3lzOHJra0NLdnpRdEtTaWduRi1ucXV3OEF0SFpIZU9rYVNycW42MTZNQlhJWWN0VG5JNEZmUTJody03WFBPSFlPX2hyeW0zYWhnaEpDQUM1Y044Y1J5eXY0?oc=5",
+      "published_at": "2026-11-29T23:27:00.000Z",
+      "headline_ko": "OPEC+ 석유시장 대응 방안 합의 실패",
+      "summary_ko": "OPEC+가 현재의 석유시장 상황에 대응하는 방법을 두고 합의하지 못했다.",
+      "detail_ko": "OPEC+는 석유 공급 조정과 가격 안정화를 위한 협력 체계를 유지해왔으나, 최근 시장 변화에 대한 회원국 간 이해관계 차이가 심화되고 있다. 특히 미국의 셰일오일 생산 증가, 전기차 확대, 글로벌 경기 둔화 등으로 인해 전통적인 석유 수요 전망이 불확실해지면서 각국의 입장이 엇갈리고 있다. 이는 향후 석유 가격 변동성 확대와 에너지 시장 불안정성 심화로 이어질 가능성을 시사한다.",
+      "impact_ko": "OPEC+ 내부 결집력 약화는 석유 공급 정책의 일관성을 해칠 수 있으며, 이는 유가 변동성 확대로 이어질 수 있다. 또한 에너지 가격 불확실성은 글로벌 인플레이션 전망과 중앙은행의 금리 정책 결정에 영향을 미칠 가능성이 있다. 에너지 수입국들의 경제 부담이 증가할 수 있으며, 특히 신흥국의 통화 약세 압력으로 작용할 수 있다."
+    },
+    {
+      "headline": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge - Reuters",
+      "summary": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
+      "published_at": "2026-11-29T19:13:52.000Z",
+      "headline_ko": "OPEC+ 2027년 주요 결정사항 진전 부족, 회원국 간 균열 심화",
+      "summary_ko": "OPEC+가 2027년 이후 석유 감산 정책 등 핵심 의제에서 회원국 간 합의를 이루지 못하고 있다.",
+      "detail_ko": "OPEC+ 회원국들은 2027년 이후의 장기 석유 공급 정책을 결정해야 하지만, 사우디아라비아와 러시아 등 주요 산유국 간 이해관계 충돌로 인해 합의가 지연되고 있다. 각국이 자국의 생산량 유지와 시장 점유율 확보를 우선시하면서 집단 행동의 효율성이 떨어지고 있는 상황이다. 이는 OPEC+의 시장 영향력 약화와 석유 시장의 구조적 변화를 반영하는 신호로 해석된다.",
+      "impact_ko": "OPEC+ 내부 균열 심화는 향후 석유 공급 정책의 예측 가능성을 낮출 수 있으며, 이는 에너지 시장의 변동성을 증가시킬 가능성이 있다. 장기적으로는 석유 가격의 구조적 하락 압력이 강해질 수 있으며, 이는 산유국의 재정 수입 감소로 이어질 수 있다. 또한 에너지 시장의 불확실성 증가는 글로벌 인플레이션 전망과 경기 전망에 영향을 미칠 수 있다."
+    },
     {
       "headline": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite - Reuters",
       "summary": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite  Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5",
       "published_at": "2026-11-28T19:34:42.000Z",
-      "headline_ko": "이란 리알, 인플레이션과 제재로 달러당 300만 수준으로 급락",
-      "summary_ko": "이란 리알이 역사적 저점인 달러당 300만 근처까지 하락했으며, 이는 고인플레이션과 국제 제재의 영향으로 분석된다.",
-      "detail_ko": "이란의 통화 위기는 경제 제재로 인한 외화 부족과 국내 인플레이션 심화가 복합적으로 작용한 결과다. 리알의 급락은 이란의 구매력 약화와 수입 비용 상승을 의미하며, 이는 중동 지역의 지정학적 긴장을 반영하고 있다. 통화 약세는 일반 국민의 생활비 상승으로 이어져 사회경제적 압박을 심화시킬 가능성이 높다.",
-      "impact_ko": "이란의 통화 위기는 중동 지역의 정치적 불안정성을 높일 수 있으며, 이는 글로벌 에너지 시장의 변동성 증대로 이어질 가능성이 있다. 또한 이란과의 무역 관계가 있는 국가들의 경제에도 부정적 영향을 미칠 수 있다."
+      "headline_ko": "이란 리알화 사상 최저 수준으로 하락, 인플레이션과 제재의 영향",
+      "summary_ko": "이란의 통화 리알화가 달러당 300만 리알 근처까지 급락하며 사상 최저 수준을 기록했다.",
+      "detail_ko": "이란 리알화의 급락은 국내 인플레이션 심화와 국제 제재로 인한 외화 부족이 복합적으로 작용한 결과다. 미국의 경제 제재로 인해 이란의 석유 수출이 제한되면서 외화 수입이 급감했고, 동시에 국내 통화 공급 증가로 인한 인플레이션이 가속화되고 있다. 이는 이란 경제의 구조적 취약성과 지정학적 리스크가 통화 가치에 직결되는 현상을 보여준다.",
+      "impact_ko": "이란 통화 약세는 수입 물가 상승으로 이어져 국내 인플레이션을 더욱 악화시킬 가능성이 있다. 이는 이란 국민의 실질 구매력 하락과 경제 불안정성 심화로 이어질 수 있으며, 중동 지역의 지정학적 긴장을 높일 수 있다. 또한 이란의 경제 위기는 글로벌 에너지 시장과 중동 정세에 영향을 미칠 수 있으며, 유가 변동성을 증가시킬 가능성이 있다."
     },
     {
       "headline": "Argentina's bid to stop UK oil activity near Falklands rejected by international court - Reuters",
@@ -188,10 +202,10 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc3hjQTNoX2pxajBibUllQTZYdlRMUE5YUWt6bUpZZGxEOHdWRGxQcUV2cWJENHhzNVJUWmlWZWI2NHlJMG55SkZkaGl1c1hVbHhubHBsRkxlMWxHblJqdERKUHlxTTlJMmVOR0lhYzU5OHQweF9HMkp4a0s2R2tjUTR1bUZvRFl2djFINVIwd2hTRUdqdmRTUGZPOWpLdTVFMm4zS0RqaVo3U2xWN1YzSDg4TVgwLW92Y19tdVBhTW9tQQ?oc=5",
       "published_at": "2026-11-28T12:23:00.000Z",
-      "headline_ko": "아르헨티나의 포클랜드 인근 영국 석유 활동 중단 청구, 국제법원에서 기각",
-      "summary_ko": "아르헨티나가 포클랜드 인근 영국의 석유 채굴 활동 중단을 요청했으나 국제법원에서 이를 거부했다.",
-      "detail_ko": "포클랜드 제도를 둘러싼 영토 분쟁은 오랫동안 아르헨티나와 영국 간의 외교 갈등의 원인이 되어왔다. 국제법원의 판결은 영국의 석유 채굴 권리를 법적으로 인정한 것으로, 아르헨티나의 주권 주장이 국제법상 근거 부족으로 평가되었음을 의미한다. 이 판결은 해양 자원 개발과 영토 주권 문제의 복잡한 국제법적 성격을 드러낸다.",
-      "impact_ko": "이 판결은 아르헨티나의 외교적 패배로 작용할 수 있으며, 남미 지역의 영토 분쟁 해결에 대한 국제법의 입장을 명확히 했다. 영국의 포클랜드 인근 석유 개발이 본격화될 경우 글로벌 에너지 공급에 미미한 영향을 미칠 수 있으나, 지정학적 긴장은 완화될 가능성이 낮다."
+      "headline_ko": "아르헨티나의 포클랜드 인근 영국 석유 활동 중단 청구 국제법원에서 기각",
+      "summary_ko": "아르헨티나가 포클랜드 인근 영국의 석유 시추 활동을 중단하도록 요청한 국제법원 청구가 기각되었다.",
+      "detail_ko": "아르헨티나는 포클랜드 제도 인근 해역에서의 영국 석유 개발이 자국의 주권을 침해한다고 주장하며 국제법원에 중단을 요청했으나, 법원이 이를 받아들이지 않았다. 이는 포클랜드를 둘러싼 영국과 아르헨티나 간의 오랜 영토 분쟁 속에서 에너지 자원 개발을 둘러싼 갈등이 심화되고 있음을 의미한다. 국제법원의 판단은 영국의 포클랜드 지배권을 사실상 인정하는 결과가 되었다.",
+      "impact_ko": "이 판결은 영국이 포클랜드 인근 해역의 석유 개발을 계속할 수 있는 법적 근거를 제공함으로써, 남대서양 지역의 에너지 개발이 가속화될 가능성이 있다. 다만 아르헨티나의 반발이 계속될 수 있으며, 이는 남미 지역의 지정학적 긴장을 높일 수 있다. 장기적으로는 남대서양 지역의 석유 공급 증가가 글로벌 에너지 시장에 미치는 영향을 고려할 필요가 있다."
     },
     {
       "headline": "Weather, supply uncertainties may accelerate India inflation, report says - Reuters",
@@ -199,10 +213,21 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQnFCVFNaUTFCYVRvQ2t2Wi1oeG1zUWdkQnpqT1R1MG1sQy10cHZ6SmpycF9tSG05dV9fV2EtbUJrR1lhUEtYVWt1N0lzWnFSdlYwdVRpTFNPXzJVQjhHc2c4S1ZnN004UE9ydk05VjFxUDZVT2h0UWxEdXZtamxqSlkwS0hJdTFkTHRaaFhJYXBoMmZldHBuUmNaYjJSQkhiYTZPVlZqWVE5VWdDdFVoX1RhRjBRYnpLa2l3?oc=5",
       "published_at": "2026-11-28T09:05:43.000Z",
-      "headline_ko": "인도 인플레이션, 날씨와 공급 불확실성으로 가속화 우려",
-      "summary_ko": "인도의 인플레이션이 날씨 변동과 공급망 불확실성으로 인해 추가 상승할 가능성이 제기되고 있다.",
-      "detail_ko": "인도는 농업 기반 경제로서 날씨 변동에 민감하며, 최근의 기후 불확실성은 농산물 공급 감소로 이어질 수 있다. 공급 부족은 식품 가격 상승을 초래하고, 이는 전체 인플레이션 지표에 직접적인 영향을 미친다. 인도 중앙은행(RBI)은 이러한 인플레이션 압력에 대응하기 위해 금리 정책을 조정해야 할 압박을 받을 수 있다.",
-      "impact_ko": "인도의 인플레이션 가속화는 RBI의 금리 인상 가능성을 높일 수 있으며, 이는 인도 루피 약세와 신흥시장 자본 유출로 이어질 수 있다. 또한 인도 소비자의 구매력 약화는 경제 성장률 둔화로 이어질 가능성이 있다."
+      "headline_ko": "인도 인플레이션 가속화 우려, 날씨와 공급 불확실성이 주요 요인",
+      "summary_ko": "인도의 인플레이션이 날씨 변화와 공급망 불확실성으로 인해 가속화될 가능성이 있다는 보고서가 나왔다.",
+      "detail_ko": "인도는 몬순 강우량 변화와 농산물 공급 불안정으로 인해 식품 가격 상승 압력을 받고 있다. 특히 곡물과 채소 등 주요 식량 작물의 생산 변동성이 커지면서 물가 상승이 가속화될 수 있다는 우려가 제기되고 있다. 이는 인도 중앙은행의 금리 인상 압력으로 작용할 수 있으며, 신흥국 경제의 취약성을 드러내는 신호로 해석된다.",
+      "impact_ko": "인도의 인플레이션 가속화는 인도 중앙은행의 금리 인상으로 이어질 가능성이 있으며, 이는 신흥국 자산의 매력도를 낮출 수 있다. 또한 인도의 물가 상승은 소비 심리 위축과 경제 성장 둔화로 이어질 수 있다. 글로벌 차원에서는 신흥국 인플레이션 심화가 선진국 중앙은행의 금리 인상 기대를 높일 수 있으며, 이는 글로벌 금융 시장의 변동성을 증가시킬 가능성이 있다."
+    },
+    {
+      "headline": "Canada's Trans Mountain to gauge shipping interest by early January in oil pipeline expansion - Reuters",
+      "summary": "Canada's Trans Mountain to gauge shipping interest by early January in oil pipeline expansion  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPS2tfT0JGX2Y5MGs1MGxfOVgwVFF4WXlRUFl5Wk8zNS1IeDBpVURTWWc2TTExTkd1eVNSYXZ0X3NrMnNiVENRRm0zNEx4Q05nTkk1dDRrMl91R18tSVRtRF9XdjhFMkw2OS1pdkVHeWw3WUdtZmdrWUc0MHNtcEFDQV82RWtwZUx1NGpVUnFuRU9PMGd0eWNaLXlDQzFRdTdaYVhsemQ4eVZaZUpxN2VJV2p4ZktwUmFBTG43bG81djRMeDdac0dN?oc=5",
+      "published_at": "2026-11-27T21:52:13.000Z",
+      "headline_ko": "캐나다 트랜스마운틴 파이프라인 확장, 1월 초 해운 수요 조사 예정",
+      "summary_ko": "캐나다의 트랜스마운틴 석유 파이프라인 확장 프로젝트가 내년 1월 초 해운 수요 조사를 실시할 예정이다.",
+      "detail_ko": "트랜스마운틴 파이프라인 확장은 캐나다의 석유 수출 능력을 크게 증대시킬 수 있는 주요 인프라 프로젝트다. 파이프라인 확장 후 해운 수요 조사를 통해 실제 수출 물량과 시장 수요를 파악하려는 것으로, 이는 캐나다 석유의 글로벌 시장 진출 확대를 의미한다. 이 프로젝트는 북미 에너지 독립성 강화와 글로벌 석유 공급 다변화에 기여할 것으로 예상된다.",
+      "impact_ko": "트랜스마운틴 파이프라인 확장은 캐나다의 석유 수출 증가로 이어질 가능성이 있으며, 이는 글로벌 석유 공급 증가 요인으로 작용할 수 있다. 장기적으로는 유가 하락 압력을 높일 수 있으며, 특히 OPEC+ 회원국들의 시장 점유율 경쟁을 심화시킬 수 있다. 또한 북미 에너지 자급률 향상은 지정학적 리스크 감소와 에너지 가격 안정화에 긍정적 영향을 미칠 수 있다."
     },
     {
       "headline": "Oil notches first weekly gain in November on supply fears - Reuters",
@@ -210,54 +235,21 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTzVQVzE5aGdzbGVhNEUtVl94M0V3RjN5Rks4UDU0U0plazFDcjFnUTBMMHBvdk9BRzFaVHljSXk1ZFdzSjlRTVRXNGZ0cnRyUWRRbFJaRjBsVWNFbDZqSnQ0cHo0TW5fRDlwMWlKWDI3V2ROcnlXczVET1RqSXR6UGtZSTZ0OTQtY1YwaG1yYTRwQnZ6TW43azNGNTFqMmpkNFhtbVJwRnVkVERhR1NnSlFIMzExZw?oc=5",
       "published_at": "2026-11-27T18:30:49.000Z",
-      "headline_ko": "석유, 공급 우려로 11월 첫 주간 상승률 기록",
-      "summary_ko": "석유 가격이 공급 부족 우려를 배경으로 11월 들어 처음으로 주간 상승률을 기록했다.",
-      "detail_ko": "석유 시장은 OPEC의 감산 정책과 지정학적 긴장(이란 제재, 중동 분쟁 우려)으로 인한 공급 제약이 가격 상승을 견인하고 있다. 동시에 글로벌 경제 성장 둔화 우려로 인한 수요 약세가 상쇄 요인으로 작용하고 있으나, 공급 측 리스크가 더 강하게 작용하는 것으로 보인다. 이는 에너지 시장의 불확실성이 높아지고 있음을 시사한다.",
-      "impact_ko": "석유 가격 상승은 글로벌 인플레이션 압력을 높일 수 있으며, 특히 에너지 수입국의 무역수지 악화로 이어질 가능성이 있다. 또한 운송·제조업 등 에너지 집약적 산업의 원가 상승으로 인한 수익성 악화가 예상될 수 있다."
+      "headline_ko": "석유, 11월 첫 주간 상승 기록, 공급 우려가 주요 배경",
+      "summary_ko": "석유 가격이 11월 들어 처음으로 주간 상승률을 기록했으며, 공급 부족 우려가 주요 원인이다.",
+      "detail_ko": "석유 가격의 주간 상승은 OPEC+ 감산 정책의 불확실성과 지정학적 리스크로 인한 공급 우려가 반영된 결과다. 특히 이란 제재 강화, 중동 지역 긴장, 그리고 OPEC+ 내부 합의 부족으로 인해 향후 석유 공급이 감소할 수 있다는 우려가 가격 상승을 견인했다. 이는 앞서 언급된 OPEC+ 회의 실패와 이란 통화 위기 등의 뉴스와 맥락을 같이 한다.",
+      "impact_ko": "석유 가격 상승은 에너지 수입국들의 물가 상승 압력으로 이어질 수 있으며, 이는 글로벌 인플레이션 우려를 높일 수 있다. 또한 유가 상승은 항공사, 운송사 등 에너지 비용에 민감한 산업의 수익성을 악화시킬 가능성이 있다. 한편 에너지 관련 기업과 산유국의 수익성은 개선될 수 있으며, 이는 에너지 섹터 주식의 상승 요인으로 작용할 수 있다."
     },
     {
-      "headline": "Taiwan's economy expected to grow at its fastest rate in nearly 50 years due to AI demand - Reuters",
-      "summary": "Taiwan's economy expected to grow at its fastest rate in nearly 50 years due to AI demand  Reuters",
+      "headline": "Software giant SAP weighs major job cuts as AI transforms sector, sources say - Reuters",
+      "summary": "Software giant SAP weighs major job cuts as AI transforms sector, sources say  Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ1lkakFoSnF2VGJSOUxUR2NYTGVNaEZBYVFNU3N6RC0yOF9xODdILU9Lcm41Ujk0N1dHOXpOMW1OMGE0Q0V6UDYxR0dNalFVRWlabDZzQUZsemhRaGpnejk0UzdCRUIzOHBJamNCbVRSc050SHJLb0ZkbV84d2dlenhkeG83UjFyS1kxY25maVBZUFlfYlBfLUExLU9DMzBUaWxmOHZkbVZVZ1ZNQjlvQ0ZKWjhYTjI5OVlQWGRCb0NaSElwal9MMzktQQ?oc=5",
-      "published_at": "2026-11-27T13:44:17.000Z",
-      "headline_ko": "대만 경제, AI 수요로 50년 만에 최고 성장률 기대",
-      "summary_ko": "대만의 경제가 AI 칩 수요 증가로 인해 거의 50년 만에 최고 성장률을 기록할 것으로 예상되고 있다.",
-      "detail_ko": "TSMC를 중심으로 한 대만의 반도체 산업이 생성형 AI 시대의 수혜자로 부상하고 있다. AI 학습과 추론에 필요한 고성능 칩에 대한 글로벌 수요 급증이 대만의 수출 호황으로 이어지고 있으며, 이는 국내 투자와 고용 확대로 파급된다. 이러한 성장은 대만의 지정학적 중요성을 더욱 높이고 있다.",
-      "impact_ko": "대만의 경제 성장 가속화는 글로벌 기술 공급망에서 대만의 전략적 지위를 강화할 수 있으며, 이는 미국과 중국 간의 기술 패권 경쟁에서 대만의 역할을 더욱 중요하게 만들 것으로 보인다. 또한 대만 관련 기업들의 실적 개선 기대감으로 이어져 주가 상승 요인이 될 수 있다."
-    },
-    {
-      "headline": "ECB may have to raise rates further as inflation stays above 3% - Reuters",
-      "summary": "ECB may have to raise rates further as inflation stays above 3%  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWjZWeTZiZjhicmk5NDhSTG1DUlFOTTJ6eExNcUNab3JiTTlHemhjZ05sc05Fb3g3dWVGbmlQRGJZZzBPV3hOS3R1cVlLOExWU0QyQlBFSVpFV1hmSXRPcTJMX09pNldlRXpXNFJSRkhtb2ptWERxR0Q5VUQyX3hORnZ0X1BUSElKTG0tSVVFOFEwbG9WZjZJQ012V1Q1ZU9vdi0tTEQwTXE0Q1hBTkE?oc=5",
-      "published_at": "2026-11-27T13:15:43.000Z",
-      "headline_ko": "ECB, 인플레이션이 3% 이상 지속되면 추가 금리 인상 검토",
-      "summary_ko": "유럽중앙은행(ECB)이 인플레이션이 3% 이상에서 벗어나지 못할 경우 추가 금리 인상을 고려할 수 있다고 시사했다.",
-      "detail_ko": "ECB는 2% 인플레이션 목표를 달성하기 위해 금리 인상 경로를 유지하고 있으나, 유럽의 인플레이션이 예상보다 완만하게 하락하고 있다. 에너지 가격 변동성, 임금 상승 압력, 공급망 문제 등이 인플레이션 하락을 지연시키고 있는 상황이다. ECB의 추가 인상 가능성은 금리 인상 사이클이 아직 끝나지 않았음을 의미한다.",
-      "impact_ko": "ECB의 추가 금리 인상 가능성은 유로화 강세와 유럽 주식시장의 약세로 이어질 수 있으며, 특히 금리에 민감한 성장주와 기술주에 부정적 영향을 미칠 가능성이 있다. 또한 유럽 기업들의 차입 비용 상승으로 인한 수익성 악화가 예상될 수 있다."
-    },
-    {
-      "headline": "MSMEs account for 31% of India’s GDP; RBI plans stronger credit infrastructure",
-      "summary": "Micro, small and medium enterprises play a significant role in India’s economy, manufacturing, merchandise exports and employment generation.",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-27/india-s-rbi-to-help-small-firms-grow-globally-malhotra-says",
-      "published_at": "2026-11-27T11:23:47.000Z",
-      "headline_ko": "인도 중소기업, GDP의 31% 차지...RBI, 신용 인프라 강화 추진",
-      "summary_ko": "인도의 소상공인(MSME)이 GDP의 31%를 차지하고 있으며, 인도 중앙은행(RBI)이 이들을 위한 신용 인프라 강화를 계획하고 있다.",
-      "detail_ko": "인도의 중소기업 부문은 고용 창출과 수출 증대에 중추적 역할을 하고 있으나, 신용 접근성 제약이 성장의 주요 장애물로 지적되어 왔다. RBI의 신용 인프라 강화 계획은 이들 기업의 자금 조달 환경을 개선하려는 정책적 노력으로, 금융 포용성 확대를 목표로 한다. 이는 인도의 포용적 경제 성장 전략의 일환이다.",
-      "impact_ko": "RBI의 신용 인프라 강화는 중소기업의 투자 확대와 고용 창출로 이어질 수 있으며, 이는 인도의 경제 성장 잠재력을 높일 수 있다. 또한 금융 시스템의 안정성 강화와 신용 리스크 관리 개선으로 이어질 가능성이 있다."
-    },
-    {
-      "headline": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
-      "summary": "Even as consumers face macroeconomic headwinds, retailers are expecting robust holiday spending through Black Friday and beyond.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
-      "published_at": "2026-11-27T11:00:01.000Z",
-      "headline_ko": "인플레이션 속 소비자 가치 추구, 블랙프라이데이 소비 호조 예상",
-      "summary_ko": "인플레이션으로 인한 소비자의 가치 추구 심리가 강해지고 있으며, 소매업체들은 블랙프라이데이를 통한 강한 휴일 시즌 판매를 기대하고 있다.",
-      "detail_ko": "거시경제 불확실성 속에서도 소비자들은 할인과 프로모션을 통한 가치 있는 구매를 추구하고 있다. 소매업체들은 블랙프라이데이와 사이버 먼데이 같은 주요 쇼핑 이벤트를 통해 강한 판매 성과를 기대하고 있으며, 이는 소비자 심리가 완전히 위축되지 않았음을 시사한다. 다만 가격 민감도가 높아진 만큼 저가 상품과 할인 상품에 대한 수요가 집중될 것으로 예상된다.",
-      "impact_ko": "블랙프라이데이 판매 호조는 소매 부문의 실적 개선으로 이어질 수 있으며, 특히 할인 유통과 온라인 소매업체의 수익성 향상이 예상될 수 있다. 또한 강한 소비 심리는 4분기 경제 성장률 개선 신호로 작용할 수 있으나, 가격 인상 여력 제약으로 인한 마진율 악화 우려도 존재한다."
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYXlTRnczX1kzVVFWNmpBWWZscmx0cGVUUGNOMFctTUV5WmJVa1NrQ3N1NmFURDhfNUVEUXJiU09lc1NPV1UyUms1ZUdpMFMwZHdnaHcxcjJHdjBuQWRpZ2dwZ3ZVUUxBTU1fMHpLYl9pSExQOTVURGpSZ3JLazhwSVpWUkdJeGVsaElsZTNPVUY3N0JoUlVfcm5qbEhoQ2JYQ3lpWXBJU2g?oc=5",
+      "published_at": "2026-11-27T14:26:30.000Z",
+      "headline_ko": "소프트웨어 대형사 SAP, AI 시대 대규모 구조조정 검토 중",
+      "summary_ko": "소프트웨어 거대 기업 SAP가 AI 기술 도입에 따른 대규모 인원 감축을 검토하고 있다.",
+      "detail_ko": "SAP는 AI와 자동화 기술의 발전으로 인해 기존 소프트웨어 개발 및 운영 방식이 근본적으로 변화하고 있음을 인식하고 있다. 이에 따라 조직 구조 최적화와 인력 재편을 통해 비용 효율성을 높이려는 전략적 결정을 내린 것으로 보인다. 이는 전통 소프트웨어 산업이 AI 시대로의 전환 과정에서 겪는 산업 구조 변화를 상징적으로 보여주는 사례다.",
+      "impact_ko": "SAP의 구조조정은 소프트웨어 산업 전반의 고용 감소 추세를 시사할 수 있으며, 이는 기술 인력 시장에 영향을 미칠 가능성이 있다. 단기적으로는 SAP의 비용 절감으로 인한 수익성 개선이 기대될 수 있으나, 장기적으로는 인재 유출과 혁신 역량 약화 우려가 있을 수 있다. 또한 이는 AI 기술 도입이 고용 감소로 이어질 수 있다는 광범위한 우려를 반영하며, 노동 시장과 사회 정책에 영향을 미칠 수 있다."
     }
   ],
   "calendar": [
