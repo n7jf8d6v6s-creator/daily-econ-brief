@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T03:15:23.818Z",
+  "generated_at": "2026-12-06T02:55:01.573Z",
   "stale_sections": [],
   "market": {
     "stocks": [
@@ -62,70 +62,70 @@
       {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "price": 43863,
-        "change_pct": -15.87746
+        "price": 43789,
+        "change_pct": -0.02889
       },
       {
         "symbol": "ETH",
         "name": "Ethereum",
-        "price": 1380.54,
-        "change_pct": -13.30857
+        "price": 1370.19,
+        "change_pct": -0.31067
       },
       {
-        "symbol": "FIGR_HELOC",
-        "name": "Figure Heloc",
-        "price": 1.042,
-        "change_pct": 0.49909
+        "symbol": "SOL",
+        "name": "Solana",
+        "price": 59.49,
+        "change_pct": 6.6404
       },
       {
-        "symbol": "USDC",
-        "name": "USDC",
-        "price": 0.999378,
-        "change_pct": 0.03811
+        "symbol": "HYPE",
+        "name": "Hyperliquid",
+        "price": 60.77,
+        "change_pct": 5.20436
       },
       {
-        "symbol": "USDT",
-        "name": "Tether",
-        "price": 0.998818,
-        "change_pct": 0.02285
+        "symbol": "ADA",
+        "name": "Cardano",
+        "price": 0.122901,
+        "change_pct": 4.44243
+      },
+      {
+        "symbol": "XRP",
+        "name": "XRP",
+        "price": 0.742668,
+        "change_pct": 3.46986
+      },
+      {
+        "symbol": "XMR",
+        "name": "Monero",
+        "price": 253.29,
+        "change_pct": -8.15635
+      },
+      {
+        "symbol": "TRX",
+        "name": "TRON",
+        "price": 0.256308,
+        "change_pct": -2.04153
+      },
+      {
+        "symbol": "WBT",
+        "name": "WhiteBIT Coin",
+        "price": 45.56,
+        "change_pct": -0.39903
       },
       {
         "symbol": "USDS",
         "name": "USDS",
         "price": 1,
-        "change_pct": 0.00071
-      },
-      {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 277.66,
-        "change_pct": -21.05407
-      },
-      {
-        "symbol": "DOGE",
-        "name": "Dogecoin",
-        "price": 0.04533989,
-        "change_pct": -19.13169
-      },
-      {
-        "symbol": "SOL",
-        "name": "Solana",
-        "price": 56.15,
-        "change_pct": -17.88263
-      },
-      {
-        "symbol": "BNB",
-        "name": "BNB",
-        "price": 426.17,
-        "change_pct": -16.87918
+        "change_pct": 0.00129
       }
     ]
   },
   "insight": {
     "paragraphs_ko": [
-      "오늘 글로벌 주식시장은 광범위한 낙폭을 기록했다. 특히 기술주 중심의 나스닥이 -2.64% 하락하며 S&P 500도 -1.50% 내려앉았는데, 이는 약한 11월 고용 데이터가 연방준비제도의 금리 인상 가능성을 부채질하면서 성장주에 대한 투자심리가 악화된 영향으로 해석된다.",
-      "엔비디아(-7.81%), 마이크로소프트(-3.66%), 테슬라(-3.32%) 등 대형 기술주들이 특히 큰 낙폭을 보였다. 약한 고용 지표가 연준의 금리 인상 우려를 높이면서 고성장 기술기업의 밸류에이션 압박으로 작용한 것으로 보인다.",
-      "암호화폐 시장은 주식 이상으로 심각한 낙폭을 기록했으며, 비트코인(-15.88%), 이더리움(-13.31%), 솔라나(-17.88%), 도지코인(-19.13%), 모네로(-21.05%) 등이 일제히 급락했다. 이는 달러 강세(6주 연속 상승)와 금리 인상 우려가 고위험 자산 회피 심리를 촉발한 결과로 보이며, 특히 프라이버시 코인인 모네로와 밈코인인 도지코인이 유독 큰 낙폭을 기록한 것은 위험자산 선호도 급락을 반영하는 것으로 해석된다. 본 내용은 투자 조언이 아닙니다."
+      "오늘 미국 주식시장은 11월 고용 데이터가 예상을 크게 밑돌면서 광범위한 낙폭을 기록했다. 특히 기술주 중심의 나스닥이 2.6% 하락하며 경기 둔화 우려가 시장 전반에 영향을 미친 것으로 보인다.",
+      "엔비디아(-7.8%), 마이크로소프트(-3.7%), 테슬라(-3.3%) 등 대형 기술주들이 가파른 낙폭을 보였는데, 약한 고용 지표가 경제 성장 둔화 신호로 해석되면서 고성장 기술기업들의 실적 전망이 재평가된 영향으로 보인다.",
+      "반면 코인 시장에서는 SOL(+6.6%), HYPE(+5.2%), ADA(+4.4%), XRP(+3.5%) 등이 상승세를 보였다. 약한 고용 데이터로 인한 금리 인하 기대감이 위험자산 선호 심리를 부양하면서 변동성 높은 알트코인들이 상대적으로 강세를 나타낸 것으로 해석된다. 다만 이는 투자 조언이 아닙니다."
     ],
     "movers": [
       {
@@ -134,23 +134,31 @@
         "price": 138.81,
         "change_pct": -7.8103,
         "type": "stock",
-        "reason_ko": "약한 고용 데이터로 금리 인상 우려 고조"
+        "reason_ko": "약한 고용지표로 기술주 실적 전망 재평가"
       },
       {
-        "symbol": "BTC",
-        "name": "Bitcoin",
-        "price": 43863,
-        "change_pct": -15.87746,
-        "type": "crypto",
-        "reason_ko": "달러 강세와 금리 인상 우려로 위험자산 회피"
+        "symbol": "MSFT",
+        "name": "마이크로소프트",
+        "price": 450,
+        "change_pct": -3.6629,
+        "type": "stock",
+        "reason_ko": "경기 둔화 우려에 따른 성장주 조정"
       },
       {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 277.66,
-        "change_pct": -21.05407,
+        "symbol": "SOL",
+        "name": "Solana",
+        "price": 59.49,
+        "change_pct": 6.6404,
         "type": "crypto",
-        "reason_ko": "고위험 자산 선호도 급락으로 프라이버시 코인 매도"
+        "reason_ko": "금리 인하 기대감에 따른 알트코인 강세"
+      },
+      {
+        "symbol": "XRP",
+        "name": "XRP",
+        "price": 0.742668,
+        "change_pct": 3.46986,
+        "type": "crypto",
+        "reason_ko": "위험자산 선호 심리 확대로 상승"
       }
     ]
   },
@@ -161,10 +169,10 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk9fOU9MUW5IZkt5OFhKb01WTkZ0M192aXFUOEc5aWZSQkNpNG9DTm5ENjFOTWhkWEpVeVd0UTBmT0p0a1NfQlVDTE1Wa0p3Mm1qYkxtLXBRTkJ0VnZxQnlULUVZMmxOY3JNUUpyLTBTWWxwaTlIdi1ObGNEbmxZZW0zN2VjY2xKaWhjU3hYWkRidlRRMm95cVpn?oc=5",
       "published_at": "2026-12-04T15:53:06.000Z",
-      "headline_ko": "약한 미국 고용 데이터로 금리 인상 우려 완화, 금(金) 2주 연속 상승",
-      "summary_ko": "미국 고용 데이터 부진으로 연준의 추가 금리 인상 가능성이 낮아지면서 금값이 2주 연속 상승세를 이어가고 있다.",
-      "detail_ko": "약한 고용 지표는 연방준비제도가 현재의 긴축 기조를 유지하거나 완화할 가능성을 시사한다. 금은 금리가 높을수록 기회비용이 커지는 자산이므로, 금리 인상 우려가 완화되면 상대적으로 매력도가 높아진다. 이러한 맥락에서 고용 부진 뉴스는 금에 긍정적으로 작용하고 있다.",
-      "impact_ko": "금리 인상 기대가 약화되면 채권 수익률도 하락할 가능성이 있으며, 이는 금과 같은 무이자 자산의 상대적 가치를 높일 수 있다. 다만 경제 약세 신호로 해석될 경우 위험자산 회피 심리가 강화되어 금 수요가 추가로 증가할 수도 있다."
+      "headline_ko": "약한 미국 고용 데이터로 금리 인상 우려 완화, 금(Gold) 2주 연속 상승",
+      "summary_ko": "미국 고용 데이터 부진이 연준의 추가 금리 인상 가능성을 낮추면서 금값이 2주 연속 상승세를 이어가고 있다.",
+      "detail_ko": "금은 전통적으로 금리가 오를 것으로 예상될 때 약세를 보이는데, 약한 고용 지표는 연준이 금리를 더 이상 올리지 않을 가능성을 시사한다. 이는 금의 기회비용을 낮추는 요인으로 작용하여 금 수요를 증가시킨다. 특히 경제 둔화 신호가 강해질수록 안전자산 선호 심리도 함께 작용하면서 금값 상승을 뒷받침하고 있다.",
+      "impact_ko": "금값 상승은 인플레이션 헤지 수단으로서의 금의 매력도를 높일 수 있으며, 이는 채권 수익률 하락과 맞물려 채권 시장에도 긍정적 영향을 미칠 가능성이 있다. 또한 금리 인하 기대감이 강해질수록 금 관련 채굴주와 금융주의 실적 전망도 달라질 수 있다."
     },
     {
       "headline": "Brian Sullivan: Why oil could fall to $60 a barrel next year",
@@ -172,10 +180,10 @@
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/04/brian-sullivan-why-oil-could-fall-to-60-a-barrel-next-year.html",
       "published_at": "2026-12-04T15:15:11.000Z",
-      "headline_ko": "2027년 석유 공급 과잉 전망, 배럴당 60달러까지 하락 가능성",
-      "summary_ko": "미국의 기록적 석유 생산, 남미 에너지 부흥, OPEC 증산, UAE 증산 등으로 2027년 석유 공급이 크게 늘어날 것으로 예상되면서 유가가 배럴당 60달러까지 하락할 수 있다는 전망이 나왔다.",
-      "detail_ko": "현재 유가는 공급 측면의 여러 긍정적 요인들로 인해 장기적 하락 압력을 받을 것으로 예상된다. 미국의 셰일유 생산 증가, 브라질 등 남미 국가들의 에너지 개발 확대, 그리고 전통적 석유 수출국들의 증산 계획이 모두 겹치면서 공급 과잉 시나리오가 현실화될 가능성이 높아지고 있다.",
-      "impact_ko": "유가 하락은 에너지 기업의 수익성 악화로 이어질 수 있으며, 동시에 소비자와 에너지 수입국들에게는 긍정적인 영향을 미칠 수 있다. 또한 인플레이션 압력 완화로 중앙은행의 금리 인상 필요성을 낮출 수 있어 거시경제 전반에 영향을 미칠 가능성이 있다."
+      "headline_ko": "2027년 유가 배럴당 60달러까지 하락 가능성 제기",
+      "summary_ko": "미국의 기록적 석유 생산, 남미 에너지 공급 확대, OPEC 증산, UAE의 비OPEC 회원국 증산 등으로 2027년 석유 공급 과잉이 예상되고 있다.",
+      "detail_ko": "현재 글로벌 석유 시장은 공급 측면에서 구조적 변화를 맞이하고 있다. 미국의 셰일 혁명으로 인한 생산 증가, 브라질 등 남미 국가들의 신규 유전 개발, 그리고 OPEC과 비OPEC 국가들의 증산 계획이 모두 겹치면서 향후 공급 과잉 우려가 커지고 있다. 이는 단기적 유가 지지 요인들을 상쇄할 수 있는 구조적 압력으로 작용할 수 있다.",
+      "impact_ko": "유가가 배럴당 60달러 수준까지 하락할 경우 에너지 기업들의 수익성이 악화될 수 있으며, 이는 에너지 섹터 주가에 부정적 영향을 미칠 수 있다. 반면 소비자와 에너지 다소비 산업에는 긍정적 영향을 미칠 수 있으며, 인플레이션 압력 완화로 이어질 가능성도 있다."
     },
     {
       "headline": "Our top 10 things to watch in the stock market Friday",
@@ -183,10 +191,21 @@
       "source": "CNBC",
       "url": "https://www.cnbc.com/investingclub/2026/12/04/our-top-10-things-to-watch-in-the-stock-market-friday.html",
       "published_at": "2026-12-04T14:20:33.000Z",
-      "headline_ko": "11월 고용 데이터 부진, 주식시장 주목 포인트로 부상",
-      "summary_ko": "11월 고용 보고서가 예상을 크게 밑돌면서 시장의 주요 관심사로 떠올랐다.",
-      "detail_ko": "고용 데이터는 연방준비제도의 금리 결정에 중요한 영향을 미치는 경제지표이다. 11월 고용이 약했다는 것은 노동시장 강도가 약화되고 있음을 시사하며, 이는 연준이 금리 인상을 멈추거나 인하를 고려할 수 있는 신호가 된다. 특히 다음 주 연준의 최종 금리 결정을 앞두고 이 데이터가 정책 방향을 좌우할 수 있다는 점에서 시장의 주목도가 높다.",
-      "impact_ko": "약한 고용 지표는 연준의 금리 인상 가능성을 낮춤으로써 채권 수익률 하락과 성장주 매력도 회복으로 이어질 수 있다. 반면 경제 약세 신호로 해석되면 기업 실적 악화 우려로 주가 하락 압력이 지속될 수도 있다."
+      "headline_ko": "11월 고용 데이터 예상 외 부진, 금요일 주식시장 주요 관전 포인트",
+      "summary_ko": "11월 미국 고용 보고서가 예상을 크게 밑돌면서 경제 성장 둔화 신호가 강해지고 있다.",
+      "detail_ko": "미국의 고용 지표는 경제 건강도를 나타내는 선행지표로 광범위하게 인식되고 있다. 11월 고용 데이터가 10월의 강한 증가세 이후 예상보다 약하게 나타난 것은 노동시장의 냉각 신호로 해석될 수 있다. 이는 연준의 금리 결정과 향후 경제 정책 방향에 영향을 미칠 수 있는 중요한 데이터 포인트이다.",
+      "impact_ko": "약한 고용 데이터는 연준의 금리 인하 가능성을 높이는 요인으로 작용할 수 있으며, 이는 채권 시장과 주식 시장의 밸류에이션에 영향을 미칠 수 있다. 특히 성장주와 기술주의 할인율이 낮아질 수 있어 향후 섹터별 성과에 차별화가 나타날 수 있다."
+    },
+    {
+      "headline": "Oil falls after US employment declines, crude inventories build - Reuters",
+      "summary": "Oil falls after US employment declines, crude inventories build  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXFxLXpxNXd0dFpjUmJrQXRvd3JGUko1MmhDalZrazNDOW9zaWg1QkN6cUtfVi1EdzF6TFFDcUhObVBoVGpQLW9ETTB4a2pWNFZYQXJxZWtMS21LSG15SEFackJZNWhERGQzME1rR2g5QzRRT2VQa0FfbU1KLXpZVU9jbjBDbjQ1UnlXZGxyQWdCNll0Z2lVYlAzcU04MDgybkV0bHN3dHoyVVlLVTA4eF9MWmduMXZGZDI0OFR1WndLcnJu?oc=5",
+      "published_at": "2026-12-04T14:12:15.000Z",
+      "headline_ko": "미국 고용 감소와 원유 재고 증가로 유가 하락",
+      "summary_ko": "미국의 고용 부진과 함께 원유 재고가 증가하면서 유가가 하락 압력을 받고 있다.",
+      "detail_ko": "유가는 수급 관계와 경제 전망에 민감하게 반응하는 자산이다. 고용 감소는 경제 성장 둔화를 시사하며, 이는 에너지 수요 감소로 이어질 수 있다. 동시에 원유 재고 증가는 현물 시장에서의 공급 과잉을 의미하므로, 두 요인이 함께 작용하면서 유가 하락 압력이 강해진 것으로 보인다.",
+      "impact_ko": "유가 하락은 운송 및 물류 산업의 비용 절감으로 이어질 수 있으며, 이는 소비자 물가 안정에 긍정적 영향을 미칠 가능성이 있다. 반면 에너지 기업들의 수익성 악화와 관련 산업의 투자 심리 위축으로 이어질 수 있다."
     },
     {
       "headline": "Wider Russian Urals discounts fail to stem India's Saudi oil buying - Reuters",
@@ -194,21 +213,21 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQjFnbFJ6M2VaUDdBVmM0RExfMmNwbWVmZXRZZ0d4R1VXbENwSWJhWHNwQ192b2FiYXcyVV9Ba3FOMHlhSlVzM2laeTVLYm9zNXhfSVFHY2J1b1VHN1dXTjlfbzJqU3RGT3JXSFY3WUhhTS1Kc0Jqa3ZDOGs3NjhMSnFQNnVqUnVMUG5nUkxMQ0ZLYUNSalhjeGxrX3dXZUhxbzBvOEZmXzRxeDU0ek5oTA?oc=5",
       "published_at": "2026-12-04T13:36:52.000Z",
-      "headline_ko": "러시아 우랄유 할인 확대에도 인도의 사우디유 구매 지속",
+      "headline_ko": "러시아산 유럴 할인 확대에도 인도의 사우디 석유 구매 지속",
       "summary_ko": "러시아가 우랄유에 대한 할인폭을 넓혔음에도 불구하고 인도는 여전히 사우디아라비아산 석유 구매를 계속하고 있다.",
-      "detail_ko": "인도는 전통적으로 러시아산 석유의 주요 구매국이었으나, 최근 러시아의 할인 공세에도 불구하고 사우디유 구매를 유지하고 있다는 것은 가격 이상의 다른 요인들이 작용하고 있음을 시사한다. 이는 공급 안정성, 품질, 지정학적 고려 등 다양한 변수가 석유 구매 결정에 영향을 미치고 있음을 보여준다.",
-      "impact_ko": "러시아의 할인 전략이 예상만큼 효과를 거두지 못한다면 러시아산 석유 수출량 감소로 이어질 수 있다. 이는 글로벌 석유 공급 구도 변화와 가격 형성에 영향을 미칠 수 있으며, 특히 러시아의 에너지 수출 수익 감소로 이어질 가능성이 있다."
+      "detail_ko": "국제 석유 시장에서 가격 경쟁력은 구매 결정의 중요한 요소이지만, 공급 안정성, 품질, 장기 계약 관계 등도 중요한 고려 사항이다. 인도가 러시아의 가격 할인에도 불구하고 사우디산 석유 구매를 유지하는 것은 공급 안정성과 지정학적 리스크 회피 등 다양한 요인을 반영하는 것으로 보인다. 이는 러시아 석유의 국제 시장 입지가 제재와 지정학적 불확실성으로 인해 약화되었음을 시사한다.",
+      "impact_ko": "이러한 추세는 러시아 석유 수출의 구조적 약화를 의미할 수 있으며, 러시아 에너지 산업의 수익성에 장기적 부정적 영향을 미칠 가능성이 있다. 또한 사우디아라비아와 같은 전통적 석유 공급국의 시장 지위 유지를 뒷받침하는 요인으로 작용할 수 있다."
     },
     {
-      "headline": "Outsized RBI rate hike helps Indian rupee hold ground in face of firmer dollar - Reuters",
-      "summary": "Outsized RBI rate hike helps Indian rupee hold ground in face of firmer dollar  Reuters",
+      "headline": "Romania says two ships carrying maize, sunflower oil collided on the Danube - Reuters",
+      "summary": "Romania says two ships carrying maize, sunflower oil collided on the Danube  Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxON1pCVVN1Rm1pZG9KaVRKODM5UzN6Ti13Wmppdldtd010blRQQTlWMURGTEFoVzhrXzNYNGNDUm03SlB5VUNUT2Qtb1k2aG5TQlk1OWJZUUthd2FpbnVuQzRmM0FUUVdEZWJPdEZoSFNEN3FIaW1qTHRTOGZET1MtanhPOS1CbzJNSmFHblpqenBKQkFhMkk2YW9IVnFxcUJTM0JaenpKTncwdUU0Z3BFcGNMTTRXa2JVRGc?oc=5",
-      "published_at": "2026-12-04T10:05:42.000Z",
-      "headline_ko": "인도 중앙은행의 대폭 금리 인상, 루피화 달러 강세 속에서도 지탱",
-      "summary_ko": "인도 중앙은행(RBI)의 과감한 금리 인상이 달러 강세 속에서도 루피화의 가치를 유지하는 데 도움이 되고 있다.",
-      "detail_ko": "글로벌 달러 강세 추세 속에서 신흥국 통화들이 약세를 보이는 것이 일반적이다. 그러나 인도 중앙은행의 공격적인 금리 인상은 루피화 자산의 수익률을 높임으로써 외국인 투자자들의 루피화 자산 수요를 유지시키고 있다. 이는 금리 차이가 환율에 미치는 영향을 보여주는 사례이다.",
-      "impact_ko": "루피화의 상대적 강세 유지는 인도의 수입 비용 상승을 완화할 수 있어 인플레이션 관리에 도움이 될 수 있다. 다만 높은 금리는 국내 차입 비용 증가로 경제 성장을 제약할 수 있으므로 중앙은행은 금리와 환율 사이의 균형을 맞춰야 한다."
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNThPRmJwT0ktTmRZb0EzcGlYdG5ZbVlra0ViRk11cXNFVkRsOGRaVHdnOUwyODEwVGZ1dkNyUkQtZzI1VHg2MHJSTk1SVjVJWnc0X0lpNU15VVNuVktGODVEQ201b0V6djAwWlJ3UXh0UDlYcTdHbUlhcnVKZi1KdldhS2JuQ29hUVBVWW43bmt5S0hqRExzMU5UakhjSlpYQW82Zm95QmtlV3lBYTZyVjhhc2Fpalo5dVdnUE5CSUtaWVk?oc=5",
+      "published_at": "2026-12-04T12:49:07.000Z",
+      "headline_ko": "루마니아 다뉴브강에서 옥수수·해바라기유 운반선 충돌 사고",
+      "summary_ko": "루마니아 다뉴브강에서 옥수수와 해바라기유를 운반하던 두 척의 선박이 충돌했다.",
+      "detail_ko": "다뉴브강은 유럽의 주요 내수로로서 곡물과 농산물 운송의 중요한 통로이다. 이 지역의 해운 사고는 동유럽과 중유럽의 농산물 공급망에 영향을 미칠 수 있다. 특히 옥수수와 해바라기유는 글로벌 식량 안보와 식용유 공급에 중요한 상품이므로, 운송 차질은 가격 변동성을 야기할 수 있다.",
+      "impact_ko": "이 사고로 인한 운송 지연은 단기적으로 곡물과 식용유 가격에 상승 압력을 미칠 수 있으며, 특히 유럽의 식품 가격 안정성에 영향을 미칠 가능성이 있다. 또한 다뉴브강 운송로의 안전성 문제가 제기될 경우 향후 보험료 상승이나 운송 비용 증가로 이어질 수 있다."
     },
     {
       "headline": "Treasury yields move lower as investors await jobs data",
@@ -216,21 +235,10 @@
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
       "published_at": "2026-12-04T09:51:03.000Z",
-      "headline_ko": "고용 데이터 대기 속 미국 국채 수익률 하락",
-      "summary_ko": "투자자들이 중요한 고용 데이터 발표를 기다리면서 미국 국채 수익률이 하락했다.",
-      "detail_ko": "국채 수익률 하락은 일반적으로 금리 인상 기대 약화나 경제 약세 우려를 반영한다. 고용 데이터가 약할 것으로 예상되는 상황에서 투자자들은 연준의 금리 인상 가능성을 낮게 평가하고 있으며, 이는 장기 국채 수익률 하락으로 나타나고 있다. 다음 주 연준의 최종 금리 결정을 앞두고 시장이 선제적으로 반응하는 모습이다.",
-      "impact_ko": "국채 수익률 하락은 주식, 특히 성장주의 상대적 매력도를 높일 수 있다. 또한 저금리 환경은 부동산, 채권 등 고정수익 자산의 수익률을 낮춰 자산배분 전략 변화를 초래할 수 있다."
-    },
-    {
-      "headline": "Dollar set for sixth weekly gain as AI jitters, Fed outlook drive demand - Reuters",
-      "summary": "Dollar set for sixth weekly gain as AI jitters, Fed outlook drive demand  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMl91X3NXYy1fdUJPQllpcmVoOEJQUjJad2paX1ktMDNNSDFGeGVhcmxPTjJGSVFqb1Z6OEY3bkJRS3p5UlZJWG11V0lvdEdxX2NjOUNxYmFtNmdSN3ZLRFZrR1VhbS1LbHZYU2dEUFVHNVFuWG5QbXp3QVQ3RXR6dE9qcWFLR2pISzZ3RFBjRlJIUGVKazZ1WkRWNWEwQS14VmE4SkZENA?oc=5",
-      "published_at": "2026-12-04T09:42:03.000Z",
-      "headline_ko": "AI 우려와 연준 전망으로 달러 6주 연속 상승",
-      "summary_ko": "AI 관련 우려와 연방준비제도의 금리 정책 전망이 겹치면서 달러가 6주 연속 상승세를 이어가고 있다.",
-      "detail_ko": "달러 강세는 여러 요인이 복합적으로 작용한 결과이다. AI 기술 관련 불확실성이 고조되면서 투자자들이 위험자산을 회피하고 안전자산인 달러로 몰려가고 있다. 동시에 연준의 금리 정책 방향에 대한 기대가 달러 수요를 지탱하고 있다. 이러한 달러 강세는 신흥국 통화와 상품 가격에 하락 압력을 미치고 있다.",
-      "impact_ko": "달러 강세는 달러 표시 상품(석유, 금 등)의 가격을 상대적으로 높여 수요를 억제할 수 있다. 또한 달러 차입금이 많은 신흥국 기업들의 상환 부담을 증가시킬 수 있으며, 글로벌 자본 흐름이 달러 자산으로 집중되면서 신흥국 자산에서의 자본 유출이 가속화될 가능성이 있다."
+      "headline_ko": "연준 최종 금리 결정 앞두고 채권 수익률 하락",
+      "summary_ko": "연준의 2026년 마지막 금리 결정을 앞두고 투자자들이 채권을 매수하면서 수익률이 하락했다.",
+      "detail_ko": "채권 수익률은 금리 전망과 경제 성장 기대치를 반영한다. 약한 고용 데이터가 나오면서 투자자들은 연준이 금리를 인하하거나 현 수준을 유지할 가능성이 높다고 판단하고 있다. 이에 따라 안전자산인 채권에 대한 수요가 증가하면서 수익률이 하락하는 현상이 나타나고 있다.",
+      "impact_ko": "채권 수익률 하락은 주식의 상대적 매력도를 높일 수 있으며, 특히 배당주와 저변동성 주식에 긍정적 영향을 미칠 수 있다. 반면 금융주의 순이자마진 축소로 이어질 수 있으며, 고정 수익 투자자들의 수익성 악화를 의미할 수 있다."
     },
     {
       "headline": "Slower pace of US job growth anticipated in November after October's surge - Reuters",
@@ -239,9 +247,9 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORGdsdkdKQWI2bWdMQ0xOVHE2blBMdXdmR1N4Ry10RExINTFNMnFELXJRbklzc1dwX1JNazdUd2NhVjhWYjlVa21jX0JROUxJMC1ZMVNnN0VCeUhodW5XOWN5YUJacTU4QXVCbzdDS002bXJTT1lPWlBiejE0aTJmNUVDOVVoU1B1RHFVTUxmMXZaczFqTjNsOC1iRzFRU3BzZnE4NVBhVTNiUk1ia2JSa2tn?oc=5",
       "published_at": "2026-12-04T05:04:08.000Z",
       "headline_ko": "10월 급증 이후 11월 미국 고용 성장 둔화 예상",
-      "summary_ko": "10월에 강한 고용 증가를 기록한 후 11월에는 고용 성장 속도가 둔화될 것으로 예상되고 있다.",
-      "detail_ko": "고용 데이터의 월별 변동성은 계절 조정, 기후 영향, 일시적 요인 등 여러 변수에 의해 발생한다. 10월의 강한 고용 증가 이후 11월에 둔화가 예상되는 것은 정상적인 패턴일 수 있지만, 실제 결과가 예상을 크게 밑돌 경우 노동시장 약화 신호로 해석될 수 있다. 이는 연준의 금리 정책 결정에 중요한 영향을 미칠 수 있다.",
-      "impact_ko": "고용 성장의 둔화가 확인되면 경제 성장 모멘텀 약화 우려가 높아질 수 있으며, 이는 기업 실적 전망 하향으로 이어질 가능성이 있다. 또한 연준의 금리 인상 사이클 종료 신호로 해석되면 채권과 성장주에 긍정적인 영향을 미칠 수 있다."
+      "summary_ko": "10월의 강한 고용 증가 이후 11월에는 고용 성장 속도가 둔화될 것으로 예상되고 있다.",
+      "detail_ko": "고용 지표는 월별로 변동성을 보이는 경향이 있으며, 10월의 강한 증가 이후 11월 조정이 예상되는 것은 자연스러운 패턴이다. 다만 이번 조정의 규모가 예상을 크게 초과했다는 점은 노동시장의 기저 수요가 약해지고 있을 가능성을 시사한다. 이는 단순한 월별 변동이 아니라 경제 성장 모멘텀의 약화를 반영할 수 있다.",
+      "impact_ko": "고용 성장 둔화는 소비 심리 위축과 기업의 채용 의욕 감소로 이어질 수 있으며, 이는 경제 성장률 하향 조정으로 이어질 가능성이 있다. 또한 연준의 금리 정책 방향 결정에 중요한 영향을 미칠 수 있으며, 향후 경제 전망에 대한 시장의 재평가를 촉발할 수 있다."
     }
   ],
   "calendar": [
