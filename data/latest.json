@@ -1,263 +1,239 @@
 {
-  "generated_at": "2026-12-08T07:22:37.040Z",
+  "generated_at": "2026-12-09T06:18:42.189Z",
   "stale_sections": [],
   "market": {
     "stocks": [
       {
         "symbol": "AAPL",
         "name": "애플",
-        "price": 349.46,
-        "change_pct": 1.038
+        "price": 354.05,
+        "change_pct": 1.3135
       },
       {
         "symbol": "MSFT",
         "name": "마이크로소프트",
-        "price": 458.57,
-        "change_pct": 1.9044
+        "price": 476.88,
+        "change_pct": 3.9928
       },
       {
         "symbol": "NVDA",
         "name": "엔비디아",
-        "price": 130.87,
-        "change_pct": -5.72
+        "price": 129.86,
+        "change_pct": -0.7718
       },
       {
         "symbol": "TSLA",
         "name": "테슬라",
-        "price": 368.12,
-        "change_pct": -10.3568
+        "price": 364.7,
+        "change_pct": -0.929
       },
       {
         "symbol": "AMZN",
         "name": "아마존",
-        "price": 255.26,
-        "change_pct": 0.2907
+        "price": 259.43,
+        "change_pct": 1.6336
       },
       {
         "symbol": "GOOGL",
         "name": "알파벳(구글)",
-        "price": 287.75,
-        "change_pct": 0.8269
+        "price": 284.55,
+        "change_pct": -1.1121
       },
       {
         "symbol": "META",
         "name": "메타",
-        "price": 650.6,
-        "change_pct": 3.9795
+        "price": 660.62,
+        "change_pct": 1.5401
       },
       {
         "symbol": "SPY",
         "name": "S&P 500 ETF",
-        "price": 721.14,
-        "change_pct": -0.9532
+        "price": 724.36,
+        "change_pct": 0.4465
       },
       {
         "symbol": "QQQ",
         "name": "나스닥100 ETF",
-        "price": 644.16,
-        "change_pct": -1.5663
+        "price": 649.73,
+        "change_pct": 0.8647
       }
     ],
     "crypto": [
       {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "price": 47353,
-        "change_pct": -1.5057
+        "price": 47551,
+        "change_pct": 0.15036
       },
       {
         "symbol": "ETH",
         "name": "Ethereum",
-        "price": 1435.64,
-        "change_pct": -3.69641
+        "price": 1419.6,
+        "change_pct": -1.98174
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 334.95,
-        "change_pct": 8.60084
+        "price": 349.52,
+        "change_pct": 5.4735
       },
       {
-        "symbol": "XLM",
-        "name": "Stellar",
-        "price": 0.122696,
-        "change_pct": 2.72516
-      },
-      {
-        "symbol": "LEO",
-        "name": "LEO Token",
-        "price": 9.17,
-        "change_pct": 2.37334
+        "symbol": "FIGR_HELOC",
+        "name": "Figure Heloc",
+        "price": 1.059,
+        "change_pct": 3.88336
       },
       {
         "symbol": "TRX",
         "name": "TRON",
-        "price": 0.26614,
-        "change_pct": 0.32878
+        "price": 0.268222,
+        "change_pct": 0.78183
       },
       {
-        "symbol": "HYPE",
-        "name": "Hyperliquid",
-        "price": 58.97,
-        "change_pct": -6.02284
+        "symbol": "USDS",
+        "name": "USDS",
+        "price": 1,
+        "change_pct": 0.00481
+      },
+      {
+        "symbol": "LINK",
+        "name": "Chainlink",
+        "price": 7.19,
+        "change_pct": -3.16313
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 759.01,
-        "change_pct": -5.88975
+        "price": 755.81,
+        "change_pct": -2.51787
       },
       {
-        "symbol": "SOL",
-        "name": "Solana",
-        "price": 59.19,
-        "change_pct": -4.57561
+        "symbol": "ADA",
+        "name": "Cardano",
+        "price": 0.127562,
+        "change_pct": -1.37774
       },
       {
         "symbol": "BNB",
         "name": "BNB",
-        "price": 448.07,
-        "change_pct": -3.46728
+        "price": 445.92,
+        "change_pct": -1.1263
       }
     ]
   },
   "insight": {
     "paragraphs_ko": [
-      "오늘 미국 주식시장은 연방준비제도(Fed)의 금리 인상 임박과 테슬라·엔비디아 같은 대형 기술주의 동반 하락으로 혼조세를 보였다. S&P 500과 나스닥100 ETF가 각각 -0.95%, -1.57% 하락하며 광범위한 낙폭을 기록했고, 달러와 채권 수익률이 완화되는 가운데서도 기술주 약세가 시장 전반의 부담으로 작용한 것으로 해석된다.",
-      "메타는 +3.98%, 마이크로소프트는 +1.90% 상승하며 기술주 중에서도 선별적 강세를 보였다. 이는 Fed 금리 인상 불가피 속에서도 AI와 클라우드 인프라 관련 기업들의 장기 성장성에 대한 투자자 신뢰가 부분적으로 유지되고 있음을 시사한다.",
-      "테슬라(-10.36%)와 엔비디아(-5.72%)의 급락이 시장의 주요 약세 요인으로 작용했다. 테슬라는 경기 민감도가 높은 자동차 업종의 특성상 금리 인상 우려에 더욱 취약했으며, 엔비디아는 AI 반도체 수요 전망의 재평가와 함께 고평가 조정 압력을 받은 것으로 보인다. 암호화폐 시장도 비트코인(-1.51%), 이더리움(-3.70%), 솔라나(-4.58%) 등 주요 자산이 동반 하락하며 위험자산 회피 심리를 반영했다. 다만 프라이버시 코인인 모네로(+8.60%)는 규제 리스크 회피 수요와 달러 약세 기조에서 상대적 강세를 보인 것으로 해석된다. 본 내용은 투자 조언이 아닙니다."
+      "오늘 미국 주식시장은 마이크로소프트의 강한 상승이 지수를 견인하면서 완만한 상승세를 보였다. S&P 500과 나스닥100 ETF가 각각 0.45%, 0.86% 상승한 가운데, 빅테크 종목들의 엇갈린 움직임이 시장의 불확실성을 반영하고 있다.",
+      "마이크로소프트가 3.99% 상승하며 가장 강한 모습을 보였으며, 이는 AI 및 클라우드 사업에 대한 지속적인 수요 기대와 함께 연방준비제도의 금리 정책 방향에 대한 긍정적 해석으로 해석된다. 애플과 메타도 각각 1.31%, 1.54% 상승하며 기술주 강세를 뒷받침했다.",
+      "반면 엔비디아(-0.77%), 테슬라(-0.93%), 구글(-1.11%) 등 주요 기술주들이 약세를 보였으며, 이는 최근 금리 전망 변화와 개별 기업 실적에 대한 재평가 움직임으로 보인다. 특히 테슬라의 약세는 전기차 시장 경쟁 심화와 중국 수요 둔화에 대한 우려가 영향을 미친 것으로 해석된다. 본 분석은 투자 조언이 아닙니다."
     ],
     "movers": [
       {
-        "symbol": "META",
-        "name": "메타",
-        "price": 650.6,
-        "change_pct": 3.9795,
-        "type": "stock",
-        "reason_ko": "AI 인프라 수요 지속성 신뢰"
-      },
-      {
         "symbol": "MSFT",
         "name": "마이크로소프트",
-        "price": 458.57,
-        "change_pct": 1.9044,
+        "price": 476.88,
+        "change_pct": 3.9928,
         "type": "stock",
-        "reason_ko": "클라우드·AI 성장성 평가"
+        "reason_ko": "AI·클라우드 수요 기대 및 긍정적 금리 전망"
       },
       {
         "symbol": "TSLA",
         "name": "테슬라",
-        "price": 368.12,
-        "change_pct": -10.3568,
+        "price": 364.7,
+        "change_pct": -0.929,
         "type": "stock",
-        "reason_ko": "금리 인상 우려로 경기민감주 약세"
-      },
-      {
-        "symbol": "NVDA",
-        "name": "엔비디아",
-        "price": 130.87,
-        "change_pct": -5.72,
-        "type": "stock",
-        "reason_ko": "AI 반도체 고평가 조정 압력"
-      },
-      {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 334.95,
-        "change_pct": 8.60084,
-        "type": "crypto",
-        "reason_ko": "프라이버시 코인 규제회피 수요"
+        "reason_ko": "전기차 경쟁 심화 및 중국 수요 둔화"
       }
     ]
   },
   "news": [
     {
-      "headline": "Oil settles down almost 2% on mixed supply outlook - Reuters",
-      "summary": "Oil settles down almost 2% on mixed supply outlook  Reuters",
+      "headline": "Oil prices inch up amid shipping risks, even as US crude stocks rise - Reuters",
+      "summary": "Oil prices inch up amid shipping risks, even as US crude stocks rise  Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU2xEOUVaLU81akVkdzBqc0NJRVUzOElhT3RPOUE3NHhEekhwTnZVaFliT0xmQ2l6N3JOSkJ0b2ZMRnRULXNweWo2V3haQ1hLTWkzTzhoUmhxUm82UUZmRG1wS2Zja0o1OFNLSWFLeXlaemE0UDhxXzlKS1dRVEt4MGoxUFl4WHBBdDJuNjdUX3RGM1pxT2R4UHBhUWxSVDFhd1g5dUVrXzc2UGVjMm9md1AyZHZlSllk?oc=5",
-      "published_at": "2026-12-07T20:19:31.000Z",
-      "headline_ko": "유가 공급 전망 엇갈리며 거의 2% 하락",
-      "summary_ko": "유가가 불확실한 공급 전망 속에서 약 2% 하락세를 기록했다.",
-      "detail_ko": "국제유가는 공급 측면의 상충하는 신호들로 인해 약세를 나타냈다. 이란의 호르무즈 해협 유조선 피격 사건 같은 지정학적 리스크가 있는 한편, OPEC+ 감산 정책의 지속성에 대한 불확실성이 유가 상승을 제약하는 상황이다. 공급 불안정성과 수요 약세 우려가 교차하면서 유가가 약세로 마감한 것으로 보인다.",
-      "impact_ko": "유가 약세는 에너지 관련 주식과 인플레이션 기대에 하방 압력을 가할 수 있다. 다만 지정학적 긴장이 고조될 경우 유가 급등 리스크도 상존하고 있으며, 이는 Fed의 금리 결정에도 영향을 미칠 수 있다."
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZndrLXIzbmtIUEwzMjNsdzZmbUtfeFAxYjZZNDE5WUcyRHF0TU82QU9fVHpnZWctM0dORjhGemVWSW1jOFh0UkdHbHlxUWxuSVRjTWgtay04WWxFUFowVnZsa0NaN1pWUzcxbzhIZlY2ekw4X0xfZGdweFBZTmNsQ1dLbTFYVXdsQjZvNmFVYlNsNmpuVHdMRWlNZFoyWjA?oc=5",
+      "published_at": "2026-12-09T04:36:02.000Z",
+      "headline_ko": "유가, 해운 리스크 속에서도 소폭 상승 - 미국 원유 재고 증가에도 불구하고",
+      "summary_ko": "홍해 해운 차질 등 지정학적 리스크가 유가를 지탱하고 있으며, 미국 원유 재고 증가는 상승 압력을 제한하고 있다.",
+      "detail_ko": "유가는 공급 차질 우려와 재고 증가 사이의 줄다리기 상황을 보이고 있다. 해운 리스크는 단기적으로 유가를 받쳐주는 요인으로 작용하지만, 미국 원유 재고가 증가하면서 수요 약세 신호를 보내고 있다. 이는 글로벌 경제 성장 전망과 에너지 수요에 대한 시장의 엇갈린 평가를 반영하는 것으로 보인다.",
+      "impact_ko": "유가의 이러한 불안정한 움직임은 에너지 관련 기업들의 실적 전망과 인플레이션 기대에 영향을 미칠 수 있다. 특히 원유 재고 증가 추세가 지속될 경우 에너지 가격 하락 압력이 강해질 가능성이 있으며, 이는 소비자 물가 안정에 긍정적으로 작용할 수 있다."
     },
     {
-      "headline": "Dollar eases before likely Fed rate hike this week - Reuters",
-      "summary": "Dollar eases before likely Fed rate hike this week  Reuters",
+      "headline": "China's producer price inflation eases in November amid lower oil prices, soft demand - Reuters",
+      "summary": "China's producer price inflation eases in November amid lower oil prices, soft demand  Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUkpndG1uZERWa0Z2RGFEV2c4WGdEQzZXY0dMclppbm54dlJxZ0JmM0FTelgtQmN5OWlEVXViVkpIQVo1c1NVcjdkOTNqUmVOcC1ROUQzaEJ3a3V0Mk9XcU81TFlSQTFtcUhULXdqeTQ1aDVLcWpac0kySEE3S2lVQW1CaWNKWDdDZTNvVg?oc=5",
-      "published_at": "2026-12-07T19:59:23.000Z",
-      "headline_ko": "달러, 이번 주 Fed 금리 인상 임박 앞두고 약세",
-      "summary_ko": "달러가 연방준비제도의 금리 인상 가능성을 앞두고 약세를 보이고 있다.",
-      "detail_ko": "달러는 일반적으로 금리 인상 기대로 강세를 보이지만, 현재는 인상이 임박했다는 확실성 속에서 오히려 약세를 나타내고 있다. 이는 시장이 이미 금리 인상을 충분히 선반영했으며, 추가 강달러 상승 여력이 제한적이라는 판단을 반영하는 것으로 해석된다. 달러 약세는 신흥시장 자산과 원자재에 상대적으로 유리한 환경을 조성할 수 있다.",
-      "impact_ko": "달러 약세는 금 같은 달러 표시 원자재의 수요를 증가시킬 수 있으며, 신흥시장 통화와 자산에 긍정적 영향을 미칠 가능성이 있다. 반면 달러 의존도가 높은 국가의 부채 상환 부담은 완화될 수 있다."
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcTVUeE81Qjk0eHAzbmI1YXppZjJMTzVIU3k3aktvT3ZaR19CQ3h2YUVvQ0JJdUpqV3RidjdWTTJuNE5Ybmk2R2ZsNko1ZEJvcWt0bW9kcVNMa1Y2NGRuaVVrc2wtUE1ZSzlxdC1ia1hqdGMwMzk3OV9OLXphRVVrdzJ5ZG1xU3ZaUXhPY01FcklUMEdrZkhQNkNmd3RNZw?oc=5",
+      "published_at": "2026-12-09T04:30:24.000Z",
+      "headline_ko": "중국 11월 생산자물가, 유가 하락과 약한 수요 속에 상승률 둔화",
+      "summary_ko": "중국의 생산자물가 상승률이 유가 하락과 국내 수요 부진으로 인해 둔화되었다.",
+      "detail_ko": "중국 경제의 수요 약세가 명확히 드러나고 있으며, 이는 글로벌 원자재 가격 하락과 맞물려 있다. 생산자물가 둔화는 중국 기업들의 수익성 압박으로 이어질 수 있으며, 동시에 소비자 물가 안정으로 이어질 가능성도 있다. 이러한 추세는 중국의 경기 회복 속도가 예상보다 더딜 수 있음을 시사한다.",
+      "impact_ko": "중국의 약한 수요는 글로벌 원자재 및 에너지 가격에 지속적인 하락 압력을 가할 수 있다. 또한 중국 수출 기업들의 마진 압박으로 이어져 한국, 일본 등 아시아 공급망 기업들의 실적에도 부정적 영향을 미칠 가능성이 있다."
     },
     {
-      "headline": "Stocks drop with Tesla, Nvidia; yields and dollar ease ahead of Fed - Reuters",
-      "summary": "Stocks drop with Tesla, Nvidia; yields and dollar ease ahead of Fed  Reuters",
+      "headline": "India allows refiners to use Chinese ships for Gulf oil, gas imports - Reuters",
+      "summary": "India allows refiners to use Chinese ships for Gulf oil, gas imports  Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjl1dU1ObkZRWVdHZ1VuZkNpU3NJeW5JS1BtSU95X3lXS01yXzY0MHBNWGZWbzItZTYwYUZBNzY2ZHMxUlMtWm5yUGUwMTduMjFkVWhCd2Y2QmhpaThLNG9hUVRXQ3ZyZnE4WGNPQUw4bko2eGFrdl8xeG14REJkdExaOA?oc=5",
-      "published_at": "2026-12-07T18:40:49.000Z",
-      "headline_ko": "테슬라·엔비디아 동반 하락으로 주가 급락, Fed 앞두고 수익률·달러 약세",
-      "summary_ko": "테슬라와 엔비디아의 급락이 주도하면서 주식시장이 하락했으며, 동시에 채권 수익률과 달러는 약세를 보였다.",
-      "detail_ko": "기술주 중에서도 경기 민감도가 높은 테슬라와 고평가 조정 압력을 받는 엔비디아의 동반 하락이 광범위한 주가 하락을 견인했다. Fed 금리 인상 임박이라는 거시 환경에서 고성장 기술주의 현재가치 평가가 하락하는 구조적 압력이 작용한 것으로 보인다. 동시에 채권 수익률과 달러가 약세를 보인 것은 시장이 금리 인상의 경제 둔화 영향을 선반영하고 있음을 시사한다.",
-      "impact_ko": "기술주 약세는 성장주 중심의 포트폴리오에 손실을 초래할 수 있으며, 나스닥 지수의 추가 조정을 야기할 가능성이 있다. 금리 인상이 실제로 진행될 경우 고평가 기술주의 조정 압력은 더욱 심화될 수 있다."
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMTE2V2JaNlhZWU5sdXNvaDFYTGF2TERDME1uUkV0ZHAtLTQzaWMwWGlBYWNxRUo0XzhOcnpCdEJQVkZTYUViVVFqOWtOR1Q3ckt6LXFBdGZnMHpWb1pqbFBPVTF1ZXV3c2xlSDktZkNMdnYtU2VRTDJoQnZKeThlUDJ3OHd6OXhxWnd0T0VZQVpZRkVJTG5keFN5a3V1UHZmbUdTUU5raVNXeXBlQkZIRENn?oc=5",
+      "published_at": "2026-12-09T04:13:54.000Z",
+      "headline_ko": "인도, 중국 선박을 이용한 걸프만 석유·가스 수입 허용",
+      "summary_ko": "인도가 중국 선박을 활용한 걸프만 원유 및 가스 수입을 공식 허용하면서 해운 네트워크 재편이 진행 중이다.",
+      "detail_ko": "이는 인도-중국 간 에너지 무역 협력 확대를 의미하며, 기존 서방 해운 네트워크에 대한 의존도 감소를 반영한다. 지정학적 긴장 속에서 아시아 국가들이 자체 공급망을 강화하려는 움직임으로 해석되며, 특히 중국 해운업의 영향력 확대를 보여준다. 이는 글로벌 해운 시장의 구조적 변화를 시사하는 신호이다.",
+      "impact_ko": "인도의 이러한 결정은 중국 해운 기업들의 경쟁력 강화로 이어질 수 있으며, 기존 서방 해운사들의 아시아 시장 점유율 감소로 이어질 가능성이 있다. 또한 에너지 무역의 지역화 추세가 강화되면서 글로벌 무역 흐름의 재편이 가속화될 수 있다."
     },
     {
-      "headline": "Iran says four oil tankers hit mines, caught fire in Strait of Hormuz - Reuters",
-      "summary": "Iran says four oil tankers hit mines, caught fire in Strait of Hormuz  Reuters",
+      "headline": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport - Reuters",
+      "summary": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport  Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMTF4Wm9JVnVjMWJ4c3VBWm5UMzduMVpPMUkzRnZsVVRSbHlTTmg2S191cUJ1cXhSWnRXdGlscWxreFluMG1OSnRzWmtuaERRVUJkMzdsRGhCNm9mcjQ5dG9xX09ldGlfLWxfTjIwMlVvT1h5RHl0Zm83cXdoM1ZjTzBHdWpWRjNKbXIwRmtBcV9fMUVwYUhlLWhUdTVVSTY2ZS1DbWtmSQ?oc=5",
-      "published_at": "2026-12-07T18:09:03.000Z",
-      "headline_ko": "이란, 호르무즈 해협에서 유조선 4척이 기뢰에 피격돼 화재 발생했다고 주장",
-      "summary_ko": "이란이 호르무즈 해협에서 유조선 4척이 기뢰에 의해 피격되고 화재가 발생했다고 발표했다.",
-      "detail_ko": "호르무즈 해협은 전 세계 해상 석유 운송의 약 20~30%가 통과하는 전략적 요충지이다. 이란의 주장이 사실이라면 이는 중동 지정학적 긴장의 고조를 의미하며, 해상 운송로의 안전성 우려로 이어질 수 있다. 이러한 사건은 유가 급등 리스크를 높이는 요인으로 작용할 수 있으며, 글로벌 에너지 공급망의 불안정성을 증대시킨다.",
-      "impact_ko": "호르무즈 해협의 안전 위협이 현실화될 경우 유가는 급등할 수 있으며, 이는 인플레이션 재상승 우려로 이어질 수 있다. 또한 해운 보험료 상승과 운송 비용 증가는 글로벌 공급망에 부정적 영향을 미칠 가능성이 있다."
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzU1QkpLWmhfNFNMSUl3QXhOdktjNHVWX2ZqZ3BlQmFxM3VzX3FQellUTWpaalJTZFoxcE4tR1Y5M3pGVTNDYmZXbkxOLXE0RUY3cTJLZWNoVHJBYko1dnJvMlBvOVVPWWNWTDlDc2ZlS0lPRXBiQ1o0T2RuQ3JhY1lqSlMwaXBwa2tJUg?oc=5",
+      "published_at": "2026-12-08T20:54:29.000Z",
+      "headline_ko": "베센트 재무장관, 이란 경제 붕괴 상태라며 신규 석유 수송 제재 강조",
+      "summary_ko": "미국 재무장관이 이란에 대한 추가 석유 수송 제재가 이란 경제를 붕괴 상태로 몰아가고 있다고 언급했다.",
+      "detail_ko": "미국의 이란 제재 정책이 강화되고 있으며, 특히 석유 수송 부문에 대한 압박이 심화되고 있다. 이는 이란의 주요 외화 수입원인 석유 수출을 직접 제한하는 조치로, 이란 경제에 심각한 타격을 주고 있다. 이러한 제재는 중동 지역의 에너지 공급 불안정성을 높이는 요인으로 작용할 수 있다.",
+      "impact_ko": "이란 석유 수출 감소는 글로벌 원유 공급 감소로 이어져 유가 상승 압력을 가할 수 있다. 또한 중동 지역의 지정학적 긴장이 고조되면서 에너지 시장의 변동성이 확대될 가능성이 있으며, 이는 에너지 관련 기업들의 실적과 투자 심리에 영향을 미칠 수 있다."
     },
     {
-      "headline": "Sterling steadies after trough as markets focus on Fed meeting - Reuters",
-      "summary": "Sterling steadies after trough as markets focus on Fed meeting  Reuters",
+      "headline": "COMMENTARY: China's crude oil imports roar in November, but may whimper by January - Reuters",
+      "summary": "COMMENTARY: China's crude oil imports roar in November, but may whimper by January  Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNejNmQ3BEUkZmNUM3WENaelNkMjAxWTJGNndqM3FwbkZWZVJPNGo1NmJJNHhvZndXd2JwTTllcndncmxYbS1RT0ZDYnY5ZjF0bndMcWwwMFE0RHJSaFl0RWtmdEZiYjd1TFB3Tkh6S18ta0V0RVlVX0JfR0FhcG1CM01mYTRrcE9WUHhYUE16ZldPZEE5YmpoMEppRDhWVmpyX1c4?oc=5",
-      "published_at": "2026-12-07T14:08:50.000Z",
-      "headline_ko": "파운드화, Fed 회의 초점 속에서 저점 이후 안정세",
-      "summary_ko": "파운드화가 저점에서 반등한 후 안정세를 유지하고 있으며, 시장의 관심이 Fed 회의에 집중되어 있다.",
-      "detail_ko": "파운드화는 최근 약세를 보였으나 현재 저점에서 반등하는 모습을 보이고 있다. 이는 영국 경제 지표의 개선이나 상대적 가치 평가 회복 등의 요인이 작용했을 가능성이 있다. 다만 글로벌 시장의 주된 관심이 Fed의 금리 결정에 집중되면서 파운드화의 움직임은 상대적으로 제한적인 상황이다.",
-      "impact_ko": "파운드화의 안정은 영국 수입품의 가격 상승 압력을 완화할 수 있으며, 영국 기업의 국제 경쟁력에 긍정적 영향을 미칠 수 있다. 다만 Fed의 금리 결정 결과에 따라 파운드화의 향후 방향성이 크게 영향받을 가능성이 있다."
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaGdkRmVmMUlmdnNCUkNqVUdiQzVsTGRDVjNHak1PNzVIUW9sUFhIUTZGWmszTlVuYnpnWkZNblNZVmxoamdpY1hEZFY1eEJsUVE2TXZQb0FjdUgxc3drbXRmdFFsMGJaUFUxNFlIc3B3S3dtMzhndTl6X2pqXy1FZURwbHpZWXVKS0I5bVlYcFY5V3hjbnBhcGVDb1YtZmNzcFlLaWs4ZXZfbUJIYVlBd0NSOEttbGRaTFRlX0x1UkZCSzFBMmU5S2FB?oc=5",
+      "published_at": "2026-12-08T13:00:44.000Z",
+      "headline_ko": "중국의 11월 원유 수입 급증, 1월 이후 약세 전망",
+      "summary_ko": "중국이 11월 원유 수입을 대폭 늘렸으나, 1월부터는 수입 감소가 예상되고 있다.",
+      "detail_ko": "중국의 원유 수입 패턴은 계절성과 경제 사이클을 반영하고 있다. 11월의 수입 급증은 겨울철 난방 수요와 전략 비축유 충당 등의 요인으로 보이며, 이후 수입 감소는 약한 경제 성장 전망과 재고 충분 상황을 반영한다. 이는 중국 경제의 약세 신호를 더욱 명확히 보여주는 지표이다.",
+      "impact_ko": "중국 원유 수입의 계절적 하락은 글로벌 원유 수요 약세로 이어져 유가 하락 압력을 가할 수 있다. 또한 중국의 에너지 수요 약화는 호주, 인도네시아 등 에너지 수출국들의 경기 전망을 악화시킬 수 있으며, 이는 아시아 신흥국 자산에 부정적 영향을 미칠 가능성이 있다."
     },
     {
-      "headline": "Jobs report may resurface Fed debate over health of US labor market but won't stop rate hike - Reuters",
-      "summary": "Jobs report may resurface Fed debate over health of US labor market but won't stop rate hike  Reuters",
+      "headline": "Indian shares pause ahead of Fed decision as IT, auto counter financials drop - Reuters",
+      "summary": "Indian shares pause ahead of Fed decision as IT, auto counter financials drop  Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc21jcWhvVTFPWW1Gc0NZbzd0UGQ2c0RLNndJc2VIZ0F5UDI0THIweVVkLXhnTzZaWHktRUEtcjlCdFRpZ0I1ZGV4YU9TWmZOM3BfX185S1R0S1VkVnhRUTBvVFpWeDdzb3FJWUlQVFNnd0liYVBGQ05SaUF4d3RkTDVkSm15cHY2MXZydVdwSlNzT3VIWkwza3NkM1NqWG1PSXpDZEJwT1NiT0RiaEJWR005MDJPQUJsWWIwVmpQa2VSUQ?oc=5",
-      "published_at": "2026-12-07T12:26:29.000Z",
-      "headline_ko": "고용 통계가 Fed의 노동시장 건전성 논쟁을 재점화할 수 있지만 금리 인상은 막지 못할 것",
-      "summary_ko": "고용 통계가 미국 노동시장의 건전성에 대한 논쟁을 불러일으킬 수 있으나, 이것이 Fed의 금리 인상 결정을 저지하지는 못할 것으로 예상된다.",
-      "detail_ko": "미국의 고용 데이터는 노동시장의 현 상태를 평가하는 중요한 지표이다. 고용 통계의 결과에 따라 Fed 내부에서 노동시장 건전성에 대한 해석이 달라질 수 있으며, 이는 정책 입장에 영향을 미칠 수 있다. 그러나 현재의 인플레이션 상황과 거시 경제 여건을 고려할 때, 고용 통계의 약세가 나타나더라도 Fed의 금리 인상 결정을 저지할 가능성은 낮은 것으로 평가된다.",
-      "impact_ko": "고용 통계가 약할 경우 경기 둔화 우려가 증폭되어 주식시장에 하방 압력을 가할 수 있다. 반면 강한 고용 통계는 인플레이션 지속성 우려를 높여 금리 인상 폭의 확대 가능성을 시사할 수 있다."
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYS1VRzVhVTJOYlBhQTd2R0ZXdWg3OVJDcFA5UWlwNHBVS2FMQjFNRWt6WkJGSGk3MmQyZFA1TXVFbXJ0Z3ZiRjgtNUxhVW5uaHBQWTA4YXhBaUc5bHQ5WE1RZkt2MGFwM0JoemczZkRMZVNsazU5WGhWbmVleVNZUE96OWlYZkFGYzluMUxtb0dZUGxIclcxN3FR?oc=5",
+      "published_at": "2026-12-08T10:27:28.000Z",
+      "headline_ko": "인도 주식시장, 연방준비제도 결정 앞두고 보합 - IT·자동차주 약세, 금융주 낙폭",
+      "summary_ko": "인도 주식시장이 미국 연방준비제도의 금리 결정을 앞두고 IT와 자동차 등 주요 섹터의 약세로 인해 보합세를 보이고 있다.",
+      "detail_ko": "인도 시장이 글로벌 금리 정책 변화에 민감하게 반응하고 있으며, 특히 IT와 자동차 같은 경기 민감 섹터가 약세를 보이고 있다. 이는 금리 인상 우려와 글로벌 경제 성장 둔화에 대한 투자자들의 불안감을 반영한다. 금융주의 낙폭은 금리 인상 시나리오에서도 수익성 개선이 제한적일 수 있다는 시장의 평가를 시사한다.",
+      "impact_ko": "미국 연방준비제도의 금리 정책이 인도를 포함한 신흥국 자산에 미치는 영향이 커지고 있으며, 금리 인상 시 신흥국 자본 유출 가능성이 높아질 수 있다. 또한 인도의 IT 기업들이 글로벌 수요 약화에 노출되어 있어 실적 부진이 지속될 가능성이 있다."
     },
     {
-      "headline": "Norway's government limits future Arctic oil drilling to secure backing for budget - Reuters",
-      "summary": "Norway's government limits future Arctic oil drilling to secure backing for budget  Reuters",
+      "headline": "ECB would only help France if market panics, Lane says - Reuters",
+      "summary": "ECB would only help France if market panics, Lane says  Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcmVLbmJveTYzb3FaN1VqUGFHWk5wRF9mSWVmMlp3Qk40SENMZ1AtM1RPRDI0Yms5azdsUlM4RFAyWHpiclYzb0F0Y2IwX0JUOG9RazVGamVHaXV1RVkwcUxFSXBFM2hxSm1YN1VvMEdoZ0ZDVFBEY2Y1VVI2Wlg4ZlNzRi1aTU9PMk5HMjlGTlY3UDNsM1NaMTBZT2xYQmRSLVRBVFdDVWtmUQ?oc=5",
-      "published_at": "2026-12-07T11:32:07.000Z",
-      "headline_ko": "노르웨이 정부, 예산안 지지 확보를 위해 향후 북극 석유 시추 제한",
-      "summary_ko": "노르웨이 정부가 예산안 통과를 위해 향후 북극 지역의 석유 시추를 제한하기로 결정했다.",
-      "detail_ko": "노르웨이는 석유 수출국이면서도 환경 정책에 진보적인 입장을 유지하고 있다. 정부가 북극 석유 시추를 제한하기로 한 것은 환경 정책을 중시하는 정치 세력과의 타협을 통해 예산안 통과를 확보하려는 전략으로 해석된다. 이는 장기적으로 글로벌 석유 공급의 감소 추세를 강화하는 신호로 작용할 수 있다.",
-      "impact_ko": "북극 석유 시추 제한은 글로벌 석유 공급 감소를 의미하며, 이는 장기적 유가 상승 압력으로 작용할 수 있다. 또한 에너지 전환 정책의 가속화를 신호하는 것으로, 재생에너지 관련 투자와 정책에 긍정적 영향을 미칠 가능성이 있다."
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb0FybktsYllzdFgydzhXMG1nZjl5dUZHUEd4QUZydGVXY0dGOW5TMVpNc3VZTDlaNkZzdjhXUUJJc3pjcFFMTWhZLUJZNHNOQ0tJeGljdDhSZ1lzNFI2RmMwbGtnUDk5RXIxZGtMMnBfZzV6dzJuVjlvaU1HLUJRU1RHYnY2b1dIdjZ1YS1rYktsY1daeGZZZC1rNnU1cEI0MHN1RmZ0QWpnUQ?oc=5",
+      "published_at": "2026-12-08T08:10:01.000Z",
+      "headline_ko": "ECB 레인 이사, 프랑스 지원은 시장 패닉 시에만 가능하다고 언급",
+      "summary_ko": "유럽중앙은행(ECB)의 필립 레인 이사가 프랑스에 대한 금융 지원은 시장 패닉 상황에서만 개입할 수 있다는 입장을 밝혔다.",
+      "detail_ko": "ECB가 프랑스의 재정 위기에 대해 제한적인 입장을 취하고 있으며, 이는 유로존 내 재정 규율에 대한 강한 의지를 반영한다. 레인 이사의 발언은 프랑스가 자체 재정 개혁을 통해 문제를 해결해야 한다는 메시지로 해석되며, 이는 유로존 내 정치적 긴장을 높일 수 있다. 현재 프랑스의 재정 상황이 즉각적인 시장 패닉 수준은 아니라는 평가를 함축하고 있다.",
+      "impact_ko": "ECB의 소극적 입장은 프랑스 국채 수익률 상승 압력으로 이어질 수 있으며, 이는 프랑스 정부의 차입 비용 증가로 이어질 가능성이 있다. 또한 유로존 내 재정 위기 우려가 고조될 경우 유로화 약세와 유럽 주식시장의 변동성 확대로 이어질 수 있다."
     },
     {
-      "headline": "Russia says OPEC+ to continue with current oil output quotas into 2027 - Reuters",
-      "summary": "Russia says OPEC+ to continue with current oil output quotas into 2027  Reuters",
+      "headline": "Morning Bid: The Fed after 'peak Trump' - Reuters",
+      "summary": "Morning Bid: The Fed after 'peak Trump'  Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVG83Ykt2a3Q2bmlvVDB0bTdmNXo3eklxUTJpYXprTDhPa2w2cmt5Sl9KN3lHdjZOVDBoaU1GUVFjQkkzdUZLMnloM3NJZk9yWmp1czFHb1VWM3FWM24ycGpZQmpNVlRnbjFpeDNCWFhaR2ZxTUhOS1RmT1J5R0VJTXQyaFp6TnJ2TUtKNGUyanRLaEE5VmZ1VG5Qc0g3bXNuQ3BiWkxabTVJVmhVS0p6UXJkVnJNdHNGRnc?oc=5",
-      "published_at": "2026-12-07T10:55:09.000Z",
-      "headline_ko": "러시아, OPEC+ 회원국들이 2027년까지 현재의 석유 감산 쿼터를 유지할 것이라고 발표",
-      "summary_ko": "러시아가 OPEC+ 회원국들이 2027년까지 현재의 석유 감산 쿼터를 계속 유지하기로 합의했다고 밝혔다.",
-      "detail_ko": "OPEC+의 감산 정책은 유가 지지의 핵심 요소이다. 러시아의 발표에 따르면 현재의 감산 수준이 2027년까지 지속될 것으로 예상되며, 이는 글로벌 석유 공급의 인위적 제약이 장기간 유지될 것을 의미한다. 다만 지정학적 긴장과 개별 회원국의 이해관계 변화에 따라 실제 이행 여부는 불확실할 수 있다.",
-      "impact_ko": "OPEC+ 감산 쿼터의 지속은 유가의 구조적 지지 요인으로 작용할 수 있으며, 에너지 인플레이션의 재상승 리스크를 높일 수 있다. 또한 이는 에너지 관련 기업의 수익성 개선에 긍정적 영향을 미칠 가능성이 있다."
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEenpzUGFqdVp0aXExUFpyWU9hcXI3MmJMQ2Q5bWtSbXg2YVdFdjJEVjF3QjZleGkxWlM0aUo2al9feU5tNTRhSlVDQWJZX2RjcTYzRXB2RmZkQ3FKR21iNGEyU1NkNVZYb1owUUdlNUtmNmNIeXlxY3NUS0ZPWVE?oc=5",
+      "published_at": "2026-12-08T05:39:14.000Z",
+      "headline_ko": "아침 시황: '피크 트럼프' 이후 연방준비제도의 방향성",
+      "summary_ko": "트럼프 정책의 정점을 지난 이후 미국 연방준비제도의 금리 정책 방향이 시장의 주요 초점이 되고 있다.",
+      "detail_ko": "트럼프 정책의 영향이 정점에 도달했다는 평가가 나오면서, 시장의 관심이 연방준비제도의 금리 정책으로 옮겨가고 있다. 이는 정치적 불확실성이 감소하는 대신 통화 정책 불확실성이 증가할 수 있음을 의미한다. 금리 인상 또는 인하 결정이 향후 자산 가격과 경제 성장 전망에 미칠 영향이 매우 크다는 점에서 시장의 초점이 집중되고 있다.",
+      "impact_ko": "연방준비제도의 금리 정책 방향은 글로벌 자산 가격, 달러 강세, 신흥국 자본 흐름에 광범위한 영향을 미칠 수 있다. 금리 인상 시나리오는 기술주와 성장주에 부정적이며, 인하 시나리오는 위험자산 선호로 이어질 가능성이 있다. 따라서 연방준비제도의 정책 신호가 향후 시장 방향을 결정하는 핵심 변수가 될 것으로 예상된다."
     }
   ],
   "calendar": [
