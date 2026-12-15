@@ -1,247 +1,255 @@
 {
-  "generated_at": "2026-12-14T15:06:42.961Z",
+  "generated_at": "2026-12-15T15:53:29.154Z",
   "stale_sections": [],
   "market": {
     "stocks": [
       {
         "symbol": "AAPL",
         "name": "애플",
-        "price": 339.63,
-        "change_pct": 0.2894
+        "price": 328.89,
+        "change_pct": -1.1363
       },
       {
         "symbol": "MSFT",
         "name": "마이크로소프트",
-        "price": 439.93,
-        "change_pct": 0.0045
+        "price": 428.07,
+        "change_pct": -0.028
       },
       {
         "symbol": "NVDA",
         "name": "엔비디아",
-        "price": 128.35,
-        "change_pct": 0.643
+        "price": 121.13,
+        "change_pct": -2.0142
       },
       {
         "symbol": "TSLA",
         "name": "테슬라",
-        "price": 365.9,
-        "change_pct": 4.7914
+        "price": 369.12,
+        "change_pct": 1.8065
       },
       {
         "symbol": "AMZN",
         "name": "아마존",
-        "price": 255.59,
-        "change_pct": 1.2679
+        "price": 254.66,
+        "change_pct": 0.5449
       },
       {
         "symbol": "GOOGL",
         "name": "알파벳(구글)",
-        "price": 273.06,
-        "change_pct": 1.5659
+        "price": 266.08,
+        "change_pct": -0.1913
       },
       {
         "symbol": "META",
         "name": "메타",
-        "price": 686.21,
-        "change_pct": -0.1644
+        "price": 670.79,
+        "change_pct": 1.7675
       },
       {
         "symbol": "SPY",
         "name": "S&P 500 ETF",
-        "price": 710.51,
-        "change_pct": 0.7401
+        "price": 694.89,
+        "change_pct": -0.3642
       },
       {
         "symbol": "QQQ",
         "name": "나스닥100 ETF",
-        "price": 648.84,
-        "change_pct": 1.291
+        "price": 632.59,
+        "change_pct": 0.125
       }
     ],
     "crypto": [
       {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "price": 46905,
-        "change_pct": -2.19075
+        "price": 45081,
+        "change_pct": -3.98184
       },
       {
         "symbol": "ETH",
         "name": "Ethereum",
-        "price": 1462.13,
-        "change_pct": -1.31065
-      },
-      {
-        "symbol": "HYPE",
-        "name": "Hyperliquid",
-        "price": 63.2,
-        "change_pct": 2.72151
-      },
-      {
-        "symbol": "TRX",
-        "name": "TRON",
-        "price": 0.278498,
-        "change_pct": 0.76428
-      },
-      {
-        "symbol": "SOL",
-        "name": "Solana",
-        "price": 57.94,
-        "change_pct": 0.55225
+        "price": 1384.38,
+        "change_pct": -5.06107
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 341.97,
-        "change_pct": 0.31876
+        "price": 350.94,
+        "change_pct": 2.9372
+      },
+      {
+        "symbol": "USDS",
+        "name": "USDS",
+        "price": 0.999793,
+        "change_pct": -0.00115
+      },
+      {
+        "symbol": "USDC",
+        "name": "USDC",
+        "price": 0.99963,
+        "change_pct": -0.01406
+      },
+      {
+        "symbol": "USDE",
+        "name": "Ethena USDe",
+        "price": 0.999441,
+        "change_pct": -0.0332
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 705.04,
-        "change_pct": -3.39879
+        "price": 611.38,
+        "change_pct": -12.29941
       },
       {
-        "symbol": "FIGR_HELOC",
-        "name": "Figure Heloc",
-        "price": 1.038,
-        "change_pct": -2.33275
+        "symbol": "DOGE",
+        "name": "Dogecoin",
+        "price": 0.04477849,
+        "change_pct": -5.57048
       },
       {
         "symbol": "WBT",
         "name": "WhiteBIT Coin",
-        "price": 48.6,
-        "change_pct": -1.72209
+        "price": 46.58,
+        "change_pct": -4.07318
       },
       {
-        "symbol": "XLM",
-        "name": "Stellar",
-        "price": 0.121686,
-        "change_pct": -1.48764
+        "symbol": "SOL",
+        "name": "Solana",
+        "price": 55.43,
+        "change_pct": -3.886
       }
     ]
   },
   "insight": {
     "paragraphs_ko": [
-      "오늘 미국 주식시장은 기술주 중심으로 혼조세를 보였다. 테슬라가 4.79% 급등하며 강세를 주도했고, 엔비디아도 0.64% 상승했으나, 메타는 소폭 하락하며 빅테크 내 선별적 움직임이 나타났다. 전반적으로 S&P 500과 나스닥100 ETF가 각각 0.74%, 1.29% 상승하며 시장 심리는 긍정적인 흐름을 유지했다.",
-      "테슬라의 급등은 기술주 중심의 위험자산 선호 심리가 강화되고 있음을 시사한다. 달러 강세와 금리 인상 우려 속에서도 성장성 높은 기업에 대한 투자 수요가 지속되는 것으로 해석되며, 이는 인플레이션 우려에도 불구하고 시장이 여전히 기술 섹터의 장기 성장성을 평가하고 있다는 신호로 보인다.",
-      "암호화폐 시장은 비트코인과 이더리움이 각각 2.19%, 1.31% 하락하며 약세를 보였다. 달러 강세와 중앙은행의 금리 인상 우려가 확대되면서 위험자산인 암호화폐에 대한 회피 심리가 작용한 것으로 보인다. 특히 프라이버시 코인인 제캐시(ZEC)가 3.40% 급락한 것은 규제 리스크와 거시 경제 불확실성이 복합적으로 영향을 미친 것으로 해석되며, 이는 투자 조언이 아닙니다."
+      "오늘 미국 주식시장은 기술주 중심으로 약세를 보였다. 나스닥100 ETF(QQQ)는 소폭 상승했으나 S&P 500 ETF(SPY)는 하락했으며, 특히 엔비디아(-2.01%)와 애플(-1.14%)이 낙폭을 주도했다. 이는 미국 인플레이션 데이터 발표 앞두고 금리 전망에 대한 불확실성이 커지면서 나타난 것으로 해석된다.",
+      "테슬라(+1.81%)와 메타(+1.77%)는 상대적으로 강세를 유지했다. 테슬라의 경우 트럼프 행정부의 에너지 정책(중국으로의 석유 수출 협상)이 경기 부양 기대감을 높이면서 긍정적으로 작용한 것으로 보인다. 메타 역시 광고 시장 회복 기대와 AI 투자 모멘텀이 지속되는 가운데 상대적 강세를 보인 것으로 판단된다.",
+      "암호화폐 시장은 광범위한 하락세를 기록했다. 비트코인(-3.98%)과 이더리움(-5.06%)이 동반 하락한 가운데, 프라이버시 코인인 지캐시(ZEC, -12.30%)와 모네로(XMR, +2.94%)는 대조적 움직임을 보였다. 지캐시의 급락은 규제 리스크와 달러 강세에 따른 위험자산 회피 심리가 복합적으로 작용한 것으로 해석되며, 모네로의 소폭 상승은 상대적으로 규제 우려가 낮은 프라이버시 코인으로의 자금 이동을 시사한다. 본 분석은 투자 조언이 아닙니다."
     ],
     "movers": [
       {
         "symbol": "TSLA",
         "name": "테슬라",
-        "price": 365.9,
-        "change_pct": 4.7914,
+        "price": 369.12,
+        "change_pct": 1.8065,
         "type": "stock",
-        "reason_ko": "기술주 강세, 위험자산 선호"
+        "reason_ko": "트럼프 에너지 정책 기대감"
       },
       {
-        "symbol": "BTC",
-        "name": "Bitcoin",
-        "price": 46905,
-        "change_pct": -2.19075,
-        "type": "crypto",
-        "reason_ko": "달러 강세, 금리 인상 우려"
+        "symbol": "META",
+        "name": "메타",
+        "price": 670.79,
+        "change_pct": 1.7675,
+        "type": "stock",
+        "reason_ko": "AI 투자 모멘텀 지속"
+      },
+      {
+        "symbol": "NVDA",
+        "name": "엔비디아",
+        "price": 121.13,
+        "change_pct": -2.0142,
+        "type": "stock",
+        "reason_ko": "금리 불확실성으로 기술주 약세"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 705.04,
-        "change_pct": -3.39879,
+        "price": 611.38,
+        "change_pct": -12.29941,
         "type": "crypto",
-        "reason_ko": "규제 리스크, 거시 불확실성"
+        "reason_ko": "규제 리스크와 달러 강세 영향"
       }
     ]
   },
   "news": [
     {
-      "headline": "Should you add gold to your portfolio in 2027?",
-      "summary": "A strong dollar and higher interest rates can weigh on gold prices. Here’s what investors should consider before adding gold to their portfolios.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/14/should-you-invest-in-gold-in-2027.html",
-      "published_at": "2026-12-14T14:01:20.000Z",
-      "headline_ko": "2027년 포트폴리오에 금을 추가해야 할까?",
-      "summary_ko": "강한 달러와 높은 금리는 금 가격에 부담을 줄 수 있으며, 투자자들은 금을 포트폴리오에 추가하기 전에 이러한 요소들을 고려해야 한다.",
-      "detail_ko": "금 투자의 매력도는 거시경제 환경에 따라 크게 좌우된다. 달러 강세는 금의 국제 가격을 상대적으로 비싸게 만들어 수요를 억제하고, 높은 금리 환경에서는 금리 수익을 주지 않는 금의 기회비용이 증가한다. 따라서 현재와 같이 달러가 강하고 금리가 높은 환경에서는 금의 투자 매력이 제한될 수 있다는 점을 투자자들이 인식해야 한다는 의미다.",
-      "impact_ko": "금 가격에 대한 약세 전망이 강화될 수 있으며, 이는 금 관련 ETF와 채굴 기업들의 주가에 부정적 영향을 미칠 가능성이 있다. 또한 인플레이션 헤지 자산으로서의 금의 역할이 약화되면서 포트폴리오 다각화 전략에 변화를 가져올 수 있다."
+      "headline": "Oil prices fall on surplus concerns, even as Saudi Arabia cuts output - Reuters",
+      "summary": "Oil prices fall on surplus concerns, even as Saudi Arabia cuts output  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQThWa2w2VEJsZ1RtUHE5SzY1cGdTMlJvZXJXUDJUVlltYWg0RV9wajJNTG1LV2NUWXUwQ0hXRk80blJucko4bUNaVUdxZ3d1ckd3RUR2Ty1QUjN1TE1QbkFEWGNtcnppcnVOMVZ6dnBBSlhvaHhNSDYtTWFnRWhPOU1aMlNFcWpCaEVfSFNNSW04SmtMQ25MQm9BaU41RGJWMU9BSEp4b2ZITkli?oc=5",
+      "published_at": "2026-12-15T13:56:18.000Z",
+      "headline_ko": "유가 하락, 사우디 감산에도 공급 과잉 우려 지배",
+      "summary_ko": "사우디아라비아의 감산에도 불구하고 유가는 공급 과잉 전망으로 인해 하락세를 보이고 있다.",
+      "detail_ko": "글로벌 석유 시장에서 공급 과잉에 대한 우려가 주요 산유국의 감산 정책을 상쇄하고 있는 상황이다. 사우디아라비아가 11월 생산량을 대폭 감축했음에도 불구하고, 시장은 여전히 공급 초과 상태가 지속될 것으로 예상하고 있다. 이는 글로벌 경기 둔화 전망과 미국 셰일유 생산 증가 등이 복합적으로 작용한 결과로 보인다.",
+      "impact_ko": "유가 하락은 에너지 관련 주식과 인플레이션 전망에 긍정적 영향을 미칠 수 있으나, 산유국의 재정 수입 감소로 이어질 수 있다. 또한 에너지 가격 하락은 연준의 금리 인하 가능성을 높일 수 있으며, 이는 기술주와 성장주에 긍정적으로 작용할 가능성이 있다."
     },
     {
-      "headline": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
-      "summary": "Musalem spoke Monday to CNBC and voiced a hawkish tone on inflation.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
-      "published_at": "2026-12-14T14:00:44.000Z",
-      "headline_ko": "세인트루이스 연방준비은행 총재, 인플레이션 통제를 위해 '추가 인상' 필요",
-      "summary_ko": "무살렘 총재가 CNBC와의 인터뷰에서 인플레이션에 대해 강경한 입장을 표명하며 추가 금리 인상의 필요성을 시사했다.",
-      "detail_ko": "연방준비제도의 주요 인사가 인플레이션 통제를 위한 추가 금리 인상 필요성을 언급한 것은 현재의 금리 수준이 충분하지 않다는 판단을 반영한다. 이는 시장이 금리 인하 시점을 예상하는 것과 상충되는 신호로, 중앙은행의 정책 기조가 여전히 제한적(restrictive)이라는 점을 강조한다. 무살렘의 발언은 연준 내 보수적 성향의 입장을 대표하는 것으로 보인다.",
-      "impact_ko": "금리 인상 가능성이 높아지면서 채권 수익률이 상승할 수 있고, 이는 주식과 암호화폐 같은 위험자산에 대한 투자 수요를 억제할 가능성이 있다. 또한 달러 강세가 지속될 가능성이 높아져 국제 상품 가격과 신흥시장 자산에 부정적 영향을 미칠 수 있다."
+      "headline": "Gold gains 1% as US yields ease ahead of inflation data - Reuters",
+      "summary": "Gold gains 1% as US yields ease ahead of inflation data  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5",
+      "published_at": "2026-12-15T12:25:25.000Z",
+      "headline_ko": "금 1% 상승, 미국 수익률 하락과 인플레이션 데이터 발표 앞두고",
+      "summary_ko": "미국 국채 수익률이 하락하면서 금값이 1% 상승했으며, 인플레이션 데이터 발표를 앞두고 변동성이 높아질 것으로 예상된다.",
+      "detail_ko": "금은 명목 수익률과 역의 관계를 가지고 있는데, 미국 국채 수익률이 하락하면서 금의 상대적 매력도가 높아진 것으로 해석된다. 인플레이션 데이터 발표 앞두고 시장이 금리 경로에 대한 불확실성을 반영하고 있으며, 이는 안전자산인 금에 대한 수요를 증가시키는 요인으로 작용했다.",
+      "impact_ko": "금값 상승은 인플레이션 헤지 수단으로서의 금의 역할을 강화할 수 있으며, 향후 인플레이션 데이터에 따라 금리 전망이 재조정될 가능성이 높다. 금리 인하 기대감이 커질 경우 금값은 추가 상승할 수 있으나, 예상보다 높은 인플레이션이 발표될 경우 금값은 하락 압력을 받을 수 있다."
     },
     {
-      "headline": "Oil rebounds from 4-month lows on continued attacks in Middle East - Reuters",
-      "summary": "Oil rebounds from 4-month lows on continued attacks in Middle East  Reuters",
+      "headline": "UK job market softens ahead of BoE decision, data worries resurface - Reuters",
+      "summary": "UK job market softens ahead of BoE decision, data worries resurface  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNWk3X2NYblhMdmhIc1B6MlZXWnJBREI4SkZEa3V5ckVQUklhNE9oR25NcVRJTUNUQVUxZlVlY0p3UE1wcTRkVzB3dkNSQWFhZHdBbjJtYW5OSm5ka043a09GTG1KUVdTTmVDR3A0cGxUNHQ2bkRqbWhGQUNtellRakxreE0zR2lFbEpRRzgyZw?oc=5",
+      "published_at": "2026-12-15T09:12:38.000Z",
+      "headline_ko": "영국 고용시장 약화, 영란은행 결정 앞두고 데이터 우려 재점화",
+      "summary_ko": "영국의 고용시장이 약화되고 있으며, 영란은행의 금리 결정을 앞두고 경제 데이터에 대한 우려가 다시 대두되고 있다.",
+      "detail_ko": "영국 노동시장의 약세는 경제 성장 둔화의 신호로 해석될 수 있으며, 이는 영란은행의 금리 인하 가능성을 높일 수 있다. 고용 약화는 소비 심리 위축으로 이어질 수 있으며, 이는 인플레이션 압력을 완화하는 요인으로 작용할 수 있다. 영란은행은 인플레이션 관리와 경기 부양 사이에서 정책 결정을 해야 하는 상황에 직면해 있다.",
+      "impact_ko": "영국 고용 약화는 파운드화 약세로 이어질 가능성이 있으며, 이는 영국 기업의 수출 경쟁력을 높일 수 있다. 영란은행의 금리 인하 가능성이 높아지면 글로벌 금리 인하 사이클이 강화될 수 있으며, 이는 신흥시장 자산과 성장주에 긍정적으로 작용할 수 있다."
+    },
+    {
+      "headline": "Oil steady, near 4-month lows on forecasts of oil surplus - Reuters",
+      "summary": "Oil steady, near 4-month lows on forecasts of oil surplus  Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFlmTG1pZkViOENRS1BubGd1S1d2RkRFNm5sbFdYRTdhSVI1Q0RwbHJ1SkZVUGJ4T1luZnFVbkdoWUMtdXdIR3kxbndIM1dPMjd3MjFQOFR2LXpBUFRMekFqckxGNUNydGZtRkFrVW1DNHplbHJvOHZGU2VWREtwZDBzY2ZQT2pSdnBmY3JUTWcwQThIZTE4Z0l1WXAyWnBDMkRlZzlrZ3A?oc=5",
-      "published_at": "2026-12-14T12:41:04.000Z",
-      "headline_ko": "중동 공격 지속으로 유가 4개월 저점에서 반등",
-      "summary_ko": "중동 지역의 계속된 공격으로 인해 유가가 4개월 저점에서 반등했다.",
-      "detail_ko": "중동의 지정학적 긴장이 고조되면서 석유 공급 차질에 대한 우려가 재점화되고 있다. 이란의 탱커 공격 범위 확대와 같은 사건들이 발생하면서 글로벌 석유 시장의 공급 리스크가 현실화되고 있다. 유가의 반등은 이러한 지정학적 리스크 프리미엄이 가격에 반영되고 있음을 의미한다.",
-      "impact_ko": "유가 상승은 에너지 관련 기업들의 수익성 개선으로 이어질 수 있으나, 동시에 인플레이션 압력을 높여 중앙은행의 금리 인상 우려를 증가시킬 가능성이 있다. 또한 항공사, 운송업 등 에너지 비용에 민감한 산업들의 수익성을 악화시킬 수 있다."
+      "published_at": "2026-12-14T20:29:23.000Z",
+      "headline_ko": "유가 안정, 4개월 최저치 근처에서 공급 과잉 전망 지속",
+      "summary_ko": "유가가 4개월 최저치 근처에서 안정세를 보이고 있으며, 공급 과잉 전망이 계속되고 있다.",
+      "detail_ko": "유가의 약세 기조가 지속되고 있으며, 시장은 글로벌 공급 과잉 상황이 단기간에 해소되지 않을 것으로 예상하고 있다. 사우디아라비아의 감산 노력에도 불구하고, 미국 셰일유 생산과 기타 산유국의 증산이 공급 과잉을 상쇄하고 있는 상황이다. 이는 글로벌 경기 전망 약화와 에너지 수요 부진이 주요 배경이 되고 있다.",
+      "impact_ko": "유가의 저가 기조는 소비자 물가 안정에 긍정적으로 작용할 수 있으며, 중앙은행의 금리 인하 가능성을 높일 수 있다. 다만 산유국의 재정 악화와 에너지 기업의 수익성 저하로 이어질 수 있으며, 이는 에너지 관련 주식과 신흥시장 통화에 부정적 영향을 미칠 수 있다."
     },
     {
-      "headline": "Gold falls as rising oil prices stoke rate hike fears - Reuters",
-      "summary": "Gold falls as rising oil prices stoke rate hike fears  Reuters",
+      "headline": "Trump says US working on deal to send oil to China - Reuters",
+      "summary": "Trump says US working on deal to send oil to China  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYURFLVRwTDdXdWExeWM4MVYyY3hlTkxfTTdNZ2pib01Eb2s5ajBrLXRWdmVyWHJqTXVNM1NKdlg1V0N4akFSZ292OEFsT2N5Tk50Um1xNWZITUZuSWRhc1JHeVlZYkpleWoxcXpLN0lGUUdqTDJQN3lRTldjUlNDRWNyckktWFRaZjRzeHhySFJxWC1HekxVQ2ZZTE8?oc=5",
+      "published_at": "2026-12-14T19:33:59.000Z",
+      "headline_ko": "트럼프, 미국의 중국 석유 수출 협상 진행 중이라고 발표",
+      "summary_ko": "트럼프 대통령이 미국이 중국으로의 석유 수출 협상을 진행 중이라고 밝혔다.",
+      "detail_ko": "미국의 중국 석유 수출은 에너지 외교와 무역 정책의 중요한 부분이 될 수 있으며, 이는 미중 관계 개선의 신호로 해석될 수 있다. 미국의 셰일유 생산 증가로 인한 수출 여력이 있는 상황에서, 중국이라는 대규모 시장으로의 수출은 미국 에너지 기업의 수익성 향상으로 이어질 수 있다. 이는 또한 글로벌 에너지 시장의 공급 구조 변화를 의미할 수 있다.",
+      "impact_ko": "미국의 중국 석유 수출 협상 진행은 미국 에너지 기업의 실적 개선 기대감을 높일 수 있으며, 이는 에너지 관련 주식에 긍정적으로 작용할 수 있다. 또한 미중 무역 긴장 완화 신호로 해석될 수 있으며, 이는 글로벌 경기 전망 개선과 위험자산 선호 심리를 강화할 수 있다. 다만 협상 결과에 따라 시장 반응이 달라질 수 있다."
+    },
+    {
+      "headline": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets - Reuters",
+      "summary": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets  Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5",
-      "published_at": "2026-12-14T11:10:55.000Z",
-      "headline_ko": "유가 상승이 금 가격 하락 초래, 금리 인상 우려 확산",
-      "summary_ko": "유가 상승으로 인한 인플레이션 우려가 금리 인상 가능성을 높이면서 금 가격이 하락했다.",
-      "detail_ko": "유가와 금 가격 간의 역의 관계가 명확하게 드러나고 있다. 유가 상승은 인플레이션 압력을 높이고, 이는 중앙은행의 금리 인상 필요성을 강화한다. 금리 인상 환경에서는 금의 기회비용이 증가하므로 금 가격이 하락하는 메커니즘이 작동하고 있다. 이는 거시경제 변수들이 자산 가격에 미치는 연쇄적 영향을 보여주는 사례다.",
-      "impact_ko": "금 가격의 추가 하락 가능성이 있으며, 이는 금 채굴 기업들의 주가 하락으로 이어질 수 있다. 또한 인플레이션 헤지 자산으로서의 금의 효과가 약화되면서 포트폴리오 구성 전략의 재검토가 필요할 수 있다."
+      "published_at": "2026-12-14T19:19:33.000Z",
+      "headline_ko": "금 하락, 달러 강세와 높은 에너지 가격이 강경 연준 베팅 부추겨",
+      "summary_ko": "달러 강세와 에너지 가격 상승이 연준의 강경 기조 베팅을 강화하면서 금값이 하락했다.",
+      "detail_ko": "금값은 달러 가치와 역의 관계를 가지고 있는데, 달러 강세는 금의 상대적 가치를 하락시킨다. 에너지 가격 상승은 인플레이션 재점화 우려를 불러일으키며, 이는 연준의 금리 인상 기대감을 높이는 요인으로 작용했다. 시장이 연준의 강경한 금리 기조를 예상하면서 명목 수익률 상승 기대감이 커지고, 이는 금의 매력도를 감소시키는 결과로 이어졌다.",
+      "impact_ko": "금값 하락은 인플레이션 헤지 수단으로서의 금의 역할이 약화되고 있음을 시사하며, 시장이 금리 인상 가능성을 높게 평가하고 있음을 의미한다. 에너지 가격 상승이 지속될 경우 인플레이션 압력이 재개될 수 있으며, 이는 연준의 금리 인상 기간을 연장할 수 있다. 반대로 에너지 가격이 다시 하락할 경우 금값은 반등할 가능성이 있다."
     },
     {
-      "headline": "COMMENTARY: Gulf oil exports stall as Iran expands tanker strike range - Reuters",
-      "summary": "COMMENTARY: Gulf oil exports stall as Iran expands tanker strike range  Reuters",
+      "headline": "UK, said to oppose UAE diplomat for top UN job, says it will push stance at G20 - Reuters",
+      "summary": "UK, said to oppose UAE diplomat for top UN job, says it will push stance at G20  Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSTMwMmgtM3Z6cmZaUlFQVWJ0UVNkT0NhVlE4VUlZUi1seWdNcTNLb0xlLThkaklPby1NZS0yMjhkQjluU0dQLTZXeTEtU1kwdU41dC12a0Z5STdHdVFJM0dURVotVmNMekozZXJDQjhwUWVZSklJMjQ4LUFSaGZfLVlIMnh3NnhlR1ZhdldvbDV6YTBfcjBQOVlvLXJwNlJONjJ2cEFSb1RxWm93RUhDUUpZS0lsMkY3dXZHU3pZOEhnZw?oc=5",
-      "published_at": "2026-12-14T11:01:41.000Z",
-      "headline_ko": "이란의 탱커 공격 범위 확대로 걸프만 석유 수출 정체",
-      "summary_ko": "이란이 탱커 공격 범위를 확대하면서 걸프만 지역의 석유 수출이 정체되고 있다.",
-      "detail_ko": "이란의 해상 공격 범위 확대는 중동 지역의 지정학적 긴장이 심화되고 있음을 의미한다. 걸프만은 전 세계 석유 공급의 중요한 허브이므로, 이 지역의 수출 차질은 글로벌 에너지 시장에 직접적인 영향을 미친다. 이러한 공급 리스크는 유가 변동성을 높이고 에너지 가격 상승 압력을 지속시킬 가능성이 높다.",
-      "impact_ko": "석유 공급 차질이 심화될 경우 유가가 추가 상승할 수 있으며, 이는 전 세계적인 인플레이션 압력으로 작용할 가능성이 있다. 또한 해운 보험료 상승과 운송 비용 증가로 인해 글로벌 무역 비용이 상승할 수 있다."
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQazBJZVFUZ2JSYlZUSG5xU21LcGswVDNubUhOTGt4amdldDl6WnhnTm1hX0l1SnpkTWFpeC0xdi01WWZXckVHQ1FtdTRRTkdhU2x6aW9WejlsMGU2U2laMmdLQjV3aDFFbEZ4bEthMFVlU2lyNjJ4bXVNSTV5ZHNLUHVaVTVkLUZiMXlfRy1GR1pFbGMtTUJDVnBlTnZoREdhalFDU0NDSWJmSnBLMnVoclJR?oc=5",
+      "published_at": "2026-12-14T18:04:54.000Z",
+      "headline_ko": "영국, UAE 외교관의 UN 최고위직 반대 입장 G20에서 추진",
+      "summary_ko": "영국이 UAE 외교관의 UN 최고위직 임명에 반대하는 입장을 G20에서 추진할 계획이다.",
+      "detail_ko": "이는 국제 외교와 다자간 기구의 리더십 선택에 관한 정치적 갈등을 반영하고 있다. 영국의 반대 입장은 특정 국가의 인권 기록이나 국제 관계 등 다양한 요인에 기반할 수 있으며, G20이라는 주요 경제 포럼에서 이 문제를 제기하는 것은 외교적 영향력을 행사하려는 시도로 해석된다.",
+      "impact_ko": "이러한 외교적 갈등은 단기적으로 시장에 직접적인 영향을 미치기는 어려울 것으로 보이나, 국제 관계의 긴장을 반영할 수 있다. 다만 G20 내 의견 불일치가 심화될 경우 국제 경제 협력 체계에 부정적 영향을 미칠 수 있으며, 이는 글로벌 경제 정책 조율을 어렵게 할 수 있다."
     },
     {
-      "headline": "Bank of England set to raise rates again to tackle Iran war inflation risks - Reuters",
-      "summary": "Bank of England set to raise rates again to tackle Iran war inflation risks  Reuters",
+      "headline": "Saudi Arabia cuts oil production sharply in November - Reuters",
+      "summary": "Saudi Arabia cuts oil production sharply in November  Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZEdiZUlfZ0tEOTNlWHh0UEpqeW9fMWNjY2ozMDRvcGl2dV9selFLdEI4cUtubV9nc1hyZkJLREllV19VQ2UxazIyODk5RTlSWGNVbVpJNXVscXBuc0RDZzZjbWlLQjFrdS1ZOUpJMHEwMGFtVTFaUmVHMUpLVjh6VmRUNWhBLS1zS1E1WFduSzFyTjBBM2JDUHhMUmY1dTNHQndlWFpkMzFiLTdrZXZ4VkctV1B4eTIwM0ltVUVKdTViMDJ4N3llNHFBcXp2N0NMdm5zeEtTWHJMeWZIdXRsUQ?oc=5",
-      "published_at": "2026-12-14T07:23:21.000Z",
-      "headline_ko": "영국 중앙은행, 이란 전쟁 인플레이션 리스크 대응 위해 금리 인상 추진",
-      "summary_ko": "영국 중앙은행이 이란 전쟁으로 인한 인플레이션 리스크에 대응하기 위해 금리 인상을 추진할 계획이다.",
-      "detail_ko": "중동 지정학적 긴장이 글로벌 중앙은행의 정책 결정에 직접 영향을 미치고 있다. 영국 중앙은행이 이란 관련 인플레이션 리스크를 명시적으로 언급하며 금리 인상을 추진하는 것은 지정학적 리스크가 실제 통화정책 결정에 반영되고 있음을 보여준다. 이는 에너지 가격 상승이 단순한 상품 가격 변동을 넘어 거시경제 정책까지 영향을 미치는 상황을 의미한다.",
-      "impact_ko": "영국의 금리 인상은 파운드화 강세로 이어질 가능성이 있으며, 이는 국제 자본 흐름에 영향을 미칠 수 있다. 또한 다른 선진국 중앙은행들도 유사한 인플레이션 압력에 직면하면서 글로벌 금리 인상 사이클이 강화될 가능성이 있다."
-    },
-    {
-      "headline": "Dollar advances as traders await slew of key central bank decisions - Reuters",
-      "summary": "Dollar advances as traders await slew of key central bank decisions  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM1ZuUGYwSEtEc3d3RUtreXp1YmpsSEZWYzUxT0p2azQ2Sm5PVWdZR3pPUmlOR3ZZMVJORGF4N3BfZXBQTWVrRmo3Zk1xeEVYQTF1WTlzTTA5WXFSYzdpLU9xUnJLTXVSUWlaUF9ObHZwVlZndm9LTDlXTmFrTlVuS1o0X3dscGZ1OEk5c1NPRHVuT29qN1ZFT1dUNkx2VkVaT1ZEOTd4SGdEdlE?oc=5",
-      "published_at": "2026-12-14T05:54:28.000Z",
-      "headline_ko": "주요 중앙은행 결정 대기 속 달러 강세 지속",
-      "summary_ko": "트레이더들이 주요 중앙은행의 정책 결정을 기다리는 가운데 달러가 강세를 보이고 있다.",
-      "detail_ko": "달러 강세는 현재의 불확실한 거시경제 환경에서 안전자산으로서의 달러의 매력이 높아지고 있음을 반영한다. 주요 중앙은행들의 금리 결정이 임박한 상황에서 트레이더들이 달러 포지션을 강화하고 있는 것으로 보인다. 이는 금리 인상 우려와 지정학적 리스크가 복합적으로 작용하여 달러 수요를 높이고 있다는 의미다.",
-      "impact_ko": "달러 강세는 신흥시장 자산과 상품 가격에 부정적 영향을 미칠 가능성이 있으며, 특히 달러 표시 부채를 가진 신흥국들의 재정 부담을 증가시킬 수 있다. 또한 달러 강세는 금과 암호화폐 같은 대체자산의 가격을 하락시킬 가능성이 있다."
-    },
-    {
-      "headline": "Lee Majors, star of TV's 'Six Million Dollar Man' and 'Fall Guy,' dies at 87 - Reuters",
-      "summary": "Lee Majors, star of TV's 'Six Million Dollar Man' and 'Fall Guy,' dies at 87  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX2loMTd2RDJhdy12TXZlWml2SUlnVnZ0WXBmVE1HcHNwMUhoWDVrak5pZmNHb3dhaFhGX2ZRQ191V2prZ19aWG1BbWxpaXRwSFFvYnJyTFI5VFB0c0FaYUROSzZEajlLbkVSbjA5WnhSRi1nQklUM05mMmF2R3k5WlR1SEhycTFXZlZZTmZyM2hJREk4Q0JidVpiaHEzNWo4bl9CY2ZR?oc=5",
-      "published_at": "2026-12-13T17:48:47.000Z",
-      "headline_ko": "'육백만불의 사나이' 주인공 리 메이저스, 향년 87세로 별세",
-      "summary_ko": "TV 드라마 '육백만불의 사나이'와 '폴 가이'의 주인공 리 메이저스가 87세의 나이로 사망했다.",
-      "detail_ko": "이 뉴스는 엔터테인먼트 산업의 인물 부고로, 금융시장과 직접적인 연관성이 없는 사회 뉴스다. 리 메이저스는 1970~1980년대 미국 대중문화의 아이콘이었던 배우로, 그의 별세는 문화사적 의미를 가질 수 있으나 경제나 시장에 미치는 영향은 제한적이다.",
-      "impact_ko": "이 뉴스는 금융시장이나 경제에 직접적인 영향을 미치지 않을 것으로 예상된다. 다만 관련 엔터테인먼트 회사나 방송사의 콘텐츠 재방영 수요 증가로 인한 간접적 효과가 있을 수 있으나, 시장 전반에 미치는 파급효과는 미미할 것으로 보인다."
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQWhXcWNydDNIdl9Ld2l5WmJIRHpzV2wyOGtxVEU0NWdqZUI1N09lM2tST0h1MEFHdXZIanlzOWU0WU5LX1FHMGxQcmRaVmtILWpZR1VseE1ja2JBMXpwb3UwRFRqODFwN2xnRU1QejVjQzhGT2FwTWd5QUx0czRyU1V2UzlnUHF3T0dYU3IwTnpDaDA1QVQtQU9GWUJBVnJVbXY5RzZ3?oc=5",
+      "published_at": "2026-12-14T15:06:52.000Z",
+      "headline_ko": "사우디아라비아, 11월 석유 생산량 대폭 감축",
+      "summary_ko": "사우디아라비아가 11월 석유 생산량을 대폭 감축했다.",
+      "detail_ko": "사우디아라비아의 감산은 OPEC+ 협약의 일환으로 진행되고 있으며, 유가 지지를 위한 전략적 결정으로 해석된다. 그러나 앞서 언급된 뉴스들에서 보듯이, 이러한 감산 노력에도 불구하고 글로벌 공급 과잉 우려가 지속되고 있다. 이는 미국 셰일유 생산 증가와 기타 산유국의 증산이 사우디의 감산 효과를 상쇄하고 있음을 의미한다.",
+      "impact_ko": "사우디의 감산은 유가 지지 의도를 반영하고 있으나, 시장의 공급 과잉 전망이 강할 경우 유가 상승 효과가 제한될 수 있다. 장기적으로 사우디의 감산이 지속될 경우 유가 안정화에 기여할 수 있으나, 단기적으로는 글로벌 공급 구조 변화가 더 큰 영향을 미칠 가능성이 높다."
     }
   ],
   "calendar": [
