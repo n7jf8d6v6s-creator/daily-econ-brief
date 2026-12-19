@@ -1,263 +1,255 @@
 {
-  "generated_at": "2026-12-18T01:08:30.842Z",
+  "generated_at": "2026-12-19T00:59:17.334Z",
   "stale_sections": [],
   "market": {
     "stocks": [
       {
         "symbol": "AAPL",
         "name": "애플",
-        "price": 328.73,
-        "change_pct": 0.6614
+        "price": 337.76,
+        "change_pct": 2.7469
       },
       {
         "symbol": "MSFT",
         "name": "마이크로소프트",
-        "price": 439.2,
-        "change_pct": 4.0044
+        "price": 452.15,
+        "change_pct": 2.9485
       },
       {
         "symbol": "NVDA",
         "name": "엔비디아",
-        "price": 137.77,
-        "change_pct": 11.7537
+        "price": 141.22,
+        "change_pct": 2.5042
       },
       {
         "symbol": "TSLA",
         "name": "테슬라",
-        "price": 376.03,
-        "change_pct": 3.43
+        "price": 393.33,
+        "change_pct": 4.6007
       },
       {
         "symbol": "AMZN",
         "name": "아마존",
-        "price": 259.43,
-        "change_pct": 3.6518
+        "price": 264.38,
+        "change_pct": 1.908
       },
       {
         "symbol": "GOOGL",
         "name": "알파벳(구글)",
-        "price": 279.92,
-        "change_pct": 5.2331
+        "price": 282.49,
+        "change_pct": 0.9181
       },
       {
         "symbol": "META",
         "name": "메타",
-        "price": 703.8,
-        "change_pct": 3.8191
+        "price": 712.46,
+        "change_pct": 1.2305
       },
       {
         "symbol": "SPY",
         "name": "S&P 500 ETF",
-        "price": 719.14,
-        "change_pct": 3.3024
+        "price": 727.39,
+        "change_pct": 1.1472
       },
       {
         "symbol": "QQQ",
         "name": "나스닥100 ETF",
-        "price": 667.39,
-        "change_pct": 4.4527
+        "price": 677.9,
+        "change_pct": 1.5748
       }
     ],
     "crypto": [
       {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "price": 45201,
-        "change_pct": 1.07387
+        "price": 46183,
+        "change_pct": 2.3032
       },
       {
         "symbol": "ETH",
         "name": "Ethereum",
-        "price": 1451.63,
-        "change_pct": 5.21474
-      },
-      {
-        "symbol": "LINK",
-        "name": "Chainlink",
-        "price": 7.57,
-        "change_pct": 8.06562
-      },
-      {
-        "symbol": "ADA",
-        "name": "Cardano",
-        "price": 0.129744,
-        "change_pct": 7.46836
-      },
-      {
-        "symbol": "XLM",
-        "name": "Stellar",
-        "price": 0.120935,
-        "change_pct": 6.27635
-      },
-      {
-        "symbol": "XRP",
-        "name": "XRP",
-        "price": 0.772767,
-        "change_pct": 4.66314
+        "price": 1542.5,
+        "change_pct": 6.46264
       },
       {
         "symbol": "HYPE",
         "name": "Hyperliquid",
-        "price": 62.84,
-        "change_pct": -3.43629
+        "price": 66.23,
+        "change_pct": 5.48975
       },
       {
-        "symbol": "LEO",
-        "name": "LEO Token",
-        "price": 8.97,
-        "change_pct": -1.59751
+        "symbol": "DOGE",
+        "name": "Dogecoin",
+        "price": 0.04878182,
+        "change_pct": 5.48564
       },
       {
-        "symbol": "TRX",
-        "name": "TRON",
-        "price": 0.278968,
-        "change_pct": -0.335
+        "symbol": "LINK",
+        "name": "Chainlink",
+        "price": 7.96,
+        "change_pct": 5.44458
+      },
+      {
+        "symbol": "SOL",
+        "name": "Solana",
+        "price": 59.17,
+        "change_pct": 4.9339
+      },
+      {
+        "symbol": "XLM",
+        "name": "Stellar",
+        "price": 0.119323,
+        "change_pct": -1.2677
+      },
+      {
+        "symbol": "USDS",
+        "name": "USDS",
+        "price": 0.999839,
+        "change_pct": -0.02683
+      },
+      {
+        "symbol": "USDC",
+        "name": "USDC",
+        "price": 0.999646,
+        "change_pct": 0.02036
       },
       {
         "symbol": "USDE",
         "name": "Ethena USDe",
-        "price": 0.999041,
-        "change_pct": -0.03198
+        "price": 0.999493,
+        "change_pct": 0.04616
       }
     ]
   },
   "insight": {
     "paragraphs_ko": [
-      "오늘 미국 주식시장은 광범위한 상승세를 보였으며, 특히 기술주와 AI 관련 종목이 강한 모멘텀을 주도했다. S&P 500 ETF(SPY)가 3.3% 상승하고 나스닥100 ETF(QQQ)가 4.45% 올라가며 위험자산 선호 심리가 강하게 작용한 것으로 해석된다.",
-      "엔비디아(NVDA)가 11.75%의 급등으로 가장 눈에 띄는 상승을 기록했으며, 마이크로소프트(MSFT)와 알파벳(GOOGL)도 각각 4%, 5.23% 상승했다. 이는 AI 산업에 대한 지속적인 수요 기대와 기술 대형주들의 실적 개선 전망이 반영된 것으로 보인다.",
-      "암호화폐 시장에서도 이더리움(ETH)이 5.21%, 체인링크(LINK)가 8.07%, 카르다노(ADA)가 7.47% 상승하며 강세를 보였다. 이는 위험자산 선호 심리 확대와 함께 스마트 컨트랙트 플랫폼과 오라클 솔루션에 대한 기관 수요 증가가 영향을 미친 것으로 해석된다. 반면 하이퍼리퀴드(HYPE)는 3.44% 하락했으나, 제공된 뉴스와의 직접적 연결고리가 명확하지 않아 시장 기술적 조정으로 보인다. 본 내용은 투자 조언이 아닙니다."
+      "오늘 미국 주식시장은 전반적으로 상승세를 보였으며, 특히 기술주와 성장주가 강세를 주도했다. S&P 500 ETF(SPY)는 1.15% 상승했고, 나스닥100 ETF(QQQ)는 1.57% 올랐으나, 이는 일부 대형주의 강한 상승에 의해 견인된 것으로 보인다.",
+      "테슬라(TSLA)가 4.6% 급등하며 가장 눈에 띄는 상승률을 기록했고, 마이크로소프트(MSFT)도 2.95% 올랐으며 애플(AAPL)도 2.75% 상승했다. 이는 AI 관련 기술주에 대한 긍정적 심리와 함께, 뉴욕 연방준비제도 총재의 'AI 주도 인플레이션이 더 높은 금리를 요구할 수 있다'는 발언이 오히려 AI 투자 필요성을 강조하는 것으로 해석되는 측면이 있다.",
+      "암호화폐 시장에서는 이더리움(ETH)이 6.46% 급등하며 가장 강한 상승률을 보였고, 하이퍼리퀴드(HYPE), 도지코인(DOGE), 체인링크(LINK), 솔라나(SOL) 등이 4~5% 대의 동반 상승을 기록했다. 이는 위험자산 선호 심리가 강화되면서 비트코인(BTC)의 2.3% 상승에 이어 알트코인들이 추종 상승하는 패턴으로 보이며, 특히 스마트 컨트랙트 플랫폼과 오라클 토큰들이 강세를 보인 것은 기술주 강세와 맞물린 위험자산 회귀 현상으로 해석된다. 본 분석은 투자 조언이 아닙니다."
     ],
     "movers": [
       {
-        "symbol": "NVDA",
-        "name": "엔비디아",
-        "price": 137.77,
-        "change_pct": 11.7537,
+        "symbol": "TSLA",
+        "name": "테슬라",
+        "price": 393.33,
+        "change_pct": 4.6007,
         "type": "stock",
-        "reason_ko": "AI 수요 기대로 급등"
+        "reason_ko": "기술주 강세 및 AI 투자 심리 강화"
       },
       {
         "symbol": "MSFT",
         "name": "마이크로소프트",
-        "price": 439.2,
-        "change_pct": 4.0044,
+        "price": 452.15,
+        "change_pct": 2.9485,
         "type": "stock",
-        "reason_ko": "기술주 강세 주도"
-      },
-      {
-        "symbol": "GOOGL",
-        "name": "알파벳(구글)",
-        "price": 279.92,
-        "change_pct": 5.2331,
-        "type": "stock",
-        "reason_ko": "대형 기술주 상승장"
+        "reason_ko": "AI 기술 선도 기업으로서의 긍정 심리"
       },
       {
         "symbol": "ETH",
         "name": "Ethereum",
-        "price": 1451.63,
-        "change_pct": 5.21474,
+        "price": 1542.5,
+        "change_pct": 6.46264,
         "type": "crypto",
-        "reason_ko": "위험자산 선호 심리"
+        "reason_ko": "위험자산 선호 심화로 인한 알트코인 강세"
       },
       {
-        "symbol": "LINK",
-        "name": "Chainlink",
-        "price": 7.57,
-        "change_pct": 8.06562,
+        "symbol": "SOL",
+        "name": "Solana",
+        "price": 59.17,
+        "change_pct": 4.9339,
         "type": "crypto",
-        "reason_ko": "스마트 컨트랙트 수요"
+        "reason_ko": "스마트 컨트랙트 플랫폼 동반 상승"
       }
     ]
   },
   "news": [
+    {
+      "headline": "Oil set for weekly gain on Middle East tanker attacks - Reuters",
+      "summary": "Oil set for weekly gain on Middle East tanker attacks  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5",
+      "published_at": "2026-12-18T20:23:40.000Z",
+      "headline_ko": "중동 유조선 공격으로 유가 주간 상승세 지속",
+      "summary_ko": "중동 지역 유조선 공격 사건이 유가 상승을 견인하고 있으며, 이러한 지정학적 긴장이 주간 내내 유가를 지탱하고 있다.",
+      "detail_ko": "중동 지역의 해상 운송로 불안정성이 심화되면서 원유 공급 리스크가 높아지고 있다. 유조선 공격은 글로벌 에너지 시장에서 공급 차질 우려를 야기하며, 이는 유가 상승 압력으로 작용한다. 지정학적 긴장이 지속될 경우 에너지 가격 변동성이 확대될 가능성이 있다.",
+      "impact_ko": "유가 상승은 에너지 관련 기업의 수익성 개선으로 이어질 수 있으나, 동시에 인플레이션 압력을 가중시켜 중앙은행의 금리 인상 우려를 높일 수 있다. 또한 운송 및 물류 비용 상승으로 인한 기업 마진 압박이 광범위한 산업에 영향을 미칠 가능성이 있다."
+    },
+    {
+      "headline": "Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade",
+      "summary": "Financials have gone nowhere for a year. Pollyanna would see that glass as half full.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/bank-stocks-appear-to-be-pricing-in-a-recession-setting-up-a-potentially-lucrative-trade.html",
+      "published_at": "2026-12-18T18:15:23.000Z",
+      "headline_ko": "은행주가 경기침체 시나리오를 선반영하며 수익 거래 기회 형성",
+      "summary_ko": "금융주가 1년간 횡보하면서 경기침체 우려를 이미 가격에 반영한 것으로 보이며, 이는 역으로 수익 거래 기회를 제시할 수 있다.",
+      "detail_ko": "금융 섹터의 장기 부진은 시장이 경기 둔화 시나리오를 이미 선반영했음을 시사한다. 은행주의 저평가 상태는 경기가 예상보다 회복되거나 금리 환경이 개선될 경우 반등의 여지가 있음을 의미한다. 금융주의 밸류에이션이 이미 약세 시나리오를 충분히 반영했다면, 긍정적 뉴스에 대한 상승 탄력이 클 수 있다.",
+      "impact_ko": "금융주의 저평가 상태가 지속되면 가치 투자자들의 관심이 집중될 가능성이 있으며, 경기 회복 신호가 나타날 경우 금융 섹터의 급반등으로 이어질 수 있다. 반면 경기침체가 실제로 심화되면 현재의 저평가도 충분하지 않을 수 있어 추가 하락 리스크가 존재한다."
+    },
+    {
+      "headline": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+      "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+      "published_at": "2026-12-18T15:02:49.000Z",
+      "headline_ko": "연방준비제도, 금리 신호 방식 재검토 중 '닷플롯' 대체 방안 모색",
+      "summary_ko": "미 중앙은행이 오랫동안 사용해온 '닷플롯' 제도의 미래가 불확실해지면서 새로운 금리 신호 체계 도입을 검토 중이다.",
+      "detail_ko": "닷플롯은 연방준비제도 위원들의 금리 전망을 시각화하는 도구로, 시장이 통화정책 방향을 예측하는 데 중요한 역할을 해왔다. 그러나 최근 경제 환경의 불확실성 증대와 시장의 과도한 반응 등의 문제로 인해 이 제도의 유효성에 대한 의문이 제기되고 있다. 새로운 신호 체계의 도입은 통화정책 커뮤니케이션의 명확성과 효율성을 개선하려는 시도로 해석된다.",
+      "impact_ko": "금리 신호 체계의 변화는 시장의 금리 전망 해석 방식을 근본적으로 바꿀 수 있으며, 초기에는 시장 혼란을 야기할 가능성이 있다. 새로운 체계가 더 명확한 신호를 제공한다면 장기적으로 시장 변동성을 감소시킬 수 있으나, 전환 과정에서 금리 기대치의 급변으로 인한 자산 가격 변동성이 확대될 수 있다."
+    },
+    {
+      "headline": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+      "summary": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+      "published_at": "2026-12-18T14:32:22.000Z",
+      "headline_ko": "뉴욕 연준 총재, AI 주도 인플레이션이 더 높은 금리를 요구할 수 있다고 경고",
+      "summary_ko": "뉴욕 연방준비제도 총재 윌리엄스는 AI가 경제 수요를 창출하면서 물가 상승을 유발하고 있으며, 이에 따라 더 높은 금리가 필요할 수 있다고 지적했다.",
+      "detail_ko": "AI 기술의 급속한 확산은 기업과 소비자의 수요를 증가시키는 긍정적 측면이 있지만, 동시에 인플레이션 압력을 야기할 수 있다는 우려가 제기되고 있다. 전통적인 인플레이션 요인과 달리 AI 관련 수요 증가는 공급 측면의 제약과 맞물리면서 물가 상승을 초래할 수 있다. 이는 연준이 금리 인상 경로를 재검토해야 할 가능성을 시사한다.",
+      "impact_ko": "AI 주도 인플레이션 우려는 시장의 금리 인상 기대를 높일 수 있으며, 이는 채권 수익률 상승과 성장주 밸류에이션 압박으로 이어질 가능성이 있다. 그러나 동시에 AI 기술 기업들의 수익 성장 전망이 강하다면, 금리 인상 우려가 AI 관련 주식의 강세를 완전히 억누르지는 못할 수 있다."
+    },
+    {
+      "headline": "UAE stocks slide as Iran strikes oil tankers and denies serious US talks - Reuters",
+      "summary": "UAE stocks slide as Iran strikes oil tankers and denies serious US talks  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbjloblotR184U1RHSWc4QWpZdW9IcmdrbTBTRXpQbmtoT29hazZZLTFuLUdUMVZOMWN4ZFlFbFZJV2pLYjZsMWJSV3ZUY3lrVFNSR1hsd2JVTFZtVjJzNEg3V3EtMGk5OU9qTmhMRGFJWGNscXNsSzhadGRpU1haNHhoTm40bVdMNjBfdVZKZTRBcXdQVXh4UW1RUnhFWEJldWY5X3FiZXNiRWR2YUZpd19sd21LY0dPdjA0?oc=5",
+      "published_at": "2026-12-18T13:34:39.000Z",
+      "headline_ko": "이란의 유조선 공격으로 UAE 주식 하락, 미국과의 진지한 협상 부인",
+      "summary_ko": "이란이 유조선을 공격하면서 UAE 주식시장이 하락했으며, 이란은 미국과의 진지한 협상이 없다고 부인했다.",
+      "detail_ko": "중동 지역의 지정학적 긴장이 고조되면서 역내 금융시장이 부정적 영향을 받고 있다. UAE는 중동의 금융 허브로서 지역 안정성에 민감하며, 이란과의 긴장 고조는 투자자 심리를 악화시킨다. 미국과의 협상 부인은 외교적 해결 가능성을 낮추고 군사적 긴장 지속 가능성을 높인다.",
+      "impact_ko": "중동 지역의 지정학적 불안정성이 심화되면 역내 금융시장의 변동성이 확대될 수 있으며, 글로벌 에너지 시장에도 파급 영향을 미칠 가능성이 있다. 또한 외교적 해결 가능성이 낮아질수록 장기적인 지역 리스크 프리미엄이 상승할 수 있어, 국제 유가와 안전자산 수요에 영향을 미칠 수 있다."
+    },
+    {
+      "headline": "EXCLUSIVE: Chinese, Indian refiners seek to loosen terms in Gulf oil contracts - Reuters",
+      "summary": "EXCLUSIVE: Chinese, Indian refiners seek to loosen terms in Gulf oil contracts  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRFVsSEs4N1hmS3hrbE02QTJISm8tR2lYX3c3TmpENDEwNkN1b2t6UnFNMm0tMFh0NElXT0RRRU56alVxNjZlNTJPUERuVWpXYzF2RGxaeTdXTXhjVl9aNVFEZVNTSFJmX3NMeTVqT2t1ZVhtWmVrQlhycGhEVGJCb2NVS3dwMjFDckZwSkhBdy1EekJUNFRTcG16TlZJbWU2NXhJVmx3RFI1SGRHZGtIcWdR?oc=5",
+      "published_at": "2026-12-18T08:08:14.000Z",
+      "headline_ko": "중국·인도 정유사, 중동 원유 계약 조건 완화 추진",
+      "summary_ko": "중국과 인도의 정유사들이 중동 산유국과의 원유 공급 계약에서 더 유리한 조건을 얻기 위해 협상을 진행 중이다.",
+      "detail_ko": "아시아 주요 정유사들이 중동 산유국과의 계약 재협상을 추진하는 것은 글로벌 에너지 시장의 구조 변화를 반영한다. 중국과 인도의 에너지 수요가 여전히 높지만, 공급 과잉 우려와 재정 압박으로 인해 더 나은 가격 조건을 요구하고 있다. 이는 산유국의 협상력 약화와 정제 산업의 경쟁 심화를 시사한다.",
+      "impact_ko": "정유사들의 계약 조건 개선 추진이 성공할 경우 아시아 지역의 정제 마진이 개선되어 정유 기업의 수익성이 향상될 수 있다. 반면 산유국의 수익 감소로 이어져 중동 지역의 재정 상황에 영향을 미칠 수 있으며, 이는 역내 경제 성장과 투자 심리에 부정적 영향을 줄 가능성이 있다."
+    },
+    {
+      "headline": "US in early talks to send oil to China for refining, energy secretary says - Reuters",
+      "summary": "US in early talks to send oil to China for refining, energy secretary says  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ0hCM3FCR0VCbkdvWTBDbkNqUkVJMURLM1JSTU5peGt2ZjR0MXUtZWJyZHVaQW5VTE9uLWdNNGc0S1ZZQkVRel9pSnFQYkdnSkZUSjdYS3lfSUt1d1NObnIxQVU0X3dRMDAwa2tFMHJxVFctSjl4b1UyQkxwQ1dTbjM2NzNPVnZsZnN1Y3pBR3hhcy14aDhmcWtjb3hDY2hZLVlqbm1admJUNTFlRk1WbFF3?oc=5",
+      "published_at": "2026-12-17T21:38:33.000Z",
+      "headline_ko": "미국, 중국으로의 원유 수출 초기 협상 진행 중",
+      "summary_ko": "미국 에너지부 장관이 미국 원유를 중국으로 보내 정제하는 방안에 대한 초기 협상을 진행 중이라고 밝혔다.",
+      "detail_ko": "미국의 원유 수출 정책이 새로운 차원으로 진화하고 있으며, 중국과의 에너지 협력 가능성이 논의되고 있다. 이는 미국의 에너지 자급률 향상과 중국의 정제 능력 활용이라는 상호 이익을 추구하는 움직임으로 해석된다. 다만 미중 무역 긴장 속에서 에너지 협력이 실현되려면 정치적 합의가 필요하다.",
+      "impact_ko": "미국과 중국 간 원유 거래가 실현될 경우 글로벌 에너지 무역 흐름이 재편될 수 있으며, 미국 에너지 기업의 수출 기회 확대로 이어질 수 있다. 또한 중국의 정제 산업 활용도 증가로 아시아 정유 시장의 공급 구조에 변화를 가져올 수 있으나, 미중 관계의 불확실성으로 인해 협상 진행이 지연될 가능성도 존재한다."
+    },
     {
       "headline": "Cramer's Kimberly-Clark buy level — plus, Amazon's trillion-dollar ambitions",
       "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
       "source": "CNBC",
       "url": "https://www.cnbc.com/investingclub/2026/12/17/cramers-kimberly-clark-buy-level-plus-amazons-trillion-dollar-ambitions.html",
       "published_at": "2026-12-17T20:37:04.000Z",
-      "headline_ko": "크래머의 킴벌리-클라크 매수 추천 및 아마존의 조 조 야심",
-      "summary_ko": "투자 클럽이 매일 오후 거래 마감 1시간 전 실행 가능한 시장 업데이트를 제공한다.",
-      "detail_ko": "이 기사는 유명 투자 전문가 짐 크래머가 제시하는 개별 종목 추천과 아마존의 장기 성장 전략을 다루고 있다. 킴벌리-클라크는 소비재 기업으로서 경기 방어 특성을 가지고 있으며, 아마존은 클라우드, AI, 전자상거래 등 다양한 사업 부문에서 조 조 달러 규모의 시장 기회를 노리고 있다. 이는 투자자들이 개별 종목 선택과 대형 기술주의 성장성 사이에서 포트폴리오 배분을 고민하는 시점을 반영한다.",
-      "impact_ko": "개별 종목 추천은 소매 투자자들의 매매 결정에 영향을 미칠 수 있으며, 특히 아마존 같은 대형주의 장기 성장 전망이 강조될 경우 기술주 선호 심리를 더욱 강화할 가능성이 있다. 또한 방어주와 성장주 간의 자금 흐름 변화를 야기할 수 있다."
-    },
-    {
-      "headline": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns - Reuters",
-      "summary": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
-      "published_at": "2026-12-17T20:01:35.000Z",
-      "headline_ko": "중동 유조선 공격으로 유가 4% 상승, 공급 우려 확산",
-      "summary_ko": "중동 지역 유조선 공격이 증가하면서 석유 공급 차질 우려가 커지고 유가가 4% 상승했다.",
-      "detail_ko": "호르무즈 해협과 페르시아만 지역에서 유조선 공격이 빈번해지고 있으며, 이는 전 세계 석유 공급의 약 20~30%가 통과하는 전략적 해상로의 안정성을 위협하고 있다. 지정학적 긴장이 고조되면서 시장 참여자들이 공급 차질 시나리오를 반영하기 시작했고, 이것이 유가 상승으로 이어졌다. 에너지 가격 상승은 인플레이션 우려를 다시 불러일으킬 수 있는 요인이다.",
-      "impact_ko": "유가 상승은 운송, 항공, 화학 등 에너지 집약적 산업의 원가 부담을 증가시킬 수 있으며, 이는 기업 실적 악화로 이어질 가능성이 있다. 또한 소비자 물가 상승 압력을 높여 중앙은행의 금리 인상 기대를 강화할 수 있고, 이는 주식시장의 밸류에이션에 부정적 영향을 미칠 수 있다. 동시에 에너지 섹터 주식에 대한 수요는 증가할 가능성이 있다."
-    },
-    {
-      "headline": "Iran hits at least eight oil tankers in a day, sources say - Reuters",
-      "summary": "Iran hits at least eight oil tankers in a day, sources say  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbFU5VDMxWFU4aXgwaUR4QlhqRjFBdkU5THZGSjVhdWh3RlZfNmpOdTFhQVQtYmowR3FGODVXR200ZTdkTG5rdEVSdE9sUDdhU0RmbW90Q1FoZTQxc2RnbHgyVWF1TGdLbUtwTDk2ODVHcEl3SDZMZjZDbWU5a1lPU3BSb0VOeE5qYUg0Q0xnSDVqbE9RaWFBdU9jWkRhSGFPQ2xn?oc=5",
-      "published_at": "2026-12-17T18:40:11.000Z",
-      "headline_ko": "이란, 하루 만에 최소 8척의 유조선 공격",
-      "summary_ko": "이란이 하루 동안 최소 8척의 유조선을 공격했다고 소식통들이 전했다.",
-      "detail_ko": "이란의 유조선 공격 빈도가 급격히 증가하고 있으며, 이는 단순한 산발적 사건이 아닌 조직적 캠페인으로 해석될 수 있다. 호르무즈 해협의 해상 보안 상황이 급속도로 악화되고 있으며, 국제 해운 업계에 심각한 위협이 되고 있다. 이러한 에스컬레이션은 지역 긴장의 심화를 의미하며, 글로벌 에너지 시장의 불확실성을 크게 높이고 있다.",
-      "impact_ko": "유조선 공격의 빈도와 규모 증가는 해운 보험료 상승, 선박 우회 항로 선택에 따른 운송 비용 증가로 이어질 가능성이 높다. 이는 유가 상승 압력을 더욱 강화하고 글로벌 공급망 불안정성을 심화시킬 수 있다. 또한 지정학적 리스크 프리미엄이 확대되면서 안전자산 선호 현상이 나타날 수 있으며, 이는 채권 수익률 하락과 달러 강세로 이어질 가능성이 있다."
-    },
-    {
-      "headline": "Iran says two tankers hit mines during oil transfers as part of new Hormuz management phase - Reuters",
-      "summary": "Iran says two tankers hit mines during oil transfers as part of new Hormuz management phase  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZjdGYVFpeTZ4SEptWGdFM2c3MldXVGhwQk5Vc3dTbXE3WTRqbGtEWTVxZkZlQkRUNVhrU1p3eU1RTmRsRGVCQ05IUVdEUnNZZG1iRkxKcENyUEd6RHZuMzVfbUF0bFlWNHJENXVIODlOd2FwVTZzQ09zX2RtajhBNEVWd1JzZ0VlWkF3X2MwbC04Z0lENlhycV9idktCUFBYMXZ0aEtyaDRIMnRibG11R29aYUZZaWdEako4aUxn?oc=5",
-      "published_at": "2026-12-17T18:39:28.000Z",
-      "headline_ko": "이란, 호르무즈 해협 관리 차원에서 유조선 2척이 기뢰에 접촉했다고 주장",
-      "summary_ko": "이란은 유조선 2척이 기뢰에 접촉한 사건을 호르무즈 해협의 새로운 관리 단계의 일부라고 설명했다.",
-      "detail_ko": "이란의 공식 입장은 유조선 공격을 '해협 관리'의 일환으로 정당화하려는 시도로 보인다. 이는 이란이 호르무즈 해협에 대한 통제권을 강화하려는 의도를 드러내는 것으로 해석될 수 있으며, 국제 해상 통행의 자유에 대한 직접적 도전이다. 기뢰 설치 주장은 해협 통행의 위험성을 더욱 높이고 있으며, 국제 해운 커뮤니티에 심각한 우려를 야기하고 있다.",
-      "impact_ko": "이란의 호르무즈 해협 통제 강화 시도는 국제 해상 통행 규범에 대한 도전으로 작용할 수 있으며, 이는 미국과 동맹국들의 군사적 대응 가능성을 높일 수 있다. 지정학적 긴장이 군사 충돌로 확대될 경우 유가는 급등할 수 있고, 글로벌 경제에 광범위한 충격을 미칠 수 있다. 단기적으로는 해운 업계의 보험료 상승과 운송 비용 증가가 불가피할 것으로 보인다."
-    },
-    {
-      "headline": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
-      "summary": "At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to maritime security agencies.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
-      "published_at": "2026-12-17T16:04:38.000Z",
-      "headline_ko": "중동 유조선 공격 심화로 유가 3% 급등",
-      "summary_ko": "지난 하루 동안 페르시아만과 호르무즈 해협에서 최소 5척의 유조선이 공격을 받으면서 유가가 3% 상승했다.",
-      "detail_ko": "해상 보안 기관들의 보고에 따르면 유조선 공격이 지속적으로 증가하고 있으며, 이는 단순한 고립된 사건이 아닌 체계적인 위협으로 인식되고 있다. 호르무즈 해협은 글로벌 석유 공급의 생명선이므로, 이 지역의 불안정성은 즉시 국제 유가에 반영된다. 시장 참여자들이 공급 차질 시나리오를 적극 반영하기 시작했으며, 이것이 유가 상승의 주요 동인이 되고 있다.",
-      "impact_ko": "유가의 지속적 상승은 인플레이션 압력을 강화하여 중앙은행의 금리 인상 기대를 높일 수 있으며, 이는 주식시장의 밸류에이션 압박으로 이어질 수 있다. 또한 에너지 수입국들의 경상수지 악화와 통화 약세 압력을 초래할 가능성이 있다. 동시에 에너지 기업과 방어주에 대한 수요는 증가할 수 있으며, 경기 민감주는 상대적으로 약세를 보일 가능성이 있다."
-    },
-    {
-      "headline": "South African rand steady near yearly low as markets assess producer inflation - Reuters",
-      "summary": "South African rand steady near yearly low as markets assess producer inflation  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeHJ6U181a2xvbDkycklKQ0ZTaWlsZk1ZMEZ5ZzItZF9QTjlHeWZPWGpMTHVidnp3Y3ZaU2ZtYm5ibkpOeUVidTd0UjZSbzEtTWo1a3BZM0trV25lY3lFZWxGLW9hVllvamFlaW16MTRwRWh4Xy1UdEQ0WXJfN0VBcHE0eGhnMGFiX3NxUUtTb0ZaMlFzSmVJcmdxNk1KLWhoN285VGI4WQ?oc=5",
-      "published_at": "2026-12-17T12:08:37.000Z",
-      "headline_ko": "남아공 랜드화, 생산자 물가 평가 속 연간 최저 근처에서 보합",
-      "summary_ko": "남아공 랜드화가 생산자 물가 지표 평가 속에서 연간 최저 수준 근처에서 움직이고 있다.",
-      "detail_ko": "남아공 랜드화의 약세는 신흥시장 통화 전반의 약세 추세를 반영하고 있으며, 생산자 물가 상승은 향후 소비자 물가 상승으로 이어질 가능성을 시사한다. 중앙은행의 금리 인상 가능성이 높아지고 있지만, 동시에 경기 둔화 우려도 존재하고 있다. 이는 신흥시장 투자자들의 위험회피 심리와 선진국 금리 인상 기대에 따른 자본 유출 압력을 반영하고 있다.",
-      "impact_ko": "신흥시장 통화의 약세는 이들 국가의 외채 부담을 증가시킬 수 있으며, 수입 물가 상승을 통해 인플레이션을 심화시킬 수 있다. 또한 신흥시장 자산에 대한 투자 매력도를 감소시켜 자본 유출을 초래할 가능성이 있다. 생산자 물가 상승이 지속될 경우 중앙은행의 긴축 기조가 강화될 수 있으며, 이는 경기 둔화 우려를 높일 수 있다."
-    },
-    {
-      "headline": "COMMENTARY: Has the oil industry cracked the Hormuz chokepoint? - Reuters",
-      "summary": "COMMENTARY: Has the oil industry cracked the Hormuz chokepoint?  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWnE1S2RpY2ljVjdpRXVldEtLRDVDYmhjNmRSY0ZUQW1adk44WXZHcnV0Wi1uOG9MSVFpQ1RtaTItLWIyV0NOZ3pRYVRtZnV5aS1ZRkNPVXBLcGxxU0YzeEc4YWl3OHgtN0VzRnQxM1lNeWgzMVV4UGlNYzVWUEtnUmFXdFBKZkQ5WVpCNkJpbU5GYjFMMjVPUHpuamhXeEpCb3lXaHNCUHNhSjVsQ1hMaQ?oc=5",
-      "published_at": "2026-12-17T12:05:49.000Z",
-      "headline_ko": "평론: 석유 산업이 호르무즈 해협 문제를 해결했는가?",
-      "summary_ko": "호르무즈 해협의 지정학적 위험에 대한 석유 산업의 대응 능력을 평가하는 평론이다.",
-      "detail_ko": "이 기사는 호르무즈 해협의 반복되는 보안 위협에 대해 석유 산업이 얼마나 효과적으로 대응하고 있는지를 분석하고 있다. 역사적으로 호르무즈 해협은 여러 차례 위기를 겪었으며, 산업은 다양한 적응 전략을 개발해왔다. 그러나 현재의 공격 빈도와 규모 증가는 기존의 위험 관리 체계가 충분하지 않을 수 있음을 시사한다.",
-      "impact_ko": "석유 산업의 호르무즈 해협 위험 대응 능력이 제한적이라는 평가는 시장의 공급 차질 우려를 더욱 강화할 수 있으며, 이는 유가 상승 압력을 지속시킬 가능성이 있다. 또한 에너지 기업들의 공급망 다변화 투자 증가로 이어질 수 있으며, 이는 단기적 비용 증가로 나타날 수 있다. 장기적으로는 재생에너지 전환 논의를 더욱 가속화할 수 있다."
-    },
-    {
-      "headline": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
-      "summary": "Airports are getting multibillion-dollar makeovers coast to coast, but delays, crowding and congestion continue to hamper air travel.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
-      "published_at": "2026-12-17T12:00:01.000Z",
-      "headline_ko": "공항 터미널은 더 아름다워졌지만, 지연과 혼잡은 여전",
-      "summary_ko": "미국 전역의 공항이 수십억 달러 규모의 현대화 사업을 진행 중이지만, 여전히 지연과 혼잡 문제가 해결되지 않고 있다.",
-      "detail_ko": "공항 인프라 개선 투자가 증가하고 있으며, 이는 여행 산업의 회복과 항공 수요 증가를 반영하고 있다. 그러나 터미널 개선만으로는 운영 효율성 문제를 완전히 해결할 수 없으며, 항공편 스케줄링, 지상 운영, 보안 검사 등 다양한 병목 현상이 존재한다. 이는 공항 운영 기관과 항공사들이 인프라 개선과 운영 최적화를 동시에 추진해야 함을 의미한다.",
-      "impact_ko": "공항 혼잡 문제의 지속은 항공사의 운영 비용 증가와 고객 만족도 저하로 이어질 수 있으며, 이는 항공 산업의 수익성에 부정적 영향을 미칠 수 있다. 또한 여행 관련 소비의 불편성 증가로 인해 항공 수요 증가가 제한될 가능성이 있다. 동시에 공항 인프라 개선 투자는 건설 및 기술 관련 기업들에 긍정적 기회를 제공할 수 있다."
+      "headline_ko": "크래머의 킴벌리-클락 매수 추천 및 아마존의 조 단위 야심",
+      "summary_ko": "투자 전문가 짐 크래머가 킴벌리-클락의 매수 시점을 제시하고, 아마존의 조 단위 사업 확장 야심에 대해 논평했다.",
+      "detail_ko": "킴벌리-클락은 생활용품 기업으로 경기 방어 특성을 가지고 있으며, 크래머의 추천은 현재 시장 환경에서 방어주의 가치를 강조하는 것으로 보인다. 아마존의 조 단위 사업 확장은 클라우드, 광고, 소매 등 다양한 사업 부문에서의 공격적 성장 전략을 반영한다. 이는 기술 대형주의 다각화 전략과 시장 지배력 강화 의도를 보여준다.",
+      "impact_ko": "방어주인 킴벌리-클락에 대한 관심 증가는 시장의 경기 둔화 우려를 반영할 수 있으며, 이는 경기 민감주 대비 방어주의 상대적 강세로 이어질 가능성이 있다. 아마존의 공격적 사업 확장은 기술 대형주의 수익 성장 전망을 높일 수 있으나, 동시에 규제 리스크와 경쟁 심화에 따른 마진 압박 우려도 야기할 수 있다."
     }
   ],
   "calendar": [
