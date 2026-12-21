@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T00:20:18.160Z",
+  "generated_at": "2026-12-21T00:52:30.776Z",
   "stale_sections": [],
   "market": {
     "stocks": [
@@ -62,70 +62,70 @@
       {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "price": 46882,
-        "change_pct": 2.44242
+        "price": 46117,
+        "change_pct": -1.7891
       },
       {
         "symbol": "ETH",
         "name": "Ethereum",
-        "price": 1558.91,
-        "change_pct": 2.42419
-      },
-      {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 379.5,
-        "change_pct": 5.38639
-      },
-      {
-        "symbol": "DOGE",
-        "name": "Dogecoin",
-        "price": 0.04995385,
-        "change_pct": 4.07231
+        "price": 1528.06,
+        "change_pct": -2.23796
       },
       {
         "symbol": "FIGR_HELOC",
         "name": "Figure Heloc",
-        "price": 1.065,
-        "change_pct": 3.50075
-      },
-      {
-        "symbol": "SOL",
-        "name": "Solana",
-        "price": 60,
-        "change_pct": 3.4498
-      },
-      {
-        "symbol": "LEO",
-        "name": "LEO Token",
-        "price": 8.9,
-        "change_pct": -1.05532
-      },
-      {
-        "symbol": "HYPE",
-        "name": "Hyperliquid",
-        "price": 66.34,
-        "change_pct": -0.27534
-      },
-      {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "price": 675.51,
-        "change_pct": -0.10496
+        "price": 1.075,
+        "change_pct": 0.94867
       },
       {
         "symbol": "USDS",
         "name": "USDS",
-        "price": 0.999839,
-        "change_pct": 0.00283
+        "price": 1,
+        "change_pct": 0.03011
+      },
+      {
+        "symbol": "DAI",
+        "name": "Dai",
+        "price": 1,
+        "change_pct": 0.02027
+      },
+      {
+        "symbol": "USDT",
+        "name": "Tether",
+        "price": 0.999601,
+        "change_pct": 0.01715
+      },
+      {
+        "symbol": "DOGE",
+        "name": "Dogecoin",
+        "price": 0.04829144,
+        "change_pct": -3.3713
+      },
+      {
+        "symbol": "XRP",
+        "name": "XRP",
+        "price": 0.771297,
+        "change_pct": -2.49318
+      },
+      {
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "price": 659.25,
+        "change_pct": -2.43967
+      },
+      {
+        "symbol": "WBT",
+        "name": "WhiteBIT Coin",
+        "price": 48.14,
+        "change_pct": -2.19407
       }
     ]
   },
   "insight": {
     "paragraphs_ko": [
-      "오늘 미국 주식시장은 전반적으로 상승세를 보였으며, 특히 기술주와 성장주가 주도적으로 랠리를 이끌었다. S&P 500과 나스닥100 ETF가 각각 1.1~1.6% 상승한 가운데, 대형 테크 기업들이 2~3% 대의 수익률을 기록했다.",
-      "테슬라가 4.6% 급등하며 가장 강한 상승률을 기록했는데, 이는 트럼프 행정부의 정책 기조 변화와 경제 낙관론이 성장주 선호 심리를 자극한 것으로 해석된다. 엔비디아, 마이크로소프트, 애플 등 AI 관련 대형주들도 2.5~3% 상승하며 기술 섹터의 강세를 주도했다.",
-      "암호화폐 시장에서는 비트코인과 이더리움이 각각 2.4% 상승하며 위험자산 선호 심리를 반영했으나, 프라이버시 코인인 모네로(XMR)가 5.4% 급등한 점이 주목된다. 이는 미국 재무부가 제재 대상 기업과 유조선을 해제하는 등 지정학적 긴장 완화 신호가 나오면서, 규제 리스크 회피 자산으로서의 프라이버시 코인에 대한 관심이 일시적으로 증가한 것으로 보인다. 다만 이는 단기 변동성이며, 투자 조언이 아님을 밝힙니다."
+      "오늘 미국 주식시장은 전반적으로 상승세를 보였으며, 특히 기술주와 성장주가 주도적으로 상승했다. S&P 500 ETF(SPY)가 1.15% 상승하고 나스닥100 ETF(QQQ)가 1.57% 상승한 가운데, 대형 기술주들이 2~3% 대의 순조로운 상승률을 기록했다.",
+      "테슬라(TSLA)가 4.6%의 가장 높은 상승률을 기록했으며, 이는 트럼프 행정부의 관세 정책 불확실성 속에서도 기술주 전반의 긍정적 심리가 반영된 것으로 해석된다. 마이크로소프트(MSFT)와 애플(AAPL)도 각각 2.95%, 2.75% 상승하며 AI 및 소비자 수요 기대감이 지속되는 모습을 보였다.",
+      "암호화폐 시장은 주식과 달리 약세를 보였는데, 비트코인(BTC)과 이더리움(ETH)이 각각 1.79%, 2.24% 하락했다. 이는 달러 강세와 위험자산 회피 심리가 작용한 것으로 보이며, 특히 도지코인(DOGE)이 3.37% 하락한 것은 고위험 자산에 대한 투자자 선호도 약화를 시사한다. 본 내용은 투자 조언이 아닙니다."
     ],
     "movers": [
       {
@@ -134,7 +134,7 @@
         "price": 393.33,
         "change_pct": 4.6007,
         "type": "stock",
-        "reason_ko": "성장주 선호 심리 강화"
+        "reason_ko": "기술주 강세 속 최고 상승률 기록"
       },
       {
         "symbol": "MSFT",
@@ -142,29 +142,103 @@
         "price": 452.15,
         "change_pct": 2.9485,
         "type": "stock",
-        "reason_ko": "AI 기술주 랠리 주도"
+        "reason_ko": "AI 수요 기대감 지속적 반영"
       },
       {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 379.5,
-        "change_pct": 5.38639,
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "price": 46117,
+        "change_pct": -1.7891,
         "type": "crypto",
-        "reason_ko": "지정학적 긴장 완화에 따른 프라이버시 자산 수요"
+        "reason_ko": "달러 강세·위험자산 회피 영향"
+      },
+      {
+        "symbol": "DOGE",
+        "name": "Dogecoin",
+        "price": 0.04829144,
+        "change_pct": -3.3713,
+        "type": "crypto",
+        "reason_ko": "고위험 자산 선호도 약화"
       }
     ]
   },
   "news": [
+    {
+      "headline": "3 big things we're watching in the holiday-shortened trading week ahead",
+      "summary": "The Fed's preferred inflation gauge is due out. Plus, we'll get updates on the housing and labor markets.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html",
+      "published_at": "2026-12-20T18:18:35.000Z",
+      "headline_ko": "휴장 단축 주간, 연방준비제도 인플레이션 지표 등 주목할 3가지",
+      "summary_ko": "연방준비제도의 선호 인플레이션 지표 발표와 함께 주택·고용 시장 데이터가 예정되어 있어 시장의 주목을 받을 것으로 예상된다.",
+      "detail_ko": "연말 휴장 기간 동안 경제 지표 발표 일정이 축소되지만, 연방준비제도의 핵심 인플레이션 지표인 PCE(개인소비지출 물가지수)와 주택 및 고용 시장 관련 통계가 여전히 공개될 예정이다. 이러한 거시경제 데이터들은 2025년 초 연방준비제도의 금리 정책 방향을 가늠하는 중요한 신호로 작용할 수 있다. 특히 인플레이션 추이가 금리 인상 또는 인하 결정에 직결되기 때문에 시장 참여자들의 관심이 집중될 것으로 보인다.",
+      "impact_ko": "인플레이션 지표가 예상을 상회할 경우 금리 인상 가능성이 높아져 성장주와 기술주에 부담이 될 수 있다. 반대로 인플레이션이 완화 추세를 보일 경우 금리 인하 기대감으로 위험자산 선호도가 높아질 가능성이 있다. 주택과 고용 시장 데이터도 경제 경착륙 우려 또는 완만한 성장 시나리오를 판단하는 데 영향을 미칠 수 있다."
+    },
+    {
+      "headline": "Two oil tankers struck by drone at Iraq's Basra ports, say sources - Reuters",
+      "summary": "Two oil tankers struck by drone at Iraq's Basra ports, say sources  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVlhmNk1pa1ZxNzlUQXlJaXNCQTNJZmJFODlkZ2twVFhQYzdSWG0xX3c3UkJHOWZ3cHhSWEJNU0M4TjZ6dFlhM056dVhKNlRvelZBMC05WVhVYkNSOVZWVkp0TmVrWEtCRFF5VS1RZUpWdW1BUWE0RUc2ZmhRX3RCZG5td0diWXdoWnpyOEhvV24xUm1lVnVwTWdyckR4cXVib3lmQ1Z0OC1oYnhKTk5JenU0Q01WZw?oc=5",
+      "published_at": "2026-12-20T15:02:52.000Z",
+      "headline_ko": "이라크 바스라 항구의 유조선 2척, 드론 공격으로 피격",
+      "summary_ko": "이라크 바스라 항구에 정박 중인 유조선 2척이 드론 공격을 받은 것으로 보도되었다.",
+      "detail_ko": "중동 지역의 지정학적 긴장이 에너지 시장에 직접적인 영향을 미치는 사건이 발생했다. 바스라 항구는 이라크의 주요 석유 수출 거점으로, 이 지역에 대한 공격은 글로벌 석유 공급 안정성에 대한 우려를 야기할 수 있다. 드론 공격의 배경과 주체가 명확하지 않은 상황에서 중동 정정 불안정성이 재부각되고 있다.",
+      "impact_ko": "중동 유조선 공격 사건이 반복될 경우 해상 운송 보험료 상승과 석유 공급 차질 우려로 유가 상승 압력이 가해질 수 있다. 에너지 가격 상승은 인플레이션 재가속 우려로 이어져 금리 인상 기대감을 높일 수 있으며, 이는 성장주와 기술주에 부정적 영향을 미칠 가능성이 있다. 또한 지정학적 리스크 증가는 안전자산 선호도를 높여 달러 강세와 암호화폐 약세를 심화시킬 수 있다."
+    },
+    {
+      "headline": "Nearly half of U.S. workers couldn’t cover 3 months of bills if they lost their job—but you may have to save less than you think, says expert",
+      "summary": "Three to six months' worth of expenses sounds like a lot, but it may not be as much as you think. Focus on what you actually need.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/make-it/2026/12/20/how-much-emergency-fund-to-save.html",
+      "published_at": "2026-12-20T14:00:01.000Z",
+      "headline_ko": "미국 근로자 절반 이상, 실직 시 3개월 생활비 마련 불가능",
+      "summary_ko": "미국 근로자의 거의 절반이 직업을 잃을 경우 3개월치 생활비를 충당할 수 없는 것으로 나타났으며, 전문가는 필요한 저축액이 생각보다 적을 수 있다고 조언했다.",
+      "detail_ko": "미국 가계의 금융 취약성이 심각한 수준임을 보여주는 통계로, 경제 불황이나 실업 사태 발생 시 소비 위축이 빠르게 진행될 수 있음을 시사한다. 이는 개인 저축률 부족과 소비 중심의 미국 경제 구조의 위험성을 드러내는 지표이다. 전문가의 조언은 절대적 저축액보다는 개인의 실제 필요 생활비에 맞춘 현실적 목표 설정의 중요성을 강조하고 있다.",
+      "impact_ko": "가계 금융 안정성 부족은 경제 충격 발생 시 소비 급락으로 이어질 수 있어 경기 침체 위험을 높일 수 있다. 이러한 구조적 취약성은 중앙은행의 금리 인하 압력을 높일 수 있으며, 동시에 소비 부진으로 인한 기업 실적 악화 우려도 커질 수 있다. 장기적으로는 가계 부채 증가와 소비 심리 악화로 경제 성장률 둔화 시나리오를 강화할 가능성이 있다."
+    },
+    {
+      "headline": "Ukraine says it hit oil refinery in southern Russia while three injured in drone attacks - Reuters",
+      "summary": "Ukraine says it hit oil refinery in southern Russia while three injured in drone attacks  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVFNPWTZzWEpmcjZHZXlRTlVDSmZXbDExVEc0MWh4bV9tcVM0UUN0MXlqTnNjTW1Dbmh0dmRuNWNVdnRyaHRYMXRmTHB4aXQ2bjREM2M3SkUxek1hS0tRZWRvMkJRNjZydkFFSTZvWDJiQjVJTHhtTnVrZ21hUkJ5MmhYUGliZTVfcjBvdVNobUM0NFRzMlg5YlNvOTBkb2ZEbE1UaGZxdUk2SlIwSFpGbmZB?oc=5",
+      "published_at": "2026-12-19T14:12:24.000Z",
+      "headline_ko": "우크라이나, 러시아 남부 정유소 공격 성공 주장·드론 공격으로 3명 부상",
+      "summary_ko": "우크라이나가 러시아 남부의 정유소를 드론으로 공격했다고 주장했으며, 러시아 측에서는 우크라이나 드론 공격으로 3명이 부상했다고 보도했다.",
+      "detail_ko": "우크라이나-러시아 분쟁이 에너지 인프라를 직접 겨냥한 공격으로 확대되고 있으며, 이는 글로벌 에너지 시장의 불안정성을 가중시키고 있다. 정유소는 석유 정제의 핵심 시설로, 이에 대한 공격은 러시아의 석유 수출 능력 저하로 이어질 수 있다. 동시에 양측의 에너지 인프라 공격이 심화되면서 중장기적 에너지 공급 차질 우려가 커지고 있다.",
+      "impact_ko": "러시아 정유소 공격이 지속될 경우 글로벌 석유 공급 감소로 유가 상승 압력이 높아질 수 있다. 에너지 가격 상승은 인플레이션 재가속 우려를 야기하여 중앙은행의 금리 인상 기대감을 높일 수 있으며, 이는 성장주와 기술주에 부정적 영향을 미칠 가능성이 있다. 또한 지정학적 리스크 심화는 안전자산 선호도를 높여 달러 강세와 위험자산 약세를 초래할 수 있다."
+    },
     {
       "headline": "US Treasury lifts sanctions on six companies and nine tankers - Reuters",
       "summary": "US Treasury lifts sanctions on six companies and nine tankers  Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjN5eEhHWkxiOHB1aUtBbDJ6Z1hmTS1SdTY1T1FVRU0wTVd3Mjk3S2tJemN1X0l0SmI4b2Joalc1Nkw0MG1DVEktcGNUMG8xT0M4dDF4ckpQcmtjd3FVNFZ2aFd6dUNHTmFObXk3SnRmVHUzSFEwWVBNaG5xMUFrdXZYSlVPeUVTMnp5dnlOSEMwY3QtbDNwZnpkOEtYRUxsZnRwWjdpNzB3VDNoZ1E?oc=5",
       "published_at": "2026-12-19T09:17:43.000Z",
-      "headline_ko": "미국 재무부, 6개 기업과 9척 유조선에 대한 제재 해제",
-      "summary_ko": "미국 재무부가 제재 대상이던 6개 기업과 9척의 유조선에 대한 제재를 해제했다.",
-      "detail_ko": "이번 제재 해제는 미국의 대외 정책 기조 변화를 시사하는 신호로 해석된다. 제재 완화는 국제 무역과 에너지 시장의 불확실성을 감소시킬 수 있으며, 특히 중동 지역의 지정학적 긴장 완화 가능성을 암시한다. 이러한 정책 변화는 위험자산에 대한 투자자 심리를 개선하고 글로벌 경제 전망을 긍정적으로 평가하는 계기가 될 수 있다.",
-      "impact_ko": "제재 해제로 인해 국제 무역 환경이 개선될 수 있으며, 이는 에너지 가격 안정화와 글로벌 공급망 정상화로 이어질 가능성이 있다. 또한 지정학적 리스크 감소는 위험자산 선호 심리를 강화하여 주식과 암호화폐 시장에 긍정적 영향을 미칠 수 있다."
+      "headline_ko": "미국 재무부, 6개 기업과 9척의 유조선에 대한 제재 해제",
+      "summary_ko": "미국 재무부가 6개 기업과 9척의 유조선에 대한 제재를 해제했다.",
+      "detail_ko": "미국 재무부의 제재 해제 조치는 특정 기업과 해운 자산에 대한 경제 제약을 완화하는 정책 변화를 의미한다. 이는 에너지 시장의 공급 측면에 긍정적 신호로 작용할 수 있으며, 제재 대상 기업들의 국제 거래 정상화를 가능하게 한다. 제재 해제의 배경과 대상이 명확하지 않은 상황에서 미국의 대외 경제 정책 기조 변화를 시사하는 신호로 해석될 수 있다.",
+      "impact_ko": "제재 해제로 인한 에너지 공급 증가는 유가 하락 압력으로 작용할 수 있으며, 이는 인플레이션 완화 기대감으로 이어질 수 있다. 인플레이션 완화는 금리 인하 기대감을 높여 성장주와 기술주에 긍정적 영향을 미칠 가능성이 있다. 또한 에너지 가격 안정화는 경제 전반의 비용 압력을 완화하여 기업 실적 개선 기대감을 높일 수 있다."
+    },
+    {
+      "headline": "Bessent spoke to Nvidia board on security, company tells Senator",
+      "summary": "Treasury official and DNI aide pressed Nvidia board on national security stakes amid talks over CEO’s return and ongoing probes into chip transfers to China",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/bessent-spoke-to-nvidia-board-on-security-company-tells-senator",
+      "published_at": "2026-12-19T08:34:46.000Z",
+      "headline_ko": "베센트 재무부 고위 관계자, 엔비디아 이사회와 보안 문제 논의",
+      "summary_ko": "미국 재무부 고위 관계자와 국가정보국 보좌관이 엔비디아 이사회와 국가 안보 문제를 논의했으며, 이는 CEO 복귀 협상 및 중국으로의 칩 이전 관련 조사와 연결되어 있다.",
+      "detail_ko": "미국 정부의 고위 관계자들이 엔비디아의 경영진과 직접 만나 국가 안보 관련 사항을 논의한 것으로, 반도체 기술의 중국 유출 우려가 정부 차원의 개입으로까지 확대되었음을 시사한다. 이는 엔비디아의 CEO 복귀 문제와 중국으로의 칩 판매 제한 정책이 단순 기업 이슈를 넘어 국가 안보 차원의 중대 사안으로 취급되고 있음을 의미한다. 미국 정부의 반도체 산업에 대한 직접적 개입은 기술 기업들의 경영 자율성에 제약을 가할 수 있다.",
+      "impact_ko": "정부의 엔비디아 개입이 심화될 경우 기업의 경영 불확실성이 증가하여 주가 변동성이 높아질 수 있다. 반도체 기술의 중국 수출 제한이 강화될 경우 엔비디아의 매출 감소 우려로 이어질 수 있으며, 이는 AI 관련 기술주 전반에 부정적 영향을 미칠 가능성이 있다. 또한 정부의 기술 기업 개입 확대는 규제 리스크 증가로 인식되어 성장주 투자 심리를 위축시킬 수 있다."
+    },
+    {
+      "headline": "Judge orders Trump tariff refunds in class action opposed by US",
+      "summary": "US Judge orders Trump administration to speed up tariff refunds for importers, expanding class-action coverage despite ongoing legal debates.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/judge-orders-trump-tariff-refunds-in-class-action-opposed-by-us",
+      "published_at": "2026-12-19T07:12:16.000Z",
+      "headline_ko": "미국 판사, 트럼프 관세 환급 소송에서 행정부에 신속 처리 명령",
+      "summary_ko": "미국 판사가 트럼프 행정부에 수입업자들의 관세 환급을 신속히 처리하도록 명령했으며, 이는 집단소송 범위를 확대하는 결정이다.",
+      "detail_ko": "법원이 트럼프 행정부의 관세 정책 집행에 대해 사법 개입을 단행했으며, 이는 관세 환급 절차의 투명성과 신속성을 강제하는 조치이다. 집단소송 범위 확대는 더 많은 수입업자들이 환급 대상에 포함될 수 있음을 의미하며, 이는 행정부의 관세 정책 추진에 법적 제약을 가하는 신호이다. 판사의 결정은 관세 정책의 경제적 파급효과를 완화하려는 사법부의 의도로 해석될 수 있다.",
+      "impact_ko": "관세 환급 신속 처리 명령은 기업들의 현금 흐름 개선으로 이어져 단기적 경제 활동 활성화에 도움이 될 수 있다. 그러나 이는 동시에 정부의 관세 정책 추진력을 약화시켜 보호무역주의 정책의 실효성 논쟁을 야기할 수 있다. 관세 정책의 불확실성 증가는 기업들의 투자 의사결정을 어렵게 하여 경제 성장 둔화로 이어질 가능성이 있다."
     },
     {
       "headline": "Trump says he wants Fed's Cook out, as Hassett prepares report - Reuters",
@@ -172,76 +246,10 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYnVrNmZCS2hUWkhvN2NvWWtRdWtkeFNMS3dXR0k2WW9OOEdYc3hWOWU2Q3NIaWJwZHllMWJ5QlY2bnl1RGtpZ3lwSXhldU9DWjBhTzJqaENEN2lWaFBTdEpsV0hwQnlTcC1ZT180NkFaVDlacEh2TTJsemFILUpnMFlNMXJISUl0czZEYVp6Z01FSjdtdzFZQ3VQSm9hZkUtelFDeUZ1QQ?oc=5",
       "published_at": "2026-12-18T22:54:46.000Z",
-      "headline_ko": "트럼프, 연방준비제도 의장 쿡 교체 의사 표현... 해셋 보고서 준비 중",
-      "summary_ko": "트럼프 대통령이 연방준비제도 의장 쿡의 교체를 원한다고 밝혔으며, 해셋이 관련 보고서를 준비 중이다.",
-      "detail_ko": "이는 트럼프 행정부가 연방준비제도의 정책 방향에 대해 직접적인 영향력을 행사하려는 의도를 드러낸 것으로 보인다. 중앙은행의 독립성에 대한 정치적 압력이 증가하고 있으며, 이는 향후 금리 정책과 통화 정책의 방향성에 불확실성을 가져올 수 있다. 시장은 이러한 정치적 개입이 금리 인하 압력으로 작용할 가능성을 고려하고 있는 것으로 해석된다.",
-      "impact_ko": "연방준비제도의 정책 독립성이 훼손될 경우, 중앙은행의 신뢰도 하락과 금리 정책의 일관성 부재로 이어질 수 있다. 이는 달러 약세와 인플레이션 우려 심화로 작용할 가능성이 있으며, 장기적으로 금융시장의 변동성을 증가시킬 수 있다."
-    },
-    {
-      "headline": "Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade",
-      "summary": "Financials have gone nowhere for a year. Pollyanna would see that glass as half full.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/18/bank-stocks-appear-to-be-pricing-in-a-recession-setting-up-a-potentially-lucrative-trade.html",
-      "published_at": "2026-12-18T18:15:23.000Z",
-      "headline_ko": "은행주, 경기침체 선반영하며 수익성 거래 기회 형성",
-      "summary_ko": "금융주가 1년간 횡보하면서 경기침체를 미리 반영하고 있으며, 이는 잠재적 수익 거래 기회를 제시하고 있다.",
-      "detail_ko": "금융 섹터의 약한 성과는 시장이 경기 둔화와 금리 인하 가능성을 선반영하고 있음을 시사한다. 은행주의 부진은 순이자마진(NIM) 축소 우려와 대출 수요 감소에 대한 투자자 우려를 반영하고 있다. 그러나 이러한 약세가 과도하게 진행된 경우, 경기 회복 시나리오에서 금융주가 큰 반등의 기회를 가질 수 있다는 분석이 제기되고 있다.",
-      "impact_ko": "금융주의 저평가가 심화될 경우, 경기 회복 신호 시 강한 반등 가능성이 있어 가치 투자자들의 관심을 끌 수 있다. 반면 경기침체가 실제로 심화된다면 금융주의 추가 하락 압력이 계속될 수 있으며, 이는 전체 시장 심리에 부정적 영향을 미칠 수 있다."
-    },
-    {
-      "headline": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-      "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-      "published_at": "2026-12-18T15:02:49.000Z",
-      "headline_ko": "연방준비제도, 금리 신호 방식 재검토... '닷플롯' 대체 방안 모색",
-      "summary_ko": "미국 중앙은행이 금리 전망을 나타내는 '닷플롯' 제도의 미래에 대해 재검토하고 있다.",
-      "detail_ko": "닷플롯은 연방준비제도 위원들의 금리 전망을 시각화하는 도구로, 시장의 기대 형성에 중요한 역할을 해왔다. 이 제도의 재검토는 현재의 금리 신호 체계가 시장 혼란이나 오해를 야기할 수 있다는 판단에서 비롯된 것으로 보인다. 새로운 신호 체계의 도입은 중앙은행의 통신 전략 변화를 의미하며, 이는 금리 정책의 투명성과 예측 가능성에 영향을 미칠 수 있다.",
-      "impact_ko": "신호 체계의 변화는 단기적으로 시장의 금리 전망 해석에 혼란을 초래할 수 있으며, 이는 채권과 주식 시장의 변동성 증가로 이어질 가능성이 있다. 장기적으로는 더 명확한 통신 체계가 도입될 경우 시장 안정성이 개선될 수 있으나, 전환 과정에서의 불확실성은 투자자 심리에 부정적 영향을 미칠 수 있다."
-    },
-    {
-      "headline": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-      "summary": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-      "published_at": "2026-12-18T14:32:22.000Z",
-      "headline_ko": "뉴욕 연방준비은행 총재, AI 주도 인플레이션이 더 높은 금리 필요할 것으로 전망",
-      "summary_ko": "뉴욕 연방준비은행의 윌리엄스 총재가 AI로 인한 수요 증가가 물가 상승을 유발하고 있으며, 이에 따라 더 높은 금리가 필요할 수 있다고 주장했다.",
-      "detail_ko": "이는 최근의 인플레이션 우려가 단순한 일시적 현상이 아니라 AI 기술 도입으로 인한 구조적 수요 증가에서 비롯될 수 있다는 중앙은행의 인식을 보여준다. AI 투자와 관련 산업의 급속한 성장이 노동력과 자원에 대한 수요를 증가시키면서 가격 상승 압력을 만들고 있다는 분석이다. 이는 금리 인하 기대에 찬물을 끼얹는 발언으로, 시장의 금리 전망을 상향 조정하게 할 수 있다.",
-      "impact_ko": "AI 주도 인플레이션 우려는 연방준비제도의 금리 인하 시기를 지연시킬 수 있으며, 이는 채권 수익률 상승과 성장주 평가 축소로 이어질 가능성이 있다. 반면 금리 유지 또는 인상 기조는 달러 강세를 지속시켜 국제 자본 흐름에 영향을 미칠 수 있다."
-    },
-    {
-      "headline": "UAE stocks slide as Iran strikes oil tankers and denies serious US talks - Reuters",
-      "summary": "UAE stocks slide as Iran strikes oil tankers and denies serious US talks  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbjloblotR184U1RHSWc4QWpZdW9IcmdrbTBTRXpQbmtoT29hazZZLTFuLUdUMVZOMWN4ZFlFbFZJV2pLYjZsMWJSV3ZUY3lrVFNSR1hsd2JVTFZtVjJzNEg3V3EtMGk5OU9qTmhMRGFJWGNscXNsSzhadGRpU1haNHhoTm40bVdMNjBfdVZKZTRBcXdQVXh4UW1RUnhFWEJldWY5X3FiZXNiRWR2YUZpd19sd21LY0dPdjA0?oc=5",
-      "published_at": "2026-12-18T13:34:39.000Z",
-      "headline_ko": "UAE 주식, 이란의 유조선 공격과 미국 협상 부인으로 하락",
-      "summary_ko": "이란이 유조선을 공격하고 미국과의 진지한 협상을 부인하면서 UAE 주식시장이 하락했다.",
-      "detail_ko": "중동 지역의 지정학적 긴장이 재고조되고 있으며, 이란의 공격적 행동은 역내 안정성에 대한 우려를 증가시키고 있다. 미국과의 협상 가능성을 부인한 이란의 발언은 외교적 해결 전망을 어둡게 하고 있으며, 이는 에너지 시장의 불확실성 증가로 이어지고 있다. UAE 주식의 하락은 역내 경제에 대한 투자자 신뢰 약화를 반영하고 있다.",
-      "impact_ko": "중동 지역의 긴장 고조는 유가 변동성 증가와 에너지 공급 리스크 상승으로 이어질 수 있으며, 이는 글로벌 인플레이션 우려를 심화시킬 가능성이 있다. 또한 역내 주식시장의 약세는 신흥시장 자산에 대한 투자자 심리를 악화시킬 수 있다."
-    },
-    {
-      "headline": "EXCLUSIVE: Chinese, Indian refiners seek to loosen terms in Gulf oil contracts - Reuters",
-      "summary": "EXCLUSIVE: Chinese, Indian refiners seek to loosen terms in Gulf oil contracts  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRFVsSEs4N1hmS3hrbE02QTJISm8tR2lYX3c3TmpENDEwNkN1b2t6UnFNMm0tMFh0NElXT0RRRU56alVxNjZlNTJPUERuVWpXYzF2RGxaeTdXTXhjVl9aNVFEZVNTSFJmX3NMeTVqT2t1ZVhtWmVrQlhycGhEVGJCb2NVS3dwMjFDckZwSkhBdy1EekJUNFRTcG16TlZJbWU2NXhJVmx3RFI1SGRHZGtIcWdR?oc=5",
-      "published_at": "2026-12-18T08:08:14.000Z",
-      "headline_ko": "중국·인도 정유사, 중동 원유 계약 조건 완화 추진",
-      "summary_ko": "중국과 인도의 정유사들이 걸프만 지역 원유 공급 계약의 조건을 더 유리하게 개선하려고 시도하고 있다.",
-      "detail_ko": "이는 아시아 주요 석유 수입국들이 공급 안정성과 가격 조건을 개선하기 위해 협상력을 강화하고 있음을 시사한다. 중동 지역의 지정학적 불안정성이 심화되면서, 아시아 정유사들은 보다 유리한 계약 조건을 통해 공급 리스크를 완화하려는 전략을 추진하고 있는 것으로 보인다. 이러한 움직임은 글로벌 에너지 시장의 권력 구도 변화를 반영하고 있다.",
-      "impact_ko": "정유사들의 계약 조건 개선 시도가 성공할 경우, 아시아 지역의 에너지 비용이 하락할 수 있으며, 이는 역내 경제 경쟁력 강화로 이어질 수 있다. 반면 중동 산유국과의 협상 결렬 시 에너지 공급 불안정성이 증가하여 유가 상승 압력이 가중될 수 있다."
-    },
-    {
-      "headline": "Oil set for weekly gain on Middle East tanker attacks - Reuters",
-      "summary": "Oil set for weekly gain on Middle East tanker attacks  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5",
-      "published_at": "2026-12-18T01:58:00.000Z",
-      "headline_ko": "중동 유조선 공격으로 유가 주간 상승세 지속",
-      "summary_ko": "중동 지역의 유조선 공격으로 인해 유가가 주간 상승세를 이어가고 있다.",
-      "detail_ko": "이란의 유조선 공격은 호르무즈 해협 등 주요 해상 운송로의 안전성에 대한 우려를 증가시키고 있으며, 이는 에너지 공급 리스크 프리미엄을 상승시키고 있다. 중동 지정학적 긴장의 고조는 단기적으로 유가 상승 요인으로 작용하고 있으며, 시장은 공급 차질 가능성을 반영하여 가격을 조정하고 있다. 이러한 움직임은 글로벌 인플레이션 우려와 맞물려 경제 전망에 부정적 영향을 미치고 있다.",
-      "impact_ko": "유가 상승은 에너지 수입국의 인플레이션 압력을 증가시킬 수 있으며, 이는 중앙은행의 금리 인상 기조를 강화할 가능성이 있다. 또한 높은 에너지 비용은 기업의 수익성 악화와 소비자 구매력 감소로 이어져 경기 둔화 우려를 심화시킬 수 있다."
+      "headline_ko": "트럼프, 연방준비제도 쿡 의장 교체 의사 표현·해셋 보고서 준비 중",
+      "summary_ko": "트럼프 전 대통령이 연방준비제도의 쿡 의장 교체를 원한다고 밝혔으며, 해셋이 관련 보고서를 준비 중인 것으로 알려졌다.",
+      "detail_ko": "트럼프의 연방준비제도 의장 교체 의사 표현은 미국 금리 정책의 향방에 대한 정치적 개입 가능성을 시사한다. 현 의장 쿡의 독립적 금리 정책 운영에 대한 불만이 배경으로 보이며, 이는 연방준비제도의 정치적 독립성 문제를 야기할 수 있다. 해셋의 보고서 준비는 의장 교체를 정당화하기 위한 정책 검토 과정으로 해석될 수 있다.",
+      "impact_ko": "연방준비제도 의장 교체 논의는 금리 정책의 불확실성을 높여 시장 변동성을 증가시킬 수 있다. 만약 더 비둘기파적 성향의 의장이 임명될 경우 금리 인하 기대감이 높아져 성장주와 기술주에 긍정적 영향을 미칠 수 있다. 반대로 중앙은행의 정치적 독립성 훼손 우려는 장기적으로 금융 시장의 신뢰도 저하와 달러 약세로 이어질 가능성이 있다."
     }
   ],
   "calendar": [
