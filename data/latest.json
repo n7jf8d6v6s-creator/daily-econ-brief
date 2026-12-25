@@ -1,162 +1,233 @@
 {
-  "generated_at": "2026-12-24T02:08:25.137Z",
+  "generated_at": "2026-12-25T02:02:21.096Z",
   "stale_sections": [],
   "market": {
     "stocks": [
       {
         "symbol": "AAPL",
         "name": "애플",
-        "price": 342.43,
-        "change_pct": 0.2606
+        "price": 345.67,
+        "change_pct": 0.9462
       },
       {
         "symbol": "MSFT",
         "name": "마이크로소프트",
-        "price": 460.21,
-        "change_pct": 0.2833
+        "price": 466.63,
+        "change_pct": 1.395
       },
       {
         "symbol": "NVDA",
         "name": "엔비디아",
-        "price": 140.81,
-        "change_pct": 4.3578
+        "price": 141.83,
+        "change_pct": 0.7244
       },
       {
         "symbol": "TSLA",
         "name": "테슬라",
-        "price": 394.02,
-        "change_pct": 0.4743
+        "price": 393.52,
+        "change_pct": -0.1269
       },
       {
         "symbol": "AMZN",
         "name": "아마존",
-        "price": 273.24,
-        "change_pct": 0.1503
+        "price": 274.21,
+        "change_pct": 0.355
       },
       {
         "symbol": "GOOGL",
         "name": "알파벳(구글)",
-        "price": 289.42,
-        "change_pct": -0.1725
+        "price": 292.91,
+        "change_pct": 1.2059
       },
       {
         "symbol": "META",
         "name": "메타",
-        "price": 730.22,
-        "change_pct": -0.2486
+        "price": 736.89,
+        "change_pct": 0.9134
       },
       {
         "symbol": "SPY",
         "name": "S&P 500 ETF",
-        "price": 734.44,
-        "change_pct": 0.7877
+        "price": 740.23,
+        "change_pct": 0.7884
       },
       {
         "symbol": "QQQ",
         "name": "나스닥100 ETF",
-        "price": 677.26,
-        "change_pct": 1.2059
+        "price": 680.84,
+        "change_pct": 0.5286
       }
     ],
     "crypto": [
       {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "price": 47178,
-        "change_pct": 0.91612
+        "price": 49522,
+        "change_pct": 5.21811
       },
       {
         "symbol": "ETH",
         "name": "Ethereum",
-        "price": 1533.24,
-        "change_pct": 1.63965
-      },
-      {
-        "symbol": "HYPE",
-        "name": "Hyperliquid",
-        "price": 68.42,
-        "change_pct": 3.20198
-      },
-      {
-        "symbol": "XRP",
-        "name": "XRP",
-        "price": 0.775151,
-        "change_pct": 1.76496
-      },
-      {
-        "symbol": "LINK",
-        "name": "Chainlink",
-        "price": 7.78,
-        "change_pct": 1.7215
-      },
-      {
-        "symbol": "ADA",
-        "name": "Cardano",
-        "price": 0.127733,
-        "change_pct": 1.62299
+        "price": 1569.03,
+        "change_pct": 2.5687
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 708.96,
-        "change_pct": -4.38597
+        "price": 807.77,
+        "change_pct": 14.24892
+      },
+      {
+        "symbol": "XLM",
+        "name": "Stellar",
+        "price": 0.120764,
+        "change_pct": 5.50438
+      },
+      {
+        "symbol": "XRP",
+        "name": "XRP",
+        "price": 0.815947,
+        "change_pct": 5.43931
+      },
+      {
+        "symbol": "WBT",
+        "name": "WhiteBIT Coin",
+        "price": 50.48,
+        "change_pct": 4.32234
       },
       {
         "symbol": "LEO",
         "name": "LEO Token",
-        "price": 8.89,
-        "change_pct": -1.08725
+        "price": 8.88,
+        "change_pct": -0.11938
       },
       {
-        "symbol": "FIGR_HELOC",
-        "name": "Figure Heloc",
-        "price": 1.026,
-        "change_pct": -0.72713
+        "symbol": "USDS",
+        "name": "USDS",
+        "price": 0.999852,
+        "change_pct": -0.00617
       },
       {
-        "symbol": "DAI",
-        "name": "Dai",
-        "price": 0.999945,
-        "change_pct": -0.00789
+        "symbol": "USDC",
+        "name": "USDC",
+        "price": 0.99975,
+        "change_pct": 0.00874
+      },
+      {
+        "symbol": "USDE",
+        "name": "Ethena USDe",
+        "price": 0.999741,
+        "change_pct": 0.03088
       }
     ]
   },
   "insight": {
     "paragraphs_ko": [
-      "오늘 미국 주식시장은 인플레이션 데이터와 연방준비제도의 금리 인상 가능성을 배경으로 혼조세를 보였다. S&P 500과 나스닥100 ETF가 각각 0.79%, 1.21% 상승하며 전반적인 상승 흐름을 주도했으나, 개별 종목 간 편차가 두드러졌다.",
-      "반도체 업종이 특히 강세를 보였는데, 엔비디아가 4.36% 급등하며 AI 칩 수요 지속에 대한 시장의 기대감을 반영했다. 테슬라(+0.47%), 마이크로소프트(+0.28%), 애플(+0.26%) 등 대형 기술주들도 소폭 상승하며 기술주 중심의 랠리가 이어지는 모습이다.",
-      "반면 메타(-0.25%)와 알파벳(-0.17%)은 소폭 하락했으며, 이는 광고 관련 거시경제 우려나 개별 기업 뉴스의 영향으로 해석된다. 암호화폐 시장에서는 비트코인(+0.92%), 이더리움(+1.64%), XRP(+1.76%) 등이 완만한 상승세를 보인 반면, 프라이버시 코인인 지캐시(ZEC)가 4.39% 급락했는데, 이는 규제 리스크나 시장 심리 변화의 영향으로 보인다. 본 내용은 투자 조언이 아닙니다."
+      "오늘 미국 주식시장은 전반적으로 상승세를 보였으며, 특히 기술주와 대형 빅테크 기업들이 강세를 주도했다. S&P 500 ETF(SPY)와 나스닥100 ETF(QQQ)가 모두 상승한 가운데, 마이크로소프트와 알파벳(구글)이 1% 이상의 상승률을 기록했다.",
+      "마이크로소프트(+1.40%), 알파벳(+1.21%), 애플(+0.95%), 메타(+0.91%) 등 빅테크 기업들의 강세는 미국-중국 무역 휴전과 달러 강세 심화로 해석된다. 무역 불확실성 완화에 따른 위험자산 선호 심리와 함께, 강한 달러가 글로벌 수익성이 높은 기술 기업들의 실적 전망을 개선시킨 것으로 보인다.",
+      "암호화폐 시장에서는 비트코인(+5.22%)과 이더리움(+2.57%)이 상승했으며, 특히 프라이버시 코인인 지캐시(+14.25%)가 급등했다. 이란 긴장 완화로 지정학적 리스크가 낮아지면서 위험자산 선호 심리가 강화되고, 동시에 강한 달러 환경에서도 비트코인 같은 대형 자산이 안정적인 수익을 제공하는 것으로 평가되는 추세로 보인다. 본 내용은 투자 조언이 아닙니다."
     ],
     "movers": [
       {
-        "symbol": "NVDA",
-        "name": "엔비디아",
-        "price": 140.81,
-        "change_pct": 4.3578,
+        "symbol": "MSFT",
+        "name": "마이크로소프트",
+        "price": 466.63,
+        "change_pct": 1.395,
         "type": "stock",
-        "reason_ko": "AI 칩 수요 지속 기대로 급등"
+        "reason_ko": "미중 무역 휴전, 달러 강세"
+      },
+      {
+        "symbol": "GOOGL",
+        "name": "알파벳(구글)",
+        "price": 292.91,
+        "change_pct": 1.2059,
+        "type": "stock",
+        "reason_ko": "기술주 강세, 위험자산 선호"
+      },
+      {
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "price": 49522,
+        "change_pct": 5.21811,
+        "type": "crypto",
+        "reason_ko": "지정학적 리스크 완화"
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
-        "price": 708.96,
-        "change_pct": -4.38597,
+        "price": 807.77,
+        "change_pct": 14.24892,
         "type": "crypto",
-        "reason_ko": "프라이버시 코인 규제 우려로 급락"
+        "reason_ko": "위험자산 선호 심화"
       }
     ]
   },
   "news": [
+    {
+      "headline": "Oil steady as Iran fears ease; crude set for 40% annual gain - Reuters",
+      "summary": "Oil steady as Iran fears ease; crude set for 40% annual gain  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
+      "published_at": "2026-12-24T20:01:53.000Z",
+      "headline_ko": "이란 긴장 완화로 유가 안정, 연간 40% 상승 예상",
+      "summary_ko": "이란 관련 우려가 감소하면서 유가가 안정세를 유지하고 있으며, 올해 연간 40% 상승률을 기록할 것으로 전망된다.",
+      "detail_ko": "지정학적 긴장이 완화되면서 유가 급등 우려가 진정되고 있다. 연간 40% 상승이라는 수치는 연초 대비 상당한 상승률을 의미하며, 이는 중동 지역 불안정성과 공급 차질 우려가 가격을 견인해온 결과로 해석된다. 이란 관련 리스크가 완화되면서 유가는 현 수준에서 안정화될 가능성이 높아 보인다.",
+      "impact_ko": "유가 안정화는 에너지 수입국들의 인플레이션 압력을 완화할 수 있으며, 이는 중앙은행의 금리 인상 필요성을 낮출 수 있다. 동시에 에너지 관련 기업들의 수익성 전망에 영향을 미칠 수 있으며, 글로벌 경기 회복 시나리오에서 긍정적 신호로 작용할 가능성이 있다."
+    },
+    {
+      "headline": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - Reuters",
+      "summary": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
+      "published_at": "2026-12-24T18:56:25.000Z",
+      "headline_ko": "달러, 연 최고 성과 기록 - 연방준비제도 금리 전망이 주요 요인",
+      "summary_ko": "달러가 2022년 이후 최고의 연간 성과를 기록하고 있으며, 연방준비제도의 금리 전망이 주요 지지 요인으로 작용하고 있다.",
+      "detail_ko": "미국 연방준비제도의 금리 정책 기조가 상대적으로 강경한 것으로 평가되면서 달러 수요가 증가하고 있다. 2022년 이후 달러 강세가 이어지고 있으며, 올해도 이러한 추세가 지속되고 있다는 것은 글로벌 자본이 미국 자산으로 유입되고 있음을 시사한다. 동시에 중국 위안화는 상대적으로 약세를 보이고 있어 미중 통화 격차가 확대되는 중이다.",
+      "impact_ko": "강한 달러는 미국 수출 기업들의 경쟁력을 약화시킬 수 있으나, 달러 자산 보유자들에게는 유리하게 작용한다. 신흥시장 국가들의 달러 부채 상환 부담이 증가할 수 있으며, 글로벌 자본 흐름이 미국으로 집중될 가능성이 높아진다. 이는 미국 주식시장에 긍정적 영향을 미칠 수 있는 한편, 신흥시장 자산에는 압력으로 작용할 수 있다."
+    },
+    {
+      "headline": "Trump signs memo seeking ways to prevent offshoring of white-collar jobs - Reuters",
+      "summary": "Trump signs memo seeking ways to prevent offshoring of white-collar jobs  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQmtPOWFFVmp6dGUwa2pkQUxwTk9iWkFKR1pkVjdlSXhZN056UG5IbmtJQ0pFZWQxdnI1SGU3TjNjU3Zfd094THBmLTVBVXQzZUF0LVp6aTBwQ1BWUnExNjhGT3BLRjNjUmluVWxNZUJsbzZEYWJwY3c3SFBlazk2cmtzbTdmU21Ocl9BZlFvLThrRU9JNEFraUJLOHIyel9NR1psRUI1V0hpZEFGd0tNZQ?oc=5",
+      "published_at": "2026-12-24T18:42:25.000Z",
+      "headline_ko": "트럼프, 화이트칼라 일자리 해외 이전 방지 메모 서명",
+      "summary_ko": "트럼프 대통령이 화이트칼라 일자리의 해외 이전을 방지하기 위한 행정 메모에 서명했다.",
+      "detail_ko": "미국 정부가 기술 및 사무직 일자리의 아웃소싱을 제한하려는 정책 의지를 표현한 것으로 보인다. 이는 인도, 필리핀 등 저비용 국가로의 업무 이전 추세에 대한 보호주의적 대응으로 해석되며, 특히 AI와 소프트웨어 개발 등 고부가가치 일자리 보호를 목표로 하는 것으로 보인다. 이러한 정책은 미국 노동시장 보호와 국내 기술 산업 육성이라는 이중 목표를 추구하는 것으로 평가된다.",
+      "impact_ko": "이 정책은 기술 기업들의 운영 비용 증가로 이어질 수 있으며, 특히 아웃소싱에 의존하는 기업들의 수익성에 영향을 미칠 수 있다. 반면 미국 내 고급 인력 수요 증가로 인한 임금 상승 압력이 발생할 수 있으며, 이는 인플레이션 요인으로 작용할 가능성이 있다. 글로벌 기술 기업들의 비용 구조 재편성을 촉발할 수 있으며, 미국-인도 간 기술 협력 관계에도 영향을 미칠 수 있다."
+    },
+    {
+      "headline": "Stocks get Christmas boost from US-China trade truce, dollar firm - Reuters",
+      "summary": "Stocks get Christmas boost from US-China trade truce, dollar firm  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
+      "published_at": "2026-12-24T15:31:26.000Z",
+      "headline_ko": "미중 무역 휴전으로 주식시장 크리스마스 랠리, 달러 강세 지속",
+      "summary_ko": "미국과 중국 간 무역 긴장 완화로 주식시장이 크리스마스 시즌 상승장을 맞이했으며, 달러는 계속 강세를 유지하고 있다.",
+      "detail_ko": "미중 무역 분쟁의 일시적 휴전이 시장 심리를 크게 개선시킨 것으로 보인다. 무역 불확실성이 감소하면서 기업들의 실적 전망이 개선되고, 투자자들의 위험 회피 심리가 완화되는 긍정적 효과가 나타나고 있다. 동시에 달러 강세는 미국 자산의 상대적 매력도를 높이고 있으며, 이는 글로벌 자본의 미국 시장 유입을 촉진하는 요인으로 작용하고 있다.",
+      "impact_ko": "무역 휴전이 지속될 경우 기업 실적 개선과 경기 회복 기대감이 강화될 수 있으며, 이는 주식시장의 상승 추세를 뒷받침할 수 있다. 그러나 무역 협상이 재개될 경우 불확실성이 재증가할 수 있으므로 시장 변동성이 높아질 가능성도 있다. 달러 강세는 신흥시장 자산에 압력을 가할 수 있으며, 글로벌 자본 배분에 영향을 미칠 수 있다."
+    },
+    {
+      "headline": "Japan moving to new phase in digital finance, BOJ executive says - Reuters",
+      "summary": "Japan moving to new phase in digital finance, BOJ executive says  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYXZHMlNiQXZISTlpMlhJMW5raUtROFM1cFM3LVFweHBoN3hhT3NXdGgtSU1KSjdJWXRnS1Itd3d2QXREQnR5Tk4wM005a2xEQktEUjhKUkFoRG9lbmIyUG5sLUJaV2hiX05Va19ENkNmY0h4RFpNWnNaYVZGVUFQREI5OGVmZkMtSG5Za3FSbDFkVlVSUGVnaDNkNnVlVEFmZ2JfOEhxRQ?oc=5",
+      "published_at": "2026-12-24T03:35:03.000Z",
+      "headline_ko": "일본, 디지털 금융 새 단계로 진입 - 일본은행 임원 발언",
+      "summary_ko": "일본은행 임원이 일본이 디지털 금융의 새로운 단계로 진입하고 있다고 발언했다.",
+      "detail_ko": "일본 중앙은행이 디지털 화폐와 금융 기술 분야에서 정책 전환을 시사하고 있다. 이는 글로벌 중앙은행들의 CBDC(중앙은행 디지털화폐) 개발 움직임과 맥락을 같이하며, 일본도 금융 시스템의 디지털화를 적극 추진하려는 의지를 보여주는 것으로 해석된다. 이러한 움직임은 금융 결제 시스템의 현대화와 금융 포용성 확대를 목표로 하는 것으로 보인다.",
+      "impact_ko": "디지털 금융 정책의 강화는 일본의 금융 기술 기업들에게 성장 기회를 제공할 수 있으며, 금융 시스템의 효율성 개선으로 이어질 수 있다. CBDC 개발이 진행될 경우 기존 금융 기관들의 역할 재정의가 필요할 수 있으며, 암호화폐 시장과의 상호작용도 변할 수 있다. 일본의 디지털 금융 정책 추진은 아시아 지역의 금융 기술 표준화에도 영향을 미칠 가능성이 있다."
+    },
     {
       "headline": "Wall Street gains, oil dips after US inflation report - Reuters",
       "summary": "Wall Street gains, oil dips after US inflation report  Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5",
       "published_at": "2026-12-23T21:43:38.000Z",
-      "headline_ko": "미국 인플레이션 보고서 이후 월스트리트 상승, 유가 하락",
-      "summary_ko": "미국 인플레이션 데이터 발표 이후 주식시장이 상승세를 보인 반면 유가는 하락했다.",
-      "detail_ko": "미국의 최신 인플레이션 지표가 발표되면서 시장이 연방준비제도의 금리 인상 가능성을 재평가하고 있다. 인플레이션 데이터의 내용에 따라 금리 경로에 대한 시장의 기대가 조정되고 있으며, 이는 주식과 에너지 시장에 상반된 영향을 미치고 있다. 주식시장은 경제 데이터에 긍정적으로 반응한 반면, 유가는 경제 둔화 우려나 수급 불균형 등의 요인으로 약세를 보이고 있다.",
-      "impact_ko": "인플레이션 데이터가 금리 정책 방향을 결정하는 중요한 지표로 작용하면서 향후 연준의 정책 결정에 영향을 미칠 수 있다. 금리 인상 시나리오가 강화될 경우 성장주와 에너지주 간 상대적 강약이 더욱 갈릴 수 있으며, 이는 포트폴리오 자산배분 전략에 영향을 줄 수 있다."
+      "headline_ko": "미국 인플레이션 보고서 이후 월가 상승, 유가 하락",
+      "summary_ko": "미국 인플레이션 데이터 발표 후 주식시장은 상승했으나 유가는 하락했다.",
+      "detail_ko": "인플레이션 보고서의 내용이 시장 기대치와 비교하여 상대적으로 긍정적으로 평가된 것으로 보인다. 주식시장의 상승은 인플레이션이 예상보다 낮거나 관리 가능한 수준이라는 해석에서 비롯된 것으로 해석되며, 이는 연방준비제도의 금리 인상 필요성을 낮출 수 있다는 기대감을 반영한다. 반면 유가 하락은 경기 둔화 우려나 수요 약화 신호로 해석될 수 있다.",
+      "impact_ko": "인플레이션 안정화 신호는 채권 시장에서 금리 인하 기대감을 높일 수 있으며, 이는 주식시장에 긍정적으로 작용할 수 있다. 유가 하락은 소비자 물가 안정화에 도움이 될 수 있으나, 에너지 기업들의 수익성에는 부정적 영향을 미칠 수 있다. 경기 전망에 대한 불확실성이 여전히 존재하므로, 향후 경제 지표 발표에 따라 시장 방향이 크게 변할 수 있다."
     },
     {
       "headline": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran - Reuters",
@@ -164,10 +235,10 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
       "published_at": "2026-12-23T20:20:57.000Z",
-      "headline_ko": "트럼프 이란 즉시 군사행동 배제 후 유가 3% 하락",
-      "summary_ko": "트럼프 대통령이 이란에 대한 즉시 군사행동을 배제한다고 밝힌 이후 유가가 3% 하락했다.",
-      "detail_ko": "중동 지정학적 긴장이 완화될 가능성이 높아지면서 유가가 급락했다. 이란과의 군사 충돌 우려가 감소하면서 공급 차질에 대한 시장의 불안감이 해소되었고, 이는 에너지 가격에 직접적인 하락 압력으로 작용했다. 지정학적 리스크 프리미엄이 축소되면서 유가는 수급 펀더멘털 중심으로 재평가되는 모습이다.",
-      "impact_ko": "유가 하락은 에너지 관련 기업의 수익성 악화로 이어질 수 있으며, 에너지주 투자자들의 심리 위축으로 이어질 가능성이 있다. 반면 유가 하락은 운송·항공·화학 등 에너지 소비 산업의 원가 부담을 경감시켜 이들 업종의 수익성 개선에 긍정적으로 작용할 수 있다."
+      "headline_ko": "트럼프, 이란 군사 행동 즉시 단행 배제 - 유가 3% 하락",
+      "summary_ko": "트럼프 대통령이 이란에 대한 즉각적인 군사 행동을 배제한다고 밝혔으며, 이에 따라 유가가 3% 하락했다.",
+      "detail_ko": "미국 행정부의 이란 정책이 현재로서는 군사 행동을 배제하는 방향으로 설정된 것으로 보인다. 이는 중동 지정학적 긴장이 단기적으로 완화될 가능성을 시사하며, 유가 급등 리스크가 낮아지는 것을 의미한다. 유가 3% 하락은 이러한 지정학적 리스크 완화가 즉시 시장에 반영된 결과로 해석되며, 에너지 시장의 불확실성 프리미엄이 축소되고 있음을 보여준다.",
+      "impact_ko": "지정학적 리스크 완화는 유가 안정화를 통해 글로벌 인플레이션 압력을 낮출 수 있으며, 이는 중앙은행의 금리 정책에 긍정적 영향을 미칠 수 있다. 에너지 수입국들의 경제 부담이 감소할 수 있으나, 에너지 수출국들의 수익성에는 부정적 영향을 미칠 수 있다. 유가 안정화는 기업들의 비용 구조 개선으로 이어질 수 있으며, 이는 기업 실적 개선 기대감을 높일 수 있다."
     },
     {
       "headline": "Dollar gains as inflation, growth data back Fed hike bets - Reuters",
@@ -175,65 +246,10 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5",
       "published_at": "2026-12-23T19:43:36.000Z",
-      "headline_ko": "인플레이션·성장 데이터에 힘입어 달러 강세",
-      "summary_ko": "미국의 인플레이션과 성장 데이터가 연방준비제도의 금리 인상 가능성을 높이면서 달러가 강세를 보였다.",
-      "detail_ko": "미국의 경제 데이터가 연준의 금리 인상 시나리오를 뒷받침하면서 달러 수요가 증가했다. 인플레이션이 예상보다 높거나 경제 성장이 견조하면 연준이 금리를 유지하거나 인상할 가능성이 높아지며, 이는 달러 자산의 상대적 매력도를 높인다. 국제 자본이 더 높은 수익률을 제공하는 달러 자산으로 유입되면서 달러 강세가 심화되는 구조다.",
-      "impact_ko": "달러 강세는 신흥시장 통화와 상품 가격에 하락 압력을 미칠 수 있으며, 달러 차입금이 많은 신흥국 기업들의 상환 부담을 증가시킬 수 있다. 미국 수출 기업들의 경쟁력 약화로 이어질 수 있는 반면, 달러 자산 투자자들에게는 환율 차익 기회를 제공할 수 있다."
-    },
-    {
-      "headline": "Three oil tankers attacked off Iraq's Basra port - Reuters",
-      "summary": "Three oil tankers attacked off Iraq's Basra port  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb0x0bDNGN3hSY0Z4YlY4TmYxNUc5MUwxbXFDbTNscFF2RURyai1TQjg1WXhYdDdGQnJvenJZcmh6Z3hHUUViMG9Zdm9aTF9zQzNObWRRZjZTYjV2WWZlcllXbnFDX1BGc2ZoMVk3Qk1DLXZqLUVERG4wZGlvOVJHY2hGS0lSd1F0bzh4SHYxV3E3UWtPaE5UclJVdUVPQQ?oc=5",
-      "published_at": "2026-12-23T18:49:10.000Z",
-      "headline_ko": "이라크 바스라항 인근 유조선 3척 공격",
-      "summary_ko": "이라크 바스라항 인근에서 유조선 3척이 공격을 받았다.",
-      "detail_ko": "중동 해역의 해상 보안 위협이 현실화되면서 에너지 공급망 리스크가 재부각되고 있다. 바스라항은 이라크의 주요 석유 수출 거점으로, 이 지역의 안보 불안정은 글로벌 석유 공급에 직접적인 영향을 미칠 수 있다. 해상 운송 경로의 위험 증가는 보험료 상승과 운송 지연으로 이어질 수 있으며, 이는 에너지 가격에 상승 압력을 가할 수 있다.",
-      "impact_ko": "유조선 공격 사건은 중동 지정학적 긴장의 심화를 신호할 수 있으며, 이는 유가에 상승 압력을 미칠 수 있다. 해상 운송 안보 악화는 글로벌 에너지 공급망의 불확실성을 높여 에너지 가격 변동성 확대로 이어질 수 있으며, 이는 에너지 수입국들의 경제 부담을 증가시킬 수 있다."
-    },
-    {
-      "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-      "summary": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
-      "published_at": "2026-12-23T17:48:13.000Z",
-      "headline_ko": "비트코인의 4년 사이클, 2027년 금리 인상과 양자컴퓨팅 우려로 시험대에",
-      "summary_ko": "비트코인의 역사적 4년 사이클이 2027년 연준 금리 인상 가능성과 양자컴퓨팅 위협으로 인해 도전에 직면할 수 있다는 분석이 제기됐다.",
-      "detail_ko": "비트코인은 역사적으로 4년 주기의 가격 사이클을 보여왔으나, 거시경제 환경 변화와 기술적 위협이 이 패턴을 깨뜨릴 수 있다는 우려가 나타나고 있다. 연준의 금리 인상 가능성은 기관투자자들의 위험자산 선호도를 낮춰 비트코인 수요를 억제할 수 있으며, 양자컴퓨팅의 발전은 블록체인 보안에 대한 장기적 우려를 증폭시킬 수 있다. 이러한 요인들이 복합적으로 작용하면서 비트코인의 전통적 사이클 패턴이 변형될 가능성이 제기되고 있다.",
-      "impact_ko": "금리 인상 시나리오가 강화될 경우 기관투자자들의 비트코인 수요가 감소할 수 있으며, 이는 암호화폐 시장 전반의 약세로 이어질 수 있다. 양자컴퓨팅 위협에 대한 우려 확산은 암호화폐의 보안성에 대한 신뢰도를 훼손시켜 장기 투자 심리를 위축시킬 수 있으며, 이는 암호화폐 채택 확대에 부정적 영향을 미칠 수 있다."
-    },
-    {
-      "headline": "Looking to 'cash-maxx' in the new year? Here's when financial planners say a higher rate is worth switching banks",
-      "summary": "You could be earning more interest in a higher-yielding savings account, but sometimes switching banks or opening a new account may not be worth the hassle.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/make-it/2026/12/23/when-to-switch-savings-accounts.html",
-      "published_at": "2026-12-23T16:30:04.000Z",
-      "headline_ko": "새해 '캐시 맥스'를 노린다면? 금융 플래너가 추천하는 계좌 전환 시점",
-      "summary_ko": "금융 플래너들이 더 높은 이자율을 제공하는 저축 계좌로 전환할 가치가 있는 시점을 제시했다.",
-      "detail_ko": "금리 환경 변화에 따라 저축 상품의 수익률이 달라지면서 소비자들의 자산 배치 전략이 중요해지고 있다. 금융 플래너들은 계좌 전환의 번거로움과 더 높은 이자 수익 사이의 손익분기점을 분석하여 전환 시점을 제시하고 있다. 이는 개인 금융 관리에서 금리 변화에 민첩하게 대응하는 것의 중요성을 강조하는 사례로, 거시금리 환경이 개인 자산관리 의사결정에 미치는 영향을 보여준다.",
-      "impact_ko": "금리 환경에 따른 저축 상품 선택의 최적화는 개인 자산의 실질 수익률을 높일 수 있으며, 이는 소비자 자산 증식에 긍정적으로 작용할 수 있다. 금융 기관들 간의 금리 경쟁 심화로 이어질 수 있으며, 이는 소비자들에게 더 나은 금융 상품 선택 기회를 제공할 수 있다."
-    },
-    {
-      "headline": "Our top 10 things to watch in the stock market Wednesday",
-      "summary": "The November PCE came in hotter than expected.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/23/our-top-10-things-to-watch-in-the-stock-market-wednesday.html",
-      "published_at": "2026-12-23T14:05:59.000Z",
-      "headline_ko": "주식시장 주목할 10대 뉴스: 11월 PCE 예상 상회",
-      "summary_ko": "11월 개인소비지출(PCE) 인플레이션 지표가 예상을 상회했으며, 이것이 수요일 주식시장의 주요 관심사다.",
-      "detail_ko": "11월 PCE가 시장 예상을 웃돌면서 인플레이션 압력이 여전히 존재함을 시사하고 있다. PCE는 연준이 가장 중시하는 인플레이션 지표로, 이 수치가 높으면 연준의 금리 인상 가능성이 높아진다. 이는 주식시장의 금리 경로 기대를 상향 조정하게 만들며, 특히 금리에 민감한 성장주와 기술주의 밸류에이션에 영향을 미칠 수 있다.",
-      "impact_ko": "PCE 상회는 연준의 금리 인상 시나리오를 강화시켜 주식시장의 변동성을 높일 수 있다. 금리 인상 기대가 강화될 경우 성장주의 상대적 매력도가 감소하면서 섹터 로테이션이 발생할 수 있으며, 이는 기술주 중심의 나스닥 지수에 부정적 영향을 미칠 수 있다."
-    },
-    {
-      "headline": "Gold holds steady ahead of key US inflation data - Reuters",
-      "summary": "Gold holds steady ahead of key US inflation data  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
-      "published_at": "2026-12-23T12:50:00.000Z",
-      "headline_ko": "주요 미국 인플레이션 데이터 앞두고 금이 안정세 유지",
-      "summary_ko": "미국의 주요 인플레이션 데이터 발표를 앞두고 금이 안정적인 가격대를 유지하고 있다.",
-      "detail_ko": "금은 인플레이션 헤지 자산으로서 거시경제 데이터에 민감하게 반응하는 특성을 보이고 있다. 인플레이션 데이터 발표 전 금이 안정세를 보이는 것은 시장이 결과에 대해 엇갈린 기대를 가지고 있음을 시사한다. 금리 인상 가능성이 높아지면 금의 기회비용이 증가하여 금 수요가 감소할 수 있으나, 인플레이션 우려가 심화되면 금의 헤지 수요가 증가할 수 있다.",
-      "impact_ko": "인플레이션 데이터의 결과에 따라 금 가격의 방향성이 결정될 수 있으며, 이는 포트폴리오 헤징 전략에 영향을 미칠 수 있다. 금리 인상 시나리오가 강화될 경우 금의 상대적 매력도가 감소하면서 금 가격에 하락 압력을 미칠 수 있으며, 반대로 인플레이션 우려가 심화되면 금 수요 증가로 가격 상승 압력이 발생할 수 있다."
+      "headline_ko": "인플레이션·성장 데이터가 연준 인상 베팅 뒷받침, 달러 강세",
+      "summary_ko": "미국의 인플레이션과 성장 데이터가 연방준비제도의 금리 인상 가능성을 뒷받침하면서 달러가 강세를 보이고 있다.",
+      "detail_ko": "최근 경제 지표들이 연방준비제도의 금리 인상 필요성을 시사하는 것으로 평가되고 있다. 인플레이션이 여전히 관리 필요 수준이고 경제 성장이 견고한 것으로 나타나면서, 시장은 연방준비제도가 금리를 유지하거나 추가 인상할 가능성을 높게 평가하고 있다. 이러한 기대감은 달러 자산의 상대적 매력도를 높이고 있으며, 글로벌 자본의 미국 자산 선호 현상으로 이어지고 있다.",
+      "impact_ko": "연방준비제도의 강경한 금리 기조 지속 가능성은 달러 강세를 지속시킬 수 있으며, 이는 신흥시장 자산에 압력을 가할 수 있다. 높은 금리 환경은 기업들의 차입 비용을 증가시킬 수 있으나, 저금리 자산에서 고금리 자산으로의 자본 이동을 촉진할 수 있다. 글로벌 경제의 금리 격차 확대는 환율 변동성을 높일 수 있으며, 국제 무역과 자본 흐름에 영향을 미칠 수 있다."
     }
   ],
   "calendar": [
