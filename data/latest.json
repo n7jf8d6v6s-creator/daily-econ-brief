@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T01:08:14.844Z",
+  "generated_at": "2026-12-28T01:52:40.258Z",
   "stale_sections": [],
   "market": {
     "stocks": [
@@ -62,70 +62,70 @@
       {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "price": 49176,
-        "change_pct": -1.31426
+        "price": 48819,
+        "change_pct": -0.94018
       },
       {
         "symbol": "ETH",
         "name": "Ethereum",
-        "price": 1575.55,
-        "change_pct": -0.63879
-      },
-      {
-        "symbol": "FIGR_HELOC",
-        "name": "Figure Heloc",
-        "price": 1.076,
-        "change_pct": 1.22209
-      },
-      {
-        "symbol": "TRX",
-        "name": "TRON",
-        "price": 0.286248,
-        "change_pct": 0.03186
-      },
-      {
-        "symbol": "USDE",
-        "name": "Ethena USDe",
-        "price": 0.999733,
-        "change_pct": -0.00176
-      },
-      {
-        "symbol": "DAI",
-        "name": "Dai",
-        "price": 0.999861,
-        "change_pct": -0.00717
+        "price": 1564.52,
+        "change_pct": -1.01083
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 385.82,
-        "change_pct": -6.63433
+        "price": 395.67,
+        "change_pct": 2.53175
+      },
+      {
+        "symbol": "LEO",
+        "name": "LEO Token",
+        "price": 8.91,
+        "change_pct": 0.23631
+      },
+      {
+        "symbol": "USDT",
+        "name": "Tether",
+        "price": 0.999571,
+        "change_pct": 0.0289
+      },
+      {
+        "symbol": "DAI",
+        "name": "Dai",
+        "price": 1,
+        "change_pct": 0.01293
+      },
+      {
+        "symbol": "XRP",
+        "name": "XRP",
+        "price": 0.783654,
+        "change_pct": -2.41048
       },
       {
         "symbol": "ADA",
         "name": "Cardano",
-        "price": 0.126139,
-        "change_pct": -3.26756
+        "price": 0.123623,
+        "change_pct": -2.38934
+      },
+      {
+        "symbol": "LINK",
+        "name": "Chainlink",
+        "price": 7.65,
+        "change_pct": -1.95336
       },
       {
         "symbol": "DOGE",
         "name": "Dogecoin",
-        "price": 0.04854986,
-        "change_pct": -3.14598
-      },
-      {
-        "symbol": "SOL",
-        "name": "Solana",
-        "price": 59.7,
-        "change_pct": -2.38271
+        "price": 0.04786614,
+        "change_pct": -1.67391
       }
     ]
   },
   "insight": {
     "paragraphs_ko": [
-      "오늘 미국 주식시장은 전반적으로 상승세를 보였으며, S&P 500 ETF(SPY)와 나스닥100 ETF(QQQ)가 각각 0.79%, 0.53% 상승했다. 이는 인플레이션 지표 발표 이후 연방준비제도의 금리 인상 우려가 완화되면서 위험자산에 대한 수요가 회복된 것으로 해석된다.",
-      "빅테크 기업들이 특히 강세를 보였는데, 마이크로소프트(+1.40%), 알파벳(+1.21%), 애플(+0.95%), 메타(+0.91%)가 모두 1% 전후의 상승률을 기록했다. 트럼프 행정부의 반도체 수출 규제 정책 발표에도 불구하고 미국 기술주들이 상승한 것은 장기적 AI 수요 전망과 국내 칩 제조 강화 정책에 대한 긍정적 평가로 보인다.",
-      "암호화폐 시장은 전반적으로 약세를 나타냈으며, 비트코인(-1.31%), 이더리움(-0.64%), 솔라나(-2.38%), 카르다노(-3.27%), 도지코인(-3.15%)이 모두 하락했다. 달러 강세가 지속되고 있는 가운데 연방준비제도의 금리 전망 불확실성이 위험자산인 암호화폐로부터의 자금 이탈을 초래한 것으로 보인다. 특히 모네로(-6.63%)는 프라이버시 코인에 대한 규제 우려가 추가적 하락 압력으로 작용했을 가능성이 있다."
+      "오늘 미국 주식시장은 전반적으로 상승세를 보였으며, S&P 500과 나스닥100 ETF가 각각 0.79%, 0.53% 상승했다. 이는 트럼프 행정부의 반도체 산업 보호 정책과 화이트칼라 일자리 유지 움직임이 시장에 긍정적으로 평가되면서 위험자산 선호 심리가 작용한 것으로 해석된다.",
+      "마이크로소프트(+1.40%), 알파벳(+1.21%), 애플(+0.95%), 메타(+0.91%) 등 대형 기술주들이 일제히 상승했다. 트럼프의 반도체 산업 보호 정책이 미국 첨단기술 기업들의 경쟁력 강화로 이어질 수 있다는 기대감과 함께, 달러 약세 전환 신호가 글로벌 수익성이 높은 기술기업들에 긍정적으로 작용한 것으로 보인다.",
+      "암호화폐 시장은 비트코인(-0.94%), 이더리움(-1.01%), XRP(-2.41%), 카르다노(-2.39%) 등이 하락했다. 미국 금리 전망에 대한 불확실성과 달러 강세 지속 우려가 위험자산인 암호화폐에 약세 압력을 주고 있으며, 특히 알트코인들이 더 큰 낙폭을 기록하는 모습이다. 다만 프라이버시 코인인 모네로(+2.53%)는 규제 리스크 회피 수요로 상대적 강세를 보이는 것으로 해석되는데, 이는 투자 조언이 아니라는 점을 명시합니다."
     ],
     "movers": [
       {
@@ -134,7 +134,7 @@
         "price": 466.63,
         "change_pct": 1.395,
         "type": "stock",
-        "reason_ko": "AI 기술주 강세, 빅테크 랠리"
+        "reason_ko": "반도체 보호정책 수혜 기대"
       },
       {
         "symbol": "GOOGL",
@@ -142,23 +142,23 @@
         "price": 292.91,
         "change_pct": 1.2059,
         "type": "stock",
-        "reason_ko": "기술주 상승, 인플레이션 완화 기대"
+        "reason_ko": "기술주 강세, 달러 약세 혜택"
       },
       {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "price": 49176,
-        "change_pct": -1.31426,
+        "price": 48819,
+        "change_pct": -0.94018,
         "type": "crypto",
-        "reason_ko": "달러 강세, 금리 불확실성"
+        "reason_ko": "금리 불확실성으로 약세"
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 385.82,
-        "change_pct": -6.63433,
+        "price": 395.67,
+        "change_pct": 2.53175,
         "type": "crypto",
-        "reason_ko": "프라이버시 코인 규제 우려"
+        "reason_ko": "규제회피 수요 증가"
       }
     ]
   },
@@ -169,10 +169,10 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNjFCcnJKaE1qcHoyOWdIRFczUDJQb09mNjdidTJ5d1lkaUt0YXp5RnlUdDl5eDNWcXdaUTdLWkhDYWdxczFLbmY4YW1DOHgwbjVQQlNiT2RmcE50c2xNdjhuNDJkeTBQSnF6SEFxRDBlSXA3eURBekprQmk4bVhBWk5HODZiM0x5a0hLNVBtSjUtMV9DZ0V2bVhtR1ZqWGVjVkZ6R1NKYVFhMEFTMGR1Y2EzdG5TbkFQVXlHUWVGc2E?oc=5",
       "published_at": "2026-12-25T13:41:43.000Z",
-      "headline_ko": "러시아 정부, 석유 정제시설 신규 장비로 연료 공급 확대 추진",
-      "summary_ko": "러시아 정부가 석유 정제 시설에 신규 장비를 도입하여 연료 공급을 증대할 계획을 발표했다.",
-      "detail_ko": "러시아는 국제 제재 속에서도 에너지 산업 자립도를 높이기 위해 국내 정제 인프라 현대화에 투자하고 있다. 이는 기존 시설의 효율성 개선과 생산 능력 확대를 통해 국내 수요 충족과 수출 역량 강화를 동시에 추구하는 전략으로 해석된다. 에너지 수출은 러시아 경제의 핵심 수입원이므로, 정제 능력 강화는 중장기 경제 안정성 확보 차원에서 중요한 의미를 갖는다.",
-      "impact_ko": "러시아의 석유 공급 확대는 글로벌 유가에 하방 압력을 가할 수 있으며, 특히 OPEC+ 감산 정책과의 상충 가능성이 있다. 또한 러시아의 에너지 수출 증가는 국제 제재 회피 및 우회 거래 증가로 이어질 수 있어 지정학적 긴장을 심화시킬 우려가 있다."
+      "headline_ko": "러시아 정부, 석유정제시설 신규 장비로 연료 공급 확대 추진",
+      "summary_ko": "러시아 정부가 석유정제 시설에 신규 장비를 도입해 국내 연료 공급을 늘릴 계획이다.",
+      "detail_ko": "러시아는 국제 제재 속에서도 에너지 자립도를 높이기 위해 석유정제 인프라 현대화에 투자하고 있다. 이는 기존 시설의 효율성 개선과 생산량 증대를 목표로 하는 전략으로 보인다. 러시아의 이러한 움직임은 글로벌 에너지 시장에서 공급 측면의 변수로 작용할 수 있다.",
+      "impact_ko": "러시아의 연료 공급 확대가 실현될 경우 국제 유가에 하방 압력을 줄 수 있다. 다만 제재로 인한 기술 부족과 자금 조달 어려움이 계획 이행을 제약할 가능성도 있다. 에너지 시장의 공급 안정성 논의에 영향을 미칠 수 있다."
     },
     {
       "headline": "UAE markets subdued as US interest rate expectations weigh - Reuters",
@@ -180,10 +180,10 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbzBjXzNIZW9QSDhKMFc4aFRQSlYwRm5rdXE5dVJYQ09WN19aVWd3dm0zYVpqQlFvd3ZWUHpMdEc5UnRCYnJiMnlwcm4zWFZVRjZFcFFJM0dVYjh6WFpUUXNqY2dqeWJVZmFTMWFZSFA1WmhWWFRnQTlTRFZuMDhxV2dPQmtzRmVwald4a2p2S1JVOVZEMnc0bVFjVXVpSHI5VWJjeEpGenQzVmUya0E?oc=5",
       "published_at": "2026-12-25T12:46:58.000Z",
-      "headline_ko": "미국 금리 전망 부담으로 UAE 증시 약세",
-      "summary_ko": "미국 금리 인상 기대감이 고조되면서 UAE 증시가 약세를 보이고 있다.",
-      "detail_ko": "중동 지역의 금융시장은 미국 연방준비제도의 정책 방향에 민감하게 반응하는 경향을 보인다. 미국 금리가 높아질 것으로 예상되면 신흥시장으로부터의 자본 유출이 가속화되며, 이는 UAE 같은 중동 금융 허브의 주식시장에 직접적인 하락 압력으로 작용한다. 특히 달러 강세는 현지 통화 자산의 상대적 매력도를 떨어뜨린다.",
-      "impact_ko": "미국 금리 전망의 불확실성이 지속될 경우 신흥시장 전반에서 자본 이탈이 계속될 수 있으며, 이는 UAE를 포함한 중동 지역 경제에 자금 조달 비용 상승으로 이어질 수 있다. 또한 글로벌 위험자산 회피 심리가 강화되면서 신흥국 채권과 주식에 대한 수요 부진이 심화될 가능성이 있다."
+      "headline_ko": "미국 금리 전망이 UAE 주식시장 약세 주도",
+      "summary_ko": "미국 금리 인상 기대감이 높아지면서 UAE 주식시장이 약세를 보이고 있다.",
+      "detail_ko": "미국 연방준비제도의 금리 정책 방향이 글로벌 신흥시장에 미치는 영향이 커지고 있다. 금리 인상 우려는 신흥시장으로의 자본 유입을 감소시키고 현지 통화 약세를 초래할 수 있다. UAE 시장의 약세는 이러한 글로벌 금리 사이클 변화에 대한 시장의 민감한 반응을 보여준다.",
+      "impact_ko": "미국 금리 전망의 불확실성이 지속될 경우 신흥시장 전반에 자본 유출 압력이 계속될 수 있다. 이는 신흥국 통화 약세와 주식시장 부진으로 이어질 가능성이 있다. 글로벌 자산배분 전략에서 신흥시장의 비중 조정을 유도할 수 있다."
     },
     {
       "headline": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - Reuters",
@@ -191,21 +191,21 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
       "published_at": "2026-12-24T20:36:53.000Z",
-      "headline_ko": "달러, 연준 금리 전망에 힘입어 2022년 이후 최고 연간 수익률 기록",
-      "summary_ko": "연방준비제도의 금리 인상 전망에 따라 달러가 강세를 보이며 2022년 이후 최고의 연간 수익률을 달성했고, 위안화는 상승했다.",
-      "detail_ko": "달러 강세는 미국의 상대적으로 높은 금리 수준이 국제 자본을 미국 자산으로 끌어당기는 메커니즘에서 비롯된다. 연준의 금리 인상 기대가 높아질수록 달러 수요는 증가하며, 이는 다른 통화 대비 달러의 가치를 상승시킨다. 반면 위안화의 상승은 중국 경제 약세와 자본 유출 우려 속에서도 상대적 가치 조정이 이루어지고 있음을 시사한다.",
-      "impact_ko": "강한 달러는 미국 수출 기업의 경쟁력을 약화시킬 수 있으며, 달러 표시 채무를 보유한 신흥국의 상환 부담을 증가시킬 수 있다. 또한 달러 강세는 금 등 달러 표시 상품의 가격을 하락시켜 원자재 수출국의 수익성을 악화시킬 가능성이 있다."
+      "headline_ko": "달러, 2022년 이후 최고 강세 기록 - 연방준비제도 금리 전망이 주요 요인",
+      "summary_ko": "미국 연방준비제도의 금리 정책 전망에 따라 달러가 2022년 이후 최강 수준으로 상승했으며, 중국 위안화는 상승했다.",
+      "detail_ko": "달러 강세는 미국 금리가 상대적으로 높게 유지될 것이라는 시장 기대에서 비롯된 것이다. 고금리 환경에서 달러 자산의 수익률이 높아지면서 국제 자본이 달러로 쏠리는 현상이 나타나고 있다. 한편 위안화 상승은 중국 경제 전망과 자본 흐름 변화를 반영하는 것으로 해석된다.",
+      "impact_ko": "달러 강세는 달러 차입금이 많은 신흥국 기업들의 상환 부담을 증가시킬 수 있다. 달러 기준 원자재 가격이 상대적으로 높아져 수입국들의 구매력이 약화될 가능성이 있다. 글로벌 무역과 자본 흐름에 구조적 변화를 초래할 수 있다."
     },
     {
       "headline": "Wall Street higher, dollar dips as Trump to sign chip crackdown - Reuters",
       "summary": "Wall Street higher, dollar dips as Trump to sign chip crackdown  Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
-      "published_at": "2026-12-24T19:41:31.000Z",
-      "headline_ko": "트럼프 반도체 수출 규제 정책 발표 속 월스트리트 상승, 달러 약보",
-      "summary_ko": "트럼프 행정부가 반도체 수출 규제 정책을 추진하는 가운데 월스트리트 주가지수가 상승하고 달러는 약세를 보였다.",
-      "detail_ko": "트럼프 정부의 반도체 수출 규제는 미국 국내 칩 제조 산업 보호 및 강화를 목표로 하는 정책으로, 이는 국내 반도체 기업과 관련 산업의 장기 성장성을 높일 것으로 평가되고 있다. 월스트리트의 상승은 이러한 보호주의 정책이 미국 기술 산업의 경쟁력 강화로 이어질 것이라는 긍정적 전망을 반영한 것으로 해석된다. 달러 약세는 반도체 규제로 인한 글로벌 공급망 재편 우려와 미국 수출 경쟁력 약화 가능성이 부분적으로 반영된 결과로 보인다.",
-      "impact_ko": "반도체 수출 규제는 단기적으로 글로벌 칩 공급망에 혼란을 초래할 수 있으며, 미국 반도체 기업의 해외 매출 감소로 이어질 수 있다. 그러나 장기적으로는 미국 국내 반도체 제조 능력 강화와 기술 자립도 향상으로 이어질 가능성이 있어, 시장의 평가가 엇갈릴 수 있다."
+      "published_at": "2026-12-24T20:15:02.000Z",
+      "headline_ko": "트럼프 반도체 산업 보호 정책 추진으로 월스트리트 상승, 달러 약세 전환",
+      "summary_ko": "트럼프 행정부가 반도체 산업 보호 정책에 서명하면서 월스트리트가 상승했고, 달러는 약세로 전환했다.",
+      "detail_ko": "트럼프의 반도체 산업 보호 정책은 미국 첨단기술 산업의 경쟁력 강화와 국내 제조업 육성을 목표로 한다. 이러한 정책이 실행될 경우 미국 기술기업들의 수익성 개선과 고용 창출로 이어질 수 있다는 기대감이 시장에 긍정적으로 작용했다. 동시에 보호주의 정책에 따른 달러 약세 전환이 나타나고 있다.",
+      "impact_ko": "반도체 산업 보호 정책이 강화될 경우 미국 기술주의 실적 개선으로 이어질 수 있다. 다만 글로벌 반도체 공급망 재편과 국제 무역 긴장 심화 가능성도 있다. 달러 약세가 지속될 경우 신흥시장 자산에 대한 수요 회복으로 이어질 수 있다."
     },
     {
       "headline": "Trump signs memo seeking ways to prevent offshoring of white-collar jobs - Reuters",
@@ -214,42 +214,9 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQmtPOWFFVmp6dGUwa2pkQUxwTk9iWkFKR1pkVjdlSXhZN056UG5IbmtJQ0pFZWQxdnI1SGU3TjNjU3Zfd094THBmLTVBVXQzZUF0LVp6aTBwQ1BWUnExNjhGT3BLRjNjUmluVWxNZUJsbzZEYWJwY3c3SFBlazk2cmtzbTdmU21Ocl9BZlFvLThrRU9JNEFraUJLOHIyel9NR1psRUI1V0hpZEFGd0tNZQ?oc=5",
       "published_at": "2026-12-24T18:42:25.000Z",
       "headline_ko": "트럼프, 화이트칼라 일자리 해외 이전 방지 메모 서명",
-      "summary_ko": "트럼프 대통령이 화이트칼라 일자리의 해외 이전을 방지하기 위한 행정 메모에 서명했다.",
-      "detail_ko": "이 정책은 미국 내 고급 인력 일자리 유지를 목표로 하는 보호주의적 조치로, 특히 기술, 금융, 컨설팅 등 고부가가치 산업의 아웃소싱 제한을 의도하고 있다. 행정 메모는 법적 구속력을 갖는 입법과는 달리 행정부의 정책 방향을 제시하는 수준이지만, 기업들의 의사결정에 영향을 미칠 수 있다. 이는 미국 노동시장 보호와 국내 고용 창출을 강조하는 트럼프 행정부의 경제 정책 기조를 반영한다.",
-      "impact_ko": "화이트칼라 일자리 해외 이전 제한은 미국 기업의 운영 비용 상승과 글로벌 경쟁력 약화로 이어질 수 있으며, 특히 아웃소싱에 의존하는 기업들의 수익성 악화를 초래할 수 있다. 또한 이러한 정책은 인도, 필리핀 등 아웃소싱 수혜국의 경제에 부정적 영향을 미칠 가능성이 있다."
-    },
-    {
-      "headline": "Oil steady as Iran fears ease; crude set for 40% annual gain - Reuters",
-      "summary": "Oil steady as Iran fears ease; crude set for 40% annual gain  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
-      "published_at": "2026-12-24T16:20:32.000Z",
-      "headline_ko": "이란 우려 완화 속 유가 안정, 연간 40% 상승률 기록",
-      "summary_ko": "이란 관련 지정학적 우려가 완화되면서 유가가 안정세를 보이고 있으며, 올해 연간 40% 상승률을 기록했다.",
-      "detail_ko": "유가는 중동 지정학적 리스크에 매우 민감하게 반응하는 특성을 갖고 있다. 이란 관련 긴장이 완화되면서 공급 차질 우려가 감소했고, 이는 유가의 급등 압력을 제거했다. 그럼에도 불구하고 올해 연간 40% 상승률은 OPEC+ 감산 정책, 글로벌 수요 회복, 그리고 달러 약세 등 여러 요인이 복합적으로 작용한 결과로 해석된다.",
-      "impact_ko": "유가의 안정화는 에너지 수입국의 인플레이션 압력을 완화시킬 수 있으며, 이는 중앙은행의 금리 인상 필요성을 낮출 수 있다. 반면 유가의 높은 연간 수익률은 에너지 수출국의 재정 수입 증가로 이어져 신흥국 경제에 긍정적 영향을 미칠 수 있다."
-    },
-    {
-      "headline": "Japan moving to new phase in digital finance, BOJ executive says - Reuters",
-      "summary": "Japan moving to new phase in digital finance, BOJ executive says  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYXZHMlNiQXZISTlpMlhJMW5raUtROFM1cFM3LVFweHBoN3hhT3NXdGgtSU1KSjdJWXRnS1Itd3d2QXREQnR5Tk4wM005a2xEQktEUjhKUkFoRG9lbmIyUG5sLUJaV2hiX05Va19ENkNmY0h4RFpNWnNaYVZGVUFQREI5OGVmZkMtSG5Za3FSbDFkVlVSUGVnaDNkNnVlVEFmZ2JfOEhxRQ?oc=5",
-      "published_at": "2026-12-24T03:35:03.000Z",
-      "headline_ko": "일본 중앙은행 임원, 디지털 금융의 새로운 단계 진입 언급",
-      "summary_ko": "일본 중앙은행(BOJ) 임원이 일본이 디지털 금융의 새로운 단계로 진입하고 있다고 밝혔다.",
-      "detail_ko": "일본의 디지털 금융 전환은 중앙은행 디지털화폐(CBDC) 개발, 결제 시스템 현대화, 그리고 금융 기술 인프라 고도화를 포함하는 광범위한 정책 추진을 의미한다. BOJ의 이러한 발언은 일본이 글로벌 디지털 금융 경쟁에서 뒤처지지 않기 위한 전략적 선택으로 해석되며, 특히 중국의 디지털 위안화 개발과 미국의 기술 혁신에 대응하려는 의도를 반영한다.",
-      "impact_ko": "일본의 디지털 금융 전환은 금융 시스템의 효율성 개선과 금융 포용성 확대로 이어질 수 있으며, 장기적으로는 엔화의 국제 결제 통화로서의 위상 강화에 기여할 수 있다. 또한 디지털 금융 인프라 구축은 관련 기술 기업과 금융 기관에 새로운 사업 기회를 제공할 수 있다."
-    },
-    {
-      "headline": "Wall Street gains, oil dips after US inflation report - Reuters",
-      "summary": "Wall Street gains, oil dips after US inflation report  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5",
-      "published_at": "2026-12-23T22:25:00.000Z",
-      "headline_ko": "미국 인플레이션 보고서 이후 월스트리트 상승, 유가 하락",
-      "summary_ko": "미국 인플레이션 지표 발표 이후 월스트리트 주가지수가 상승했고 유가는 하락했다.",
-      "detail_ko": "인플레이션 지표의 발표는 연방준비제도의 향후 금리 정책 방향을 결정하는 핵심 요소이다. 인플레이션이 예상보다 낮거나 둔화되었다면, 이는 연준의 금리 인상 필요성을 낮추고 기존 고금리 정책의 지속 가능성을 높인다. 월스트리트의 상승은 금리 인상 우려 완화에 따른 위험자산 수요 회복을 의미하며, 유가 하락은 경제 성장 둔화 우려와 달러 강세 약화를 반영한 것으로 보인다.",
-      "impact_ko": "인플레이션 완화 신호는 채권 시장에서 금리 인하 기대를 높일 수 있으며, 이는 주식과 암호화폐 같은 위험자산에 긍정적 영향을 미칠 수 있다. 그러나 유가 하락은 에너지 수출국의 수익성 악화와 관련 기업의 실적 부진으로 이어질 수 있으며, 이는 투자 조언이 아님을 명시합니다."
+      "summary_ko": "트럼프 행정부가 화이트칼라 일자리의 해외 이전을 방지하기 위한 행정 메모에 서명했다.",
+      "detail_ko": "이 정책은 미국 내 고급 인력과 전문직 일자리 유지를 목표로 하는 보호주의 정책의 일환이다. 기술, 금융, 컨설팅 등 고부가가치 산업에서 아웃소싱을 제한하려는 의도로 해석된다. 이는 미국 기업들의 비용 구조와 글로벌 운영 전략에 영향을 미칠 수 있는 정책이다.",
+      "impact_ko": "화이트칼라 일자리 보호 정책이 강화될 경우 미국 기업들의 운영 비용이 증가할 가능성이 있다. 이는 기업 수익성 압박으로 이어질 수 있지만, 국내 고용 창출과 소비 활성화로 경제 성장을 견인할 수도 있다. 글로벌 아웃소싱 산업과 신흥국 서비스 산업에는 부정적 영향을 미칠 수 있다."
     }
   ],
   "calendar": [
