@@ -1,222 +1,247 @@
 {
-  "generated_at": "2026-12-28T01:52:40.258Z",
+  "generated_at": "2026-12-29T04:05:50.206Z",
   "stale_sections": [],
   "market": {
     "stocks": [
       {
         "symbol": "AAPL",
         "name": "애플",
-        "price": 345.67,
-        "change_pct": 0.9462
+        "price": 343.76,
+        "change_pct": -0.5526
       },
       {
         "symbol": "MSFT",
         "name": "마이크로소프트",
-        "price": 466.63,
-        "change_pct": 1.395
+        "price": 463.73,
+        "change_pct": -0.6215
       },
       {
         "symbol": "NVDA",
         "name": "엔비디아",
-        "price": 141.83,
-        "change_pct": 0.7244
+        "price": 141.85,
+        "change_pct": 0.0141
       },
       {
         "symbol": "TSLA",
         "name": "테슬라",
-        "price": 393.52,
-        "change_pct": -0.1269
+        "price": 385.83,
+        "change_pct": -1.9542
       },
       {
         "symbol": "AMZN",
         "name": "아마존",
-        "price": 274.21,
-        "change_pct": 0.355
+        "price": 274.04,
+        "change_pct": -0.062
       },
       {
         "symbol": "GOOGL",
         "name": "알파벳(구글)",
-        "price": 292.91,
-        "change_pct": 1.2059
+        "price": 290.16,
+        "change_pct": -0.9389
       },
       {
         "symbol": "META",
         "name": "메타",
-        "price": 736.89,
-        "change_pct": 0.9134
+        "price": 729.11,
+        "change_pct": -1.0558
       },
       {
         "symbol": "SPY",
         "name": "S&P 500 ETF",
-        "price": 740.23,
-        "change_pct": 0.7884
+        "price": 738.58,
+        "change_pct": -0.2229
       },
       {
         "symbol": "QQQ",
         "name": "나스닥100 ETF",
-        "price": 680.84,
-        "change_pct": 0.5286
+        "price": 678.67,
+        "change_pct": -0.3187
       }
     ],
     "crypto": [
       {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "price": 48819,
-        "change_pct": -0.94018
+        "price": 49079,
+        "change_pct": 1.1706
       },
       {
         "symbol": "ETH",
         "name": "Ethereum",
-        "price": 1564.52,
-        "change_pct": -1.01083
+        "price": 1579.92,
+        "change_pct": 1.16343
       },
       {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 395.67,
-        "change_pct": 2.53175
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "price": 827.25,
+        "change_pct": 4.06252
       },
       {
-        "symbol": "LEO",
-        "name": "LEO Token",
-        "price": 8.91,
-        "change_pct": 0.23631
-      },
-      {
-        "symbol": "USDT",
-        "name": "Tether",
-        "price": 0.999571,
-        "change_pct": 0.0289
-      },
-      {
-        "symbol": "DAI",
-        "name": "Dai",
-        "price": 1,
-        "change_pct": 0.01293
-      },
-      {
-        "symbol": "XRP",
-        "name": "XRP",
-        "price": 0.783654,
-        "change_pct": -2.41048
+        "symbol": "SOL",
+        "name": "Solana",
+        "price": 60.12,
+        "change_pct": 1.43328
       },
       {
         "symbol": "ADA",
         "name": "Cardano",
-        "price": 0.123623,
-        "change_pct": -2.38934
+        "price": 0.125249,
+        "change_pct": 1.43113
       },
       {
-        "symbol": "LINK",
-        "name": "Chainlink",
-        "price": 7.65,
-        "change_pct": -1.95336
+        "symbol": "WBT",
+        "name": "WhiteBIT Coin",
+        "price": 50.15,
+        "change_pct": 1.17502
+      },
+      {
+        "symbol": "XRP",
+        "name": "XRP",
+        "price": 0.770782,
+        "change_pct": -1.37134
+      },
+      {
+        "symbol": "TRX",
+        "name": "TRON",
+        "price": 0.284745,
+        "change_pct": -0.41868
+      },
+      {
+        "symbol": "LEO",
+        "name": "LEO Token",
+        "price": 8.99,
+        "change_pct": -0.0609
       },
       {
         "symbol": "DOGE",
         "name": "Dogecoin",
-        "price": 0.04786614,
-        "change_pct": -1.67391
+        "price": 0.04763961,
+        "change_pct": -0.05205
       }
     ]
   },
   "insight": {
     "paragraphs_ko": [
-      "오늘 미국 주식시장은 전반적으로 상승세를 보였으며, S&P 500과 나스닥100 ETF가 각각 0.79%, 0.53% 상승했다. 이는 트럼프 행정부의 반도체 산업 보호 정책과 화이트칼라 일자리 유지 움직임이 시장에 긍정적으로 평가되면서 위험자산 선호 심리가 작용한 것으로 해석된다.",
-      "마이크로소프트(+1.40%), 알파벳(+1.21%), 애플(+0.95%), 메타(+0.91%) 등 대형 기술주들이 일제히 상승했다. 트럼프의 반도체 산업 보호 정책이 미국 첨단기술 기업들의 경쟁력 강화로 이어질 수 있다는 기대감과 함께, 달러 약세 전환 신호가 글로벌 수익성이 높은 기술기업들에 긍정적으로 작용한 것으로 보인다.",
-      "암호화폐 시장은 비트코인(-0.94%), 이더리움(-1.01%), XRP(-2.41%), 카르다노(-2.39%) 등이 하락했다. 미국 금리 전망에 대한 불확실성과 달러 강세 지속 우려가 위험자산인 암호화폐에 약세 압력을 주고 있으며, 특히 알트코인들이 더 큰 낙폭을 기록하는 모습이다. 다만 프라이버시 코인인 모네로(+2.53%)는 규제 리스크 회피 수요로 상대적 강세를 보이는 것으로 해석되는데, 이는 투자 조언이 아니라는 점을 명시합니다."
+      "오늘 글로벌 주식시장은 미국의 쿠바 공습과 호르무즈 해협 긴장 고조로 인한 지정학적 리스크 확대에 따라 광범위한 낙폭을 기록했다. S&P 500과 나스닥100 ETF가 각각 -0.22%, -0.32% 하락하며 위험자산 회피 심리가 나타났고, 특히 테슬라(-1.95%), 메타(-1.06%), 구글(-0.94%)과 같은 대형 기술주들이 더 큰 낙폭을 보였다.",
+      "암호화폐 시장에서는 비트코인(+1.17%), 이더리움(+1.16%), 솔라나(+1.43%)가 소폭 상승세를 유지한 것으로 해석된다. 달러 강세가 지배적인 환경에서도 비트코인과 주요 알트코인들이 방어력을 보인 것은, 지정학적 불확실성 속에서 암호화폐가 대체 자산으로서의 수요를 유지하고 있음을 시사한다.",
+      "프라이버시 코인인 지캐시(ZEC)가 +4.06%로 유독 강한 상승률을 기록한 점이 주목된다. 글로벌 긴장 고조 속 규제 리스크와 감시 우려가 높아지는 환경에서 프라이버시 기능을 갖춘 코인에 대한 수요가 증가한 것으로 보인다. 한편 XRP(-1.37%)는 약세를 보였는데, 이는 달러 강세 국면에서 상대적으로 약한 펀더멘탈을 반영한 것으로 해석된다. 본 분석은 투자 조언이 아니며, 투자 결정은 개인의 판단과 책임 하에 이루어져야 합니다."
     ],
     "movers": [
       {
-        "symbol": "MSFT",
-        "name": "마이크로소프트",
-        "price": 466.63,
-        "change_pct": 1.395,
+        "symbol": "TSLA",
+        "name": "테슬라",
+        "price": 385.83,
+        "change_pct": -1.9542,
         "type": "stock",
-        "reason_ko": "반도체 보호정책 수혜 기대"
-      },
-      {
-        "symbol": "GOOGL",
-        "name": "알파벳(구글)",
-        "price": 292.91,
-        "change_pct": 1.2059,
-        "type": "stock",
-        "reason_ko": "기술주 강세, 달러 약세 혜택"
+        "reason_ko": "지정학적 리스크로 기술주 낙폭 확대"
       },
       {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "price": 48819,
-        "change_pct": -0.94018,
+        "price": 49079,
+        "change_pct": 1.1706,
         "type": "crypto",
-        "reason_ko": "금리 불확실성으로 약세"
+        "reason_ko": "불확실성 속 대체자산 수요 유지"
       },
       {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 395.67,
-        "change_pct": 2.53175,
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "price": 827.25,
+        "change_pct": 4.06252,
         "type": "crypto",
-        "reason_ko": "규제회피 수요 증가"
+        "reason_ko": "프라이버시 코인 수요 증가"
       }
     ]
   },
   "news": [
     {
-      "headline": "Russian government says new equipment at oil plants will boost fuel supply - Reuters",
-      "summary": "Russian government says new equipment at oil plants will boost fuel supply  Reuters",
+      "headline": "Oil edges up as Hormuz attacks stoke supply concern - Reuters",
+      "summary": "Oil edges up as Hormuz attacks stoke supply concern  Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNjFCcnJKaE1qcHoyOWdIRFczUDJQb09mNjdidTJ5d1lkaUt0YXp5RnlUdDl5eDNWcXdaUTdLWkhDYWdxczFLbmY4YW1DOHgwbjVQQlNiT2RmcE50c2xNdjhuNDJkeTBQSnF6SEFxRDBlSXA3eURBekprQmk4bVhBWk5HODZiM0x5a0hLNVBtSjUtMV9DZ0V2bVhtR1ZqWGVjVkZ6R1NKYVFhMEFTMGR1Y2EzdG5TbkFQVXlHUWVGc2E?oc=5",
-      "published_at": "2026-12-25T13:41:43.000Z",
-      "headline_ko": "러시아 정부, 석유정제시설 신규 장비로 연료 공급 확대 추진",
-      "summary_ko": "러시아 정부가 석유정제 시설에 신규 장비를 도입해 국내 연료 공급을 늘릴 계획이다.",
-      "detail_ko": "러시아는 국제 제재 속에서도 에너지 자립도를 높이기 위해 석유정제 인프라 현대화에 투자하고 있다. 이는 기존 시설의 효율성 개선과 생산량 증대를 목표로 하는 전략으로 보인다. 러시아의 이러한 움직임은 글로벌 에너지 시장에서 공급 측면의 변수로 작용할 수 있다.",
-      "impact_ko": "러시아의 연료 공급 확대가 실현될 경우 국제 유가에 하방 압력을 줄 수 있다. 다만 제재로 인한 기술 부족과 자금 조달 어려움이 계획 이행을 제약할 가능성도 있다. 에너지 시장의 공급 안정성 논의에 영향을 미칠 수 있다."
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
+      "published_at": "2026-12-29T01:44:51.000Z",
+      "headline_ko": "호르무즈 해협 공격으로 유가 상승세",
+      "summary_ko": "호르무즈 해협에서의 공격 사건으로 인한 공급 우려가 확대되면서 유가가 상승했다.",
+      "detail_ko": "호르무즈 해협은 전 세계 석유 해상 운송의 약 20-30%가 통과하는 전략적 요충지로, 이 지역의 보안 위협은 글로벌 에너지 공급망에 직접적인 영향을 미친다. 공격 사건이 발생하면 시장은 즉시 공급 차질 가능성을 반영하여 유가를 상향 조정하는 경향을 보인다. 이러한 지정학적 리스크는 단기적 유가 변동성을 높이는 주요 요인으로 작용한다.",
+      "impact_ko": "유가 상승은 에너지 수입국들의 인플레이션 압력을 가중시킬 수 있으며, 특히 신흥국 통화에 대한 약세 압력으로 이어질 가능성이 있다. 또한 항공사, 운송사 등 에너지 비용에 민감한 산업의 수익성 악화로 이어질 수 있다."
     },
     {
-      "headline": "UAE markets subdued as US interest rate expectations weigh - Reuters",
-      "summary": "UAE markets subdued as US interest rate expectations weigh  Reuters",
+      "headline": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers - Reuters",
+      "summary": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers  Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbzBjXzNIZW9QSDhKMFc4aFRQSlYwRm5rdXE5dVJYQ09WN19aVWd3dm0zYVpqQlFvd3ZWUHpMdEc5UnRCYnJiMnlwcm4zWFZVRjZFcFFJM0dVYjh6WFpUUXNqY2dqeWJVZmFTMWFZSFA1WmhWWFRnQTlTRFZuMDhxV2dPQmtzRmVwald4a2p2S1JVOVZEMnc0bVFjVXVpSHI5VWJjeEpGenQzVmUya0E?oc=5",
-      "published_at": "2026-12-25T12:46:58.000Z",
-      "headline_ko": "미국 금리 전망이 UAE 주식시장 약세 주도",
-      "summary_ko": "미국 금리 인상 기대감이 높아지면서 UAE 주식시장이 약세를 보이고 있다.",
-      "detail_ko": "미국 연방준비제도의 금리 정책 방향이 글로벌 신흥시장에 미치는 영향이 커지고 있다. 금리 인상 우려는 신흥시장으로의 자본 유입을 감소시키고 현지 통화 약세를 초래할 수 있다. UAE 시장의 약세는 이러한 글로벌 금리 사이클 변화에 대한 시장의 민감한 반응을 보여준다.",
-      "impact_ko": "미국 금리 전망의 불확실성이 지속될 경우 신흥시장 전반에 자본 유출 압력이 계속될 수 있다. 이는 신흥국 통화 약세와 주식시장 부진으로 이어질 가능성이 있다. 글로벌 자산배분 전략에서 신흥시장의 비중 조정을 유도할 수 있다."
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5",
+      "published_at": "2026-12-29T01:05:08.000Z",
+      "headline_ko": "쿠바 공습으로 달러 강세, 안전자산 선호 심화",
+      "summary_ko": "미국의 쿠바 공습으로 인한 지정학적 긴장 고조가 안전자산 수요를 증가시키면서 달러가 강세를 보이고 있다.",
+      "detail_ko": "지정학적 불확실성이 높아지면 투자자들은 위험자산을 회피하고 미국 달러와 같은 안전자산으로 자금을 이동시키는 경향을 보인다. 미국의 군사 행동은 글로벌 긴장을 고조시키는 신호로 작용하며, 이는 달러 수요 증가로 직결된다. 엔화도 전통적 안전자산이지만 상대적으로 달러의 강세가 더 두드러지는 상황이다.",
+      "impact_ko": "달러 강세는 신흥국 통화에 대한 약세 압력을 가하며, 달러 채무를 보유한 신흥국들의 상환 부담을 증가시킬 수 있다. 또한 달러 약세에 베팅한 포지션들의 손실 실현으로 이어져 시장 변동성을 높일 가능성이 있다."
     },
     {
-      "headline": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - Reuters",
-      "summary": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains  Reuters",
+      "headline": "World stocks under pressure, dollar gains after US strike on Cuba - Reuters",
+      "summary": "World stocks under pressure, dollar gains after US strike on Cuba  Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
-      "published_at": "2026-12-24T20:36:53.000Z",
-      "headline_ko": "달러, 2022년 이후 최고 강세 기록 - 연방준비제도 금리 전망이 주요 요인",
-      "summary_ko": "미국 연방준비제도의 금리 정책 전망에 따라 달러가 2022년 이후 최강 수준으로 상승했으며, 중국 위안화는 상승했다.",
-      "detail_ko": "달러 강세는 미국 금리가 상대적으로 높게 유지될 것이라는 시장 기대에서 비롯된 것이다. 고금리 환경에서 달러 자산의 수익률이 높아지면서 국제 자본이 달러로 쏠리는 현상이 나타나고 있다. 한편 위안화 상승은 중국 경제 전망과 자본 흐름 변화를 반영하는 것으로 해석된다.",
-      "impact_ko": "달러 강세는 달러 차입금이 많은 신흥국 기업들의 상환 부담을 증가시킬 수 있다. 달러 기준 원자재 가격이 상대적으로 높아져 수입국들의 구매력이 약화될 가능성이 있다. 글로벌 무역과 자본 흐름에 구조적 변화를 초래할 수 있다."
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
+      "published_at": "2026-12-28T21:58:25.000Z",
+      "headline_ko": "미국의 쿠바 공습 이후 글로벌 주식시장 약세, 달러 강세 지속",
+      "summary_ko": "미국의 쿠바 공습이 지정학적 리스크를 높이면서 글로벌 주식시장이 광범위한 낙폭을 기록하고 달러가 계속 강세를 유지하고 있다.",
+      "detail_ko": "미국의 군사 행동은 글로벌 경제의 불확실성을 증가시키는 신호로 작용하며, 이는 위험자산인 주식에 대한 투자자 심리를 악화시킨다. 특히 기술주와 같은 고성장 주식들은 금리 인상 우려와 경기 둔화 가능성에 더욱 민감하게 반응하는 경향을 보인다. 동시에 달러는 안전자산으로서의 지위를 강화하면서 계속 강세를 유지하고 있다.",
+      "impact_ko": "주식시장의 약세는 기업 실적 전망 악화와 투자 심리 위축으로 이어질 수 있으며, 이는 고용 시장에도 부정적 영향을 미칠 가능성이 있다. 달러 강세는 신흥국 자산에 대한 자본 유출을 초래할 수 있으며, 글로벌 금융 시장의 변동성 확대로 이어질 수 있다."
     },
     {
-      "headline": "Wall Street higher, dollar dips as Trump to sign chip crackdown - Reuters",
-      "summary": "Wall Street higher, dollar dips as Trump to sign chip crackdown  Reuters",
+      "headline": "Upbeat dollar drags rupee to one-month low, forward premiums slide - Reuters",
+      "summary": "Upbeat dollar drags rupee to one-month low, forward premiums slide  Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
-      "published_at": "2026-12-24T20:15:02.000Z",
-      "headline_ko": "트럼프 반도체 산업 보호 정책 추진으로 월스트리트 상승, 달러 약세 전환",
-      "summary_ko": "트럼프 행정부가 반도체 산업 보호 정책에 서명하면서 월스트리트가 상승했고, 달러는 약세로 전환했다.",
-      "detail_ko": "트럼프의 반도체 산업 보호 정책은 미국 첨단기술 산업의 경쟁력 강화와 국내 제조업 육성을 목표로 한다. 이러한 정책이 실행될 경우 미국 기술기업들의 수익성 개선과 고용 창출로 이어질 수 있다는 기대감이 시장에 긍정적으로 작용했다. 동시에 보호주의 정책에 따른 달러 약세 전환이 나타나고 있다.",
-      "impact_ko": "반도체 산업 보호 정책이 강화될 경우 미국 기술주의 실적 개선으로 이어질 수 있다. 다만 글로벌 반도체 공급망 재편과 국제 무역 긴장 심화 가능성도 있다. 달러 약세가 지속될 경우 신흥시장 자산에 대한 수요 회복으로 이어질 수 있다."
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNemh3akRGSkUwdmFWZVhkQ3BCTGFJUEtpWDk2NFI3MDVETzFTV3dNU3lxdEhzWTBkLVQ2dGtxZEdmYTRwalBqeUJIQ0V3Zl85XzRQZFp3T0h3TmhQT2t2QndNOHU1Z2V1R3dxQmdmc2FVQ25XMS1BdE9KT0R4UXpQLXp1WGYyc3V2clVTb2VIRVNXNGo5bmUtcjNlc2J3cXM?oc=5",
+      "published_at": "2026-12-28T10:06:34.000Z",
+      "headline_ko": "달러 강세로 인도 루피화 1개월 최저치 기록",
+      "summary_ko": "달러 강세가 심화되면서 인도 루피화가 1개월 최저치를 기록했으며, 선물 프리미엄도 하락했다.",
+      "detail_ko": "신흥국 통화는 글로벌 달러 강세 국면에서 가장 취약한 자산이다. 미국의 지정학적 긴장 고조로 인한 달러 수요 증가는 인도와 같은 신흥국의 통화 약세로 직결되며, 이는 수입 비용 증가와 외채 상환 부담 증가로 이어진다. 선물 프리미엄의 하락은 단기적 환율 변동성이 감소하고 있음을 시사한다.",
+      "impact_ko": "루피화 약세는 인도의 수입 인플레이션을 가중시킬 수 있으며, 특히 에너지와 원자재 수입에 의존하는 인도 경제에 부정적 영향을 미칠 가능성이 있다. 또한 인도 중앙은행의 통화정책 결정에 압력을 가할 수 있으며, 금리 인상 가능성을 높일 수 있다."
     },
     {
-      "headline": "Trump signs memo seeking ways to prevent offshoring of white-collar jobs - Reuters",
-      "summary": "Trump signs memo seeking ways to prevent offshoring of white-collar jobs  Reuters",
+      "headline": "Russian oil exports beyond China, India remain limited in 2026 despite new market plans, LSEG data shows - Reuters",
+      "summary": "Russian oil exports beyond China, India remain limited in 2026 despite new market plans, LSEG data shows  Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQmtPOWFFVmp6dGUwa2pkQUxwTk9iWkFKR1pkVjdlSXhZN056UG5IbmtJQ0pFZWQxdnI1SGU3TjNjU3Zfd094THBmLTVBVXQzZUF0LVp6aTBwQ1BWUnExNjhGT3BLRjNjUmluVWxNZUJsbzZEYWJwY3c3SFBlazk2cmtzbTdmU21Ocl9BZlFvLThrRU9JNEFraUJLOHIyel9NR1psRUI1V0hpZEFGd0tNZQ?oc=5",
-      "published_at": "2026-12-24T18:42:25.000Z",
-      "headline_ko": "트럼프, 화이트칼라 일자리 해외 이전 방지 메모 서명",
-      "summary_ko": "트럼프 행정부가 화이트칼라 일자리의 해외 이전을 방지하기 위한 행정 메모에 서명했다.",
-      "detail_ko": "이 정책은 미국 내 고급 인력과 전문직 일자리 유지를 목표로 하는 보호주의 정책의 일환이다. 기술, 금융, 컨설팅 등 고부가가치 산업에서 아웃소싱을 제한하려는 의도로 해석된다. 이는 미국 기업들의 비용 구조와 글로벌 운영 전략에 영향을 미칠 수 있는 정책이다.",
-      "impact_ko": "화이트칼라 일자리 보호 정책이 강화될 경우 미국 기업들의 운영 비용이 증가할 가능성이 있다. 이는 기업 수익성 압박으로 이어질 수 있지만, 국내 고용 창출과 소비 활성화로 경제 성장을 견인할 수도 있다. 글로벌 아웃소싱 산업과 신흥국 서비스 산업에는 부정적 영향을 미칠 수 있다."
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQX3FzalNOV3ZzOTZwZ1VzQ0JsVDYtU2xzeTljcWVDM2Nhd1pNcTRZbGFodHRBeXhRMzRlUHJVSmlaU2ZFQlRnRTM2enpVdnhldDE5SEw3MXF2TVNZSVdkN2Z1THBadlI3VENuTjNEd3laUjJOMTJXS1BJTkJlbGx2QmVlQnZnVzRHeC1aOGNtZ0NrQTNDRXJTcVdOREQwS3BNLXhyX19SM2xLRlBKTExVNm5QeWVIUkxCTVZLZ3FDRnFfbER2WlRuRg?oc=5",
+      "published_at": "2026-12-28T08:54:43.000Z",
+      "headline_ko": "러시아 석유 수출, 2026년에도 중국·인도 외 시장 제한적",
+      "summary_ko": "LSEG 데이터에 따르면 러시아의 석유 수출이 2026년에도 중국과 인도 외 시장에서는 제한적일 것으로 예상된다.",
+      "detail_ko": "러시아는 우크라이나 전쟁 이후 서방의 제재로 인해 전통적인 유럽 시장을 잃었으며, 주로 중국과 인도에 석유를 수출하고 있다. 새로운 시장 개척 계획에도 불구하고 국제 제재와 운송 인프라 제약으로 인해 다각화가 어려운 상황이다. 이는 러시아 에너지 산업의 구조적 취약성을 반영하고 있다.",
+      "impact_ko": "러시아 석유 수출의 제한적 다각화는 글로벌 석유 공급 구조의 재편을 의미하며, 중국과 인도의 협상력 강화로 이어질 수 있다. 또한 러시아 경제의 장기적 성장 제약 요인으로 작용할 수 있으며, 글로벌 에너지 시장의 지정학적 분할을 심화시킬 가능성이 있다."
+    },
+    {
+      "headline": "South African rand starts year's final week softer as dollar firms, gold slips - Reuters",
+      "summary": "South African rand starts year's final week softer as dollar firms, gold slips  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZVpCUXVIczlxVWgySm02XzNtclduNllWcVU4bnMyR09vNVVOdEp4N1d6VnhsbnZaX0dZTGs0aHdBU1FZTFktU3BVN1AwOTdCV3F0M2Q2c20ybkVWVDVOdk5KQmFpeWxBczktNVpsRXVsMjdoZWtHZjZnc2s0WE5Kbml6UlM3VV9jeEw1eklHWDlPQzBVSEt0ODJRODZydDUweDY5S1dBbTZnVVpNWVh3VVcwNGk0YTY3NDcwdzFKMA?oc=5",
+      "published_at": "2026-12-28T06:54:39.000Z",
+      "headline_ko": "달러 강세로 남아공 랜드화 약세, 금값 하락",
+      "summary_ko": "달러 강세가 심화되면서 남아공 랜드화가 약세를 보이고 있으며, 금값도 동반 하락했다.",
+      "detail_ko": "남아공은 세계 최대 금 생산국 중 하나로, 금 수출이 경제에서 중요한 역할을 한다. 달러 강세는 금 가격을 하락시키는 요인으로 작용하며, 이는 남아공의 주요 수출 상품 가격 하락을 의미한다. 동시에 달러 강세는 신흥국 통화인 랜드화에 직접적인 약세 압력을 가한다.",
+      "impact_ko": "금값 하락과 랜드화 약세의 결합은 남아공의 수출 수익 감소로 이어질 수 있으며, 외환 보유액 감소 압력을 가할 수 있다. 또한 남아공의 인플레이션 압력을 높일 수 있으며, 중앙은행의 통화정책 결정에 영향을 미칠 가능성이 있다."
+    },
+    {
+      "headline": "German job market set to stay 'lacklustre' in 2027, says labour office head - Reuters",
+      "summary": "German job market set to stay 'lacklustre' in 2027, says labour office head  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPN0FsSF9HejlUWXIxaXN5dFo0YjBBdXlHcjcwN29UZEtzaEhuUXkyOUtrVHV5UDUzV0xpTlJwU1Mxbm9LYlBCWGpxSG1nNXpjc1d4NXJxUnV1R0cwQnlEMk8wTktKM19HbnRCeHJFZk1EaHBkZE1iX3g3VmxycUZ2dld5SDQ0MkxCd2N1Mk5RWUZJV3IzaGF1QnpSbkxEb2RFNk85dU81aXFFWUFQWTNqTHBXWEEyempid3BUYjR2bDZmREM0QnRsbg?oc=5",
+      "published_at": "2026-12-28T03:08:41.000Z",
+      "headline_ko": "독일 노동시장, 2027년에도 '부진' 지속 예상",
+      "summary_ko": "독일 노동청 수장이 2027년 독일 노동시장이 계속 부진할 것으로 전망했다.",
+      "detail_ko": "독일은 유럽 최대 경제 규모를 가진 국가로, 그 노동시장 상황은 유로존 전체의 경기 신호로 작용한다. 노동청 수장의 부진 전망은 구조적 경제 약세, 산업 경쟁력 저하, 고령화 등 복합적 요인을 반영하고 있다. 이는 독일 경제의 중기적 성장 전망이 어둡다는 신호로 해석된다.",
+      "impact_ko": "독일 노동시장 부진은 유로존 전체의 경기 약세로 이어질 수 있으며, 유럽 중앙은행의 금리 인하 압력을 높일 가능성이 있다. 또한 유로화 약세 요인으로 작용할 수 있으며, 유럽 주식시장의 약세로 이어질 수 있다."
+    },
+    {
+      "headline": "Petroecuador resumes crude oil exports from Esmeraldas refinery after emergency - Reuters",
+      "summary": "Petroecuador resumes crude oil exports from Esmeraldas refinery after emergency  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNGNhQ2pHdk5fWExFcDdmUjFGT3BOLXlSYjdXRTFnZEM3Z2l3SWZIdE1nelUtbVdJVTJpVjRZRF9CWVVWREpEb2xLZC1fcjFzbFdJdTFHWEFWSTJ5UXNxdzBpeVVXdDI0c3VEMnMzSHE2WUEyTDlNLTNVQ2N6bk5NaUxxSWx3eUpoRWZiVWgweWJqTW5DWXp2d3R3VUwxdjRNamZpTTZhUUZqT0FTdlNLbVdiU3dOU3ZDOFRBOHVKb245R3Nt?oc=5",
+      "published_at": "2026-12-28T02:33:51.000Z",
+      "headline_ko": "에콰도르 국영석유사, 에스메랄다스 정유소 석유 수출 재개",
+      "summary_ko": "에콰도르의 국영석유사 페트로에콰도르가 긴급 상황 이후 에스메랄다스 정유소에서의 원유 수출을 재개했다.",
+      "detail_ko": "에콰도르는 남미의 주요 석유 생산국으로, 정유소 운영 중단은 국가 재정과 외환 수입에 직접적인 영향을 미친다. 에스메랄다스 정유소는 에콰도르의 주요 정유 시설로, 그 가동 재개는 석유 수출 정상화를 의미한다. 이는 에콰도르 경제의 안정성 회복 신호로 해석될 수 있다.",
+      "impact_ko": "정유소 수출 재개는 에콰도르의 외환 수입 증가로 이어질 수 있으며, 국가 재정 상황 개선에 긍정적 영향을 미칠 가능성이 있다. 또한 글로벌 석유 공급 정상화에 기여할 수 있으며, 단기적 유가 하락 압력으로 작용할 수 있다."
     }
   ],
   "calendar": [
