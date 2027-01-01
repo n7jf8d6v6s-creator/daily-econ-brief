@@ -1,257 +1,160 @@
 {
-  "generated_at": "2026-12-31T02:05:19.275Z",
+  "generated_at": "2027-01-01T02:20:34.307Z",
   "stale_sections": [],
   "market": {
     "stocks": [
       {
         "symbol": "AAPL",
         "name": "애플",
-        "price": 339.98,
-        "change_pct": -0.9959
+        "price": 337.33,
+        "change_pct": -0.7795
       },
       {
         "symbol": "MSFT",
         "name": "마이크로소프트",
-        "price": 462.17,
-        "change_pct": 0.0715
+        "price": 457.31,
+        "change_pct": -1.0516
       },
       {
         "symbol": "NVDA",
         "name": "엔비디아",
-        "price": 136.67,
-        "change_pct": -2.4552
+        "price": 134.85,
+        "change_pct": -1.3317
       },
       {
         "symbol": "TSLA",
         "name": "테슬라",
-        "price": 387.54,
-        "change_pct": 0.8588
+        "price": 389.99,
+        "change_pct": 0.6322
       },
       {
         "symbol": "AMZN",
         "name": "아마존",
-        "price": 271.84,
-        "change_pct": -0.7847
+        "price": 270.02,
+        "change_pct": -0.6695
       },
       {
         "symbol": "GOOGL",
         "name": "알파벳(구글)",
-        "price": 282.05,
-        "change_pct": -1.2257
+        "price": 281.25,
+        "change_pct": -0.2836
       },
       {
         "symbol": "META",
         "name": "메타",
-        "price": 705.19,
-        "change_pct": -2.3377
+        "price": 703.13,
+        "change_pct": -0.2921
       },
       {
         "symbol": "SPY",
         "name": "S&P 500 ETF",
-        "price": 729.61,
-        "change_pct": -0.9046
+        "price": 723.41,
+        "change_pct": -0.8498
       },
       {
         "symbol": "QQQ",
         "name": "나스닥100 ETF",
-        "price": 669.63,
-        "change_pct": -0.7544
+        "price": 662.52,
+        "change_pct": -1.0618
       }
     ],
     "crypto": [
       {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "price": 50754,
-        "change_pct": 5.43375
+        "price": 49196,
+        "change_pct": -3.31033
       },
       {
         "symbol": "ETH",
         "name": "Ethereum",
-        "price": 1639.13,
-        "change_pct": 6.47194
+        "price": 1590.07,
+        "change_pct": -3.31165
       },
       {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "price": 986.43,
-        "change_pct": 13.20441
-      },
-      {
-        "symbol": "LINK",
-        "name": "Chainlink",
-        "price": 7.81,
-        "change_pct": 5.70874
-      },
-      {
-        "symbol": "WBT",
-        "name": "WhiteBIT Coin",
-        "price": 51.74,
-        "change_pct": 5.27635
-      },
-      {
-        "symbol": "ADA",
-        "name": "Cardano",
-        "price": 0.128966,
-        "change_pct": 5.15559
+        "symbol": "HYPE",
+        "name": "Hyperliquid",
+        "price": 69.94,
+        "change_pct": 2.47815
       },
       {
         "symbol": "FIGR_HELOC",
         "name": "Figure Heloc",
-        "price": 1.027,
-        "change_pct": -0.80616
+        "price": 1.04,
+        "change_pct": 1.25256
+      },
+      {
+        "symbol": "LEO",
+        "name": "LEO Token",
+        "price": 9.07,
+        "change_pct": 0.78559
       },
       {
         "symbol": "XMR",
         "name": "Monero",
-        "price": 395.92,
-        "change_pct": -0.57626
+        "price": 397.83,
+        "change_pct": 0.4384
       },
       {
-        "symbol": "USDC",
-        "name": "USDC",
-        "price": 0.999581,
-        "change_pct": -0.01812
+        "symbol": "LINK",
+        "name": "Chainlink",
+        "price": 7.38,
+        "change_pct": -5.61482
       },
       {
-        "symbol": "USDT",
-        "name": "Tether",
-        "price": 0.999189,
-        "change_pct": -0.01327
+        "symbol": "ADA",
+        "name": "Cardano",
+        "price": 0.123604,
+        "change_pct": -4.26181
+      },
+      {
+        "symbol": "XRP",
+        "name": "XRP",
+        "price": 0.740179,
+        "change_pct": -3.51527
+      },
+      {
+        "symbol": "WBT",
+        "name": "WhiteBIT Coin",
+        "price": 50.06,
+        "change_pct": -3.5025
       }
     ]
   },
   "insight": {
     "paragraphs_ko": [
-      "연방준비제도의 강경한 기조가 드러나면서 글로벌 주식시장이 광범위한 낙폭을 기록했다. Fed 의사록에서 추가 인상 가능성이 시사되자 위험자산 회피 심리가 확산되어 S&P 500과 나스닥100 ETF가 각각 0.9%, 0.75% 하락했으며, 특히 기술주와 성장주가 타격을 받았다.",
-      "엔비디아(-2.46%)와 메타(-2.34%)가 큰 낙폭을 보인 것으로 해석된다. 고금리 환경이 장기화될 가능성이 높아지면서 고평가 기술주에 대한 투자심리가 위축되었으며, 이는 할인율 상승으로 인한 미래 현금흐름 가치 하락으로 이어진 것으로 보인다.",
-      "반면 암호화폐 시장은 역행했다. 비트코인(+5.43%), 이더리움(+6.47%), 제캐시(+13.20%)가 강세를 보인 것으로 해석되는데, 이는 달러 강세 속에서도 인플레이션 헤지 자산으로서의 수요와 기술적 반등 심리가 작용한 것으로 보인다. 특히 프라이버시 코인인 제캐시의 13% 이상 급등은 규제 불확실성 속에서 익명성 자산에 대한 관심 재개를 시사한다. 본 분석은 투자 조언이 아닙니다."
+      "오늘 글로벌 주식시장은 광범위한 낙폭을 기록했습니다. S&P 500 ETF(SPY)와 나스닥100 ETF(QQQ)가 각각 0.85%, 1.06% 하락하며 기술주 중심의 약세가 두드러졌고, 엔비디아(-1.33%), 마이크로소프트(-1.05%) 등 대형 기술주들이 일제히 내려앉았습니다.",
+      "테슬라는 소수의 상승 종목 중 하나로 +0.63% 상승했으나, 이는 시장 전반의 낙폭 속에서도 상대적으로 강한 저항력을 보인 것으로 해석됩니다. 기술주 전반의 약세 속에서도 테슬라가 비교적 견딘 배경에는 전기차 수요 회복 기대나 에너지 사업 확대 등이 부분적으로 작용한 것으로 보입니다.",
+      "암호화폐 시장은 주식 약세와 연동하여 광범위한 낙폭을 기록했습니다. 비트코인(-3.31%), 이더리움(-3.31%), 체인링크(-5.61%), 카르다노(-4.26%) 등 주요 코인들이 일제히 하락했으며, 이는 위험자산 회피 심리 확산과 달러 강세 심화로 인한 것으로 해석됩니다. 반면 하이퍼리퀴드(+2.48%)와 같은 소형 코인들이 상대적 강세를 보인 것은 시장 내 자금의 선별적 재배치가 일어나고 있음을 시사하며, 이는 투자 조언이 아닙니다."
     ],
     "movers": [
       {
-        "symbol": "NVDA",
-        "name": "엔비디아",
-        "price": 136.67,
-        "change_pct": -2.4552,
+        "symbol": "TSLA",
+        "name": "테슬라",
+        "price": 389.99,
+        "change_pct": 0.6322,
         "type": "stock",
-        "reason_ko": "고금리 장기화로 성장주 약세"
-      },
-      {
-        "symbol": "META",
-        "name": "메타",
-        "price": 705.19,
-        "change_pct": -2.3377,
-        "type": "stock",
-        "reason_ko": "Fed 강경 기조에 따른 고평가주 조정"
+        "reason_ko": "기술주 약세 속 상대적 강세"
       },
       {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "price": 50754,
-        "change_pct": 5.43375,
+        "price": 49196,
+        "change_pct": -3.31033,
         "type": "crypto",
-        "reason_ko": "인플레이션 헤지 수요 재개"
+        "reason_ko": "위험자산 회피로 광폭 낙폭"
       },
       {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "price": 986.43,
-        "change_pct": 13.20441,
+        "symbol": "HYPE",
+        "name": "Hyperliquid",
+        "price": 69.94,
+        "change_pct": 2.47815,
         "type": "crypto",
-        "reason_ko": "프라이버시 자산 관심 증가"
+        "reason_ko": "소형 코인 선별적 강세"
       }
     ]
   },
-  "news": [
-    {
-      "headline": "World shares stay down after hawkish Fed minutes, oil drops - Reuters",
-      "summary": "World shares stay down after hawkish Fed minutes, oil drops  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
-      "published_at": "2026-12-30T22:04:56.000Z",
-      "headline_ko": "Fed 강경 의사록 이후 글로벌 주식 약세, 유가 하락",
-      "summary_ko": "연방준비제도의 강경한 기조가 드러나면서 세계 주식시장이 약세를 지속하고 있으며, 유가도 함께 하락했다.",
-      "detail_ko": "Fed의 12월 8-9일 회의 의사록이 공개되면서 추가 금리 인상 가능성이 시장에 전달되었다. 이는 경제 경착륙 우려와 맞물려 위험자산 회피 심리를 촉발했으며, 주식뿐 아니라 경기 민감도가 높은 유가까지 함께 하락하는 연쇄 효과를 낳았다. 고금리 환경의 장기화 전망이 투자자들의 자산배분 결정에 영향을 미친 것으로 해석된다.",
-      "impact_ko": "금리 인상 기대가 지속될 경우 주식, 채권, 원자재 등 광범위한 자산군에서 조정 압력이 계속될 수 있다. 특히 성장주와 고평가 자산에 대한 매도 압력이 심화될 가능성이 있으며, 이는 기업 투자 심리 위축으로 이어질 수 있다."
-    },
-    {
-      "headline": "Gold wallows at five-week low on Fed's hawkish tilt, dollar strength - Reuters",
-      "summary": "Gold wallows at five-week low on Fed's hawkish tilt, dollar strength  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5",
-      "published_at": "2026-12-30T20:03:46.000Z",
-      "headline_ko": "금값 5주 저점 기록, Fed 강경 기조와 달러 강세 영향",
-      "summary_ko": "금값이 5주 만에 최저치를 기록했으며, 이는 Fed의 강경한 금리 인상 기조와 달러 강세가 복합적으로 작용한 결과다.",
-      "detail_ko": "일반적으로 금은 인플레이션 헤지 자산으로 여겨지지만, 현재는 높은 실질금리(명목금리에서 인플레이션을 뺀 값)로 인해 약세를 보이고 있다. Fed의 강경한 입장이 명목금리 상승 기대를 높이면서 달러가 강세를 보이고 있고, 달러 강세는 달러 표시 금의 상대적 가격을 올려 수요를 감소시킨다. 이러한 구조적 역풍이 금값을 5주 저점으로 밀어내린 것으로 분석된다.",
-      "impact_ko": "금값 약세는 인플레이션 헤지를 목표로 하는 투자자들의 포트폴리오 재조정을 유도할 수 있다. 달러 강세가 지속될 경우 신흥시장 자산과 원자재 가격에 추가 하락 압력이 가해질 수 있으며, 이는 글로벌 경제 성장 둔화 우려를 심화시킬 수 있다."
-    },
-    {
-      "headline": "Dollar holds gains after Fed meeting minutes - Reuters",
-      "summary": "Dollar holds gains after Fed meeting minutes  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5",
-      "published_at": "2026-12-30T20:02:24.000Z",
-      "headline_ko": "달러, Fed 회의 의사록 이후 강세 지속",
-      "summary_ko": "연방준비제도 회의 의사록 공개 이후 달러가 강세를 유지하고 있다.",
-      "detail_ko": "Fed 의사록에서 추가 금리 인상 가능성이 시사되면서 달러의 상대적 매력도가 높아졌다. 높은 미국 금리는 달러 자산에 대한 글로벌 수요를 증가시키는 요인으로 작용하며, 이는 달러 인덱스 상승으로 이어진다. 현재의 달러 강세는 단순한 기술적 반등이 아니라 금리 전망 변화에 기반한 구조적 움직임으로 해석된다.",
-      "impact_ko": "달러 강세는 달러 차입금이 많은 신흥시장 국가들의 환율 부담을 증가시킬 수 있다. 또한 달러 표시 원자재 가격을 상대적으로 올려 수입국들의 구매력을 약화시킬 수 있으며, 이는 글로벌 무역 흐름에 영향을 미칠 수 있다."
-    },
-    {
-      "headline": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-      "summary": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
-      "published_at": "2026-12-30T19:13:20.000Z",
-      "headline_ko": "Fed 관계자들, 추가 인상 가능성 시사…일부는 대폭 인상 열려",
-      "summary_ko": "연방준비제도 관계자들이 의사록을 통해 추가 금리 인상 가능성을 시사했으며, 일부는 더 큰 폭의 인상도 고려 중인 것으로 나타났다.",
-      "detail_ko": "12월 8-9일 Fed 회의 의사록은 금리 인상 경로에 대한 정책 입안자들의 강경한 입장을 반영하고 있다. 인플레이션이 여전히 목표치를 상회하고 있다는 판단 아래, 일부 관계자들은 0.5% 이상의 대폭 인상도 배제하지 않는 것으로 드러났다. 이는 시장이 금리 인상 사이클의 종료를 임박한 것으로 예상했던 것과 배치되는 신호로, 투자자 심리에 상당한 영향을 미쳤다.",
-      "impact_ko": "추가 금리 인상 가능성은 차입 비용 상승으로 이어져 기업 실적 악화 우려를 증폭시킬 수 있다. 특히 고성장 기술주와 부동산 관련 기업들이 타격을 받을 가능성이 높으며, 소비자 신용 수축으로 인한 경제 둔화 리스크도 커질 수 있다."
-    },
-    {
-      "headline": "In-person career fairs in the age of AI: Why college kids will wait hours to talk to a human",
-      "summary": "As college students vie for internships and entry-level jobs, they're increasingly willing to wait in long lines to speak with humans at in-person career fairs.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/make-it/2026/12/30/gen-z-college-career-fairs.html",
-      "published_at": "2026-12-30T18:14:38.000Z",
-      "headline_ko": "AI 시대 대학생들, 인턴십 위해 수시간 줄 서서 인사담당자 만난다",
-      "summary_ko": "대학생들이 인턴십과 신입 채용 기회를 얻기 위해 현장 채용설명회에서 인사담당자를 만나려고 수시간을 기다리고 있다.",
-      "detail_ko": "AI 기술의 급속한 발전으로 취업 시장의 불확실성이 높아지면서, 대학생들은 온라인 지원보다 직접 대면을 통해 자신의 가치를 어필하려는 경향을 보이고 있다. 이는 자동화와 AI로 인한 일자리 감소 우려 속에서 인간관계와 직접 소통의 중요성을 재인식하는 현상으로 해석된다. 채용설명회의 인기 증가는 취업 경쟁 심화와 함께 기업들이 여전히 인간의 판단과 소통 능력을 중시한다는 신호이기도 하다.",
-      "impact_ko": "이러한 현상은 교육 기관과 기업의 채용 방식 변화를 촉발할 수 있다. 대면 채용의 중요성이 부각되면서 채용설명회 규모 확대와 인사담당자 수 증원이 필요해질 수 있으며, 이는 기업의 채용 비용 증가로 이어질 수 있다."
-    },
-    {
-      "headline": "Financials drag Indian shares down as cybersecurity concerns outweigh easing oil - Reuters",
-      "summary": "Financials drag Indian shares down as cybersecurity concerns outweigh easing oil  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTzRaQWRCUWY1UUNHTU5HeUt1VV9MMldId1V5RFFKa2dhdlRQeFFxVUFFQmE4S2Fzb2JJMnEwQ1dadXBiaXdXbU9GRi02RUE1UmJqV3JUSWo5QnFNeGxxdjZXWFFRblM1bW9LOUNMMEZIVlZZN1hQWU9CWEpoV256clotaVd0R1pwREdyc1lpbjg4RGV3Z3VnaEJB?oc=5",
-      "published_at": "2026-12-30T10:20:57.000Z",
-      "headline_ko": "인도 주식 약세, 금융주 낙폭 커…사이버보안 우려가 유가 하락 상쇄",
-      "summary_ko": "인도 주식시장이 약세를 보이고 있으며, 금융주의 낙폭이 특히 크다. 사이버보안 우려가 유가 하락의 긍정 효과를 상쇄하고 있다.",
-      "detail_ko": "인도의 금융 부문이 사이버보안 위협에 노출되면서 투자자들의 우려가 커지고 있다. 금융기관의 시스템 보안 위험은 고객 자산 손실과 신뢰 훼손으로 이어질 수 있어 시장에서 즉각적인 부정적 평가를 받는다. 한편 유가 하락은 일반적으로 인도와 같은 에너지 수입국에 긍정적이지만, 현재는 금융 부문의 구조적 위험이 이러한 거시 경제적 이점을 압도하고 있는 상황이다.",
-      "impact_ko": "금융 부문의 사이버보안 우려가 지속될 경우 인도 금융주에 대한 투자 심리가 더욱 위축될 수 있다. 이는 인도 경제의 금융 중개 기능 약화로 이어질 수 있으며, 신용 공급 감소로 인한 경제 성장 둔화 리스크를 높일 수 있다."
-    },
-    {
-      "headline": "COMMENTARY: China could rescue oil again in 2027. OPEC+ may not want it to - Reuters",
-      "summary": "COMMENTARY: China could rescue oil again in 2027. OPEC+ may not want it to  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbXczcnVJN3B5cjZwa1ZxaXlubUQya25tcFB2cmplV1RIRjFzUUt4ZXZBUXhGVXJpZDdHc0haT2wyQTNYT1Z2Z1Bqc24xZjAxV0kxTkJydXRka04xNC12dUVadmZDYk1acWlyMlptNzBOR1BoRVROUG9zd1hPQmJfaFJvSlFLLURESERaNGduT0huWDRSRnMzeWEtNTBxNVNsVHR5N1Zwdm5ucmIydjZFczZZWlVBT2c3cHRSbkhkeVI?oc=5",
-      "published_at": "2026-12-30T01:07:41.000Z",
-      "headline_ko": "2027년 중국의 석유 수요 회복이 OPEC+의 딜레마가 될 수 있다",
-      "summary_ko": "중국이 2027년 석유 시장을 다시 주도할 가능성이 있지만, 이는 OPEC+의 감산 정책과 충돌할 수 있다는 분석이 제기됐다.",
-      "detail_ko": "중국의 경제 회복과 에너지 수요 증가가 예상되면서, 글로벌 석유 시장에서 중국의 영향력이 재부상할 것으로 전망되고 있다. 그러나 OPEC+는 현재 유가 지지를 위해 감산 정책을 유지하고 있으며, 중국의 수요 증가는 이러한 감산 효과를 무력화할 수 있다. 이는 OPEC+ 회원국들 간의 이해관계 충돌과 정책 조정의 필요성을 야기할 수 있는 상황이다.",
-      "impact_ko": "중국의 수요 회복이 본격화될 경우 유가 상승 압력이 커질 수 있으며, 이는 OPEC+의 감산 정책 유지 필요성을 높일 수 있다. 반대로 OPEC+가 감산을 완화할 경우 유가 하락 압력이 발생할 수 있으며, 이는 에너지 수출국의 재정 수입 감소로 이어질 수 있다."
-    },
-    {
-      "headline": "Canada's New Stratus Energy secures majority stakes in two Venezuela oil contracts - Reuters",
-      "summary": "Canada's New Stratus Energy secures majority stakes in two Venezuela oil contracts  Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOVNjNUg2M0REUmJhdm9VR0FTczVUNW5EelNIZ0V6VHZlcjNBbDFUTXJJdVNuVWFlMk9JdDJuZWFUSTNqUVFLTHc0UVc4TFR2dGwzcFU1SEp1N2NvdjJnZUtuRVFnOGFPN25JRXBPSC10SVF2cEFIQ3dJTV9iTld0NS1kOElXQ2s3cnJEVVl3V2tVaWZjX0JqRTVTQ1hVUWtDWnM5VkxuV0NCd29IcmhrOUR4NVk3WnhlTFVZUmFCVzVJeVRKU2hJWWN3?oc=5",
-      "published_at": "2026-12-29T20:01:44.000Z",
-      "headline_ko": "캐나다 New Stratus Energy, 베네수엘라 석유 채굴권 다수 확보",
-      "summary_ko": "캐나다의 New Stratus Energy가 베네수엘라의 석유 채굴 계약 중 다수의 지분을 확보했다.",
-      "detail_ko": "New Stratus Energy의 베네수엘라 석유 자산 확보는 국제 석유 기업들의 베네수엘라 재진출 움직임을 시사한다. 베네수엘라는 세계 최대 규모의 석유 매장량을 보유하고 있지만, 정치적 불안정과 국제 제재로 인해 개발이 제한되어 왔다. 캐나다 기업의 진출은 베네수엘라 석유 산업의 국제화 재개와 함께 글로벌 석유 공급 구조 변화를 시사하는 신호로 해석될 수 있다.",
-      "impact_ko": "베네수엘라 석유 개발이 본격화될 경우 글로벌 석유 공급이 증가하여 유가 하락 압력이 발생할 수 있다. 또한 베네수엘라의 국제 경제 복귀는 지정학적 긴장 완화와 함께 에너지 시장의 공급 안정성 개선으로 이어질 수 있다."
-    }
-  ],
+  "news": [],
   "calendar": [
     {
       "date": "2027-01-26",
