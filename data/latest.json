@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T02:20:34.307Z",
+  "generated_at": "2027-01-02T02:22:00.401Z",
   "stale_sections": [],
   "market": {
     "stocks": [
@@ -62,99 +62,196 @@
       {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "price": 49196,
-        "change_pct": -3.31033
+        "price": 47225,
+        "change_pct": -4.00365
       },
       {
         "symbol": "ETH",
         "name": "Ethereum",
-        "price": 1590.07,
-        "change_pct": -3.31165
-      },
-      {
-        "symbol": "HYPE",
-        "name": "Hyperliquid",
-        "price": 69.94,
-        "change_pct": 2.47815
+        "price": 1547.71,
+        "change_pct": -2.70636
       },
       {
         "symbol": "FIGR_HELOC",
         "name": "Figure Heloc",
-        "price": 1.04,
-        "change_pct": 1.25256
+        "price": 1.068,
+        "change_pct": 2.74783
       },
       {
-        "symbol": "LEO",
-        "name": "LEO Token",
-        "price": 9.07,
-        "change_pct": 0.78559
+        "symbol": "USDE",
+        "name": "Ethena USDe",
+        "price": 0.999387,
+        "change_pct": 0.02144
       },
       {
-        "symbol": "XMR",
-        "name": "Monero",
-        "price": 397.83,
-        "change_pct": 0.4384
+        "symbol": "DAI",
+        "name": "Dai",
+        "price": 1,
+        "change_pct": 0.01425
       },
       {
-        "symbol": "LINK",
-        "name": "Chainlink",
-        "price": 7.38,
-        "change_pct": -5.61482
+        "symbol": "USDT",
+        "name": "Tether",
+        "price": 0.999227,
+        "change_pct": 0.00744
       },
       {
-        "symbol": "ADA",
-        "name": "Cardano",
-        "price": 0.123604,
-        "change_pct": -4.26181
-      },
-      {
-        "symbol": "XRP",
-        "name": "XRP",
-        "price": 0.740179,
-        "change_pct": -3.51527
+        "symbol": "DOGE",
+        "name": "Dogecoin",
+        "price": 0.0439211,
+        "change_pct": -4.74668
       },
       {
         "symbol": "WBT",
         "name": "WhiteBIT Coin",
-        "price": 50.06,
-        "change_pct": -3.5025
+        "price": 48.27,
+        "change_pct": -3.58139
+      },
+      {
+        "symbol": "XMR",
+        "name": "Monero",
+        "price": 385.71,
+        "change_pct": -3.0118
+      },
+      {
+        "symbol": "BNB",
+        "name": "BNB",
+        "price": 448.72,
+        "change_pct": -2.9863
       }
     ]
   },
   "insight": {
     "paragraphs_ko": [
-      "오늘 글로벌 주식시장은 광범위한 낙폭을 기록했습니다. S&P 500 ETF(SPY)와 나스닥100 ETF(QQQ)가 각각 0.85%, 1.06% 하락하며 기술주 중심의 약세가 두드러졌고, 엔비디아(-1.33%), 마이크로소프트(-1.05%) 등 대형 기술주들이 일제히 내려앉았습니다.",
-      "테슬라는 소수의 상승 종목 중 하나로 +0.63% 상승했으나, 이는 시장 전반의 낙폭 속에서도 상대적으로 강한 저항력을 보인 것으로 해석됩니다. 기술주 전반의 약세 속에서도 테슬라가 비교적 견딘 배경에는 전기차 수요 회복 기대나 에너지 사업 확대 등이 부분적으로 작용한 것으로 보입니다.",
-      "암호화폐 시장은 주식 약세와 연동하여 광범위한 낙폭을 기록했습니다. 비트코인(-3.31%), 이더리움(-3.31%), 체인링크(-5.61%), 카르다노(-4.26%) 등 주요 코인들이 일제히 하락했으며, 이는 위험자산 회피 심리 확산과 달러 강세 심화로 인한 것으로 해석됩니다. 반면 하이퍼리퀴드(+2.48%)와 같은 소형 코인들이 상대적 강세를 보인 것은 시장 내 자금의 선별적 재배치가 일어나고 있음을 시사하며, 이는 투자 조언이 아닙니다."
+      "오늘 미국 주식시장은 광범위한 낙폭을 기록했다. S&P 500 ETF(SPY)와 나스닥100 ETF(QQQ)가 각각 0.85%, 1.06% 하락했으며, 빅테크 종목들도 엔비디아(-1.33%), 마이크로소프트(-1.05%), 애플(-0.78%) 등이 동반 하락했다. 이는 연방준비제도(Fed)의 금리 인상 기대와 유가 상승에 따른 인플레이션 우려가 복합적으로 작용한 결과로 해석된다.",
+      "테슬라(+0.63%)는 소폭 상승세를 유지했으나, 전반적인 기술주 약세 속에서 상대적 강세를 보였다. 암호화폐 시장에서는 Figure Heloc(+2.75%)이 유일하게 눈에 띄는 상승을 기록했으며, 스테이블코인들(USDE, DAI, USDT)은 페그 유지 수준의 안정적 움직임을 보였다.",
+      "비트코인(-4.00%)과 이더리움(-2.71%)을 포함한 주요 암호화폐들이 광범위하게 하락했다. 도지코인(-4.75%), 모네로(-3.01%), BNB(-2.99%) 등도 동반 약세를 나타냈는데, 이는 달러 강세 지속과 Fed의 금리 인상 기대가 위험자산 회피 심리를 촉발한 영향으로 보인다. 특히 인플레이션 우려와 유가 급등이 맞물리면서 리스크온 자산 전반에 대한 투자자 심리가 위축된 것으로 판단되며, 본 분석은 투자 조언이 아닙니다."
     ],
     "movers": [
       {
-        "symbol": "TSLA",
-        "name": "테슬라",
-        "price": 389.99,
-        "change_pct": 0.6322,
+        "symbol": "SPY",
+        "name": "S&P 500 ETF",
+        "price": 723.41,
+        "change_pct": -0.8498,
         "type": "stock",
-        "reason_ko": "기술주 약세 속 상대적 강세"
+        "reason_ko": "Fed 금리 인상 기대와 유가 상승"
+      },
+      {
+        "symbol": "QQQ",
+        "name": "나스닥100 ETF",
+        "price": 662.52,
+        "change_pct": -1.0618,
+        "type": "stock",
+        "reason_ko": "기술주 광범위 낙폭"
       },
       {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "price": 49196,
-        "change_pct": -3.31033,
+        "price": 47225,
+        "change_pct": -4.00365,
         "type": "crypto",
-        "reason_ko": "위험자산 회피로 광폭 낙폭"
+        "reason_ko": "달러 강세와 위험자산 회피"
       },
       {
-        "symbol": "HYPE",
-        "name": "Hyperliquid",
-        "price": 69.94,
-        "change_pct": 2.47815,
+        "symbol": "FIGR_HELOC",
+        "name": "Figure Heloc",
+        "price": 1.068,
+        "change_pct": 2.74783,
         "type": "crypto",
-        "reason_ko": "소형 코인 선별적 강세"
+        "reason_ko": "스테이블코인 관련 긍정 심리"
       }
     ]
   },
-  "news": [],
+  "news": [
+    {
+      "headline": "Indian shares end the week little changed; oil, Fed dent risk appetite - Reuters",
+      "summary": "Indian shares end the week little changed; oil, Fed dent risk appetite  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRERGX1U2UE5qZkpJWW0yQVRLTU93STBCcm9tcy0xQy1uMGhEa0JwT01yUVpfTWk4UlBISHNFWm1SakNiTTVjWTAybkNwcTVISHlVVGNRU1NCQVJORzhUU2dNXzB0SnRUNzFOa1hrcDhoOGY5V0RlMjdoMUx1ZjMxX3pEUndaZFIzczVidFh2Q3JlTmdsYy1CVEZZeFh0WWtwTmtWcnkxeWVUUQ?oc=5",
+      "published_at": "2027-01-01T10:28:34.000Z",
+      "headline_ko": "인도 주식시장 주간 마감 거의 변화 없음, 유가와 Fed 심리 위축",
+      "summary_ko": "인도 주식시장이 주간을 거의 변화 없이 마감했으며, 유가 상승과 연방준비제도의 금리 인상 기대가 투자자들의 위험자산 선호도를 약화시켰다.",
+      "detail_ko": "인도 주식시장의 약한 마감은 글로벌 거시경제 환경의 불확실성을 반영하고 있다. 유가 상승은 인플레이션 압력을 높이는 요인으로 작용하며, 특히 에너지 수입국인 인도에는 경상수지 악화 우려로 이어질 수 있다. Fed의 금리 인상 기대는 신흥시장 자본 유출 리스크를 높이는 요인으로, 글로벌 투자자들의 위험자산 회피 심리를 촉발하고 있다.",
+      "impact_ko": "인도 주식시장의 약세 심화로 이어질 가능성이 있으며, 특히 인플레이션 민감 산업과 외환 차입 기업들이 추가 압박을 받을 수 있다. 인도 루피화의 약세 지속도 예상되며, 이는 수입 물가 상승을 통해 국내 인플레이션을 더욱 악화시킬 수 있다."
+    },
+    {
+      "headline": "Rupee starts 2027 on the defensive, slips on oil and dollar worries - Reuters",
+      "summary": "Rupee starts 2027 on the defensive, slips on oil and dollar worries  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVFlLbzBYa2V1a25GSjNMR21EeXdaVHRkMkFnQnRfYTdWd1Z4YmZlWGlFWUtLemF4QXNrTFg2dmh5U08wNHljejd4eUw4aGhHRjBlQTRTZW94SlFqRGR4WUFqT0FKRmI1Z3FRRm0tcENQVUg2VF9HQ3c1a1JGX1ZCMlNGa1ltQlI2aDh3QTFiZ3kwV3BuZUdrSUg3dlJiLTFnZHFjNVlzdVZ2VUdzaE13akQ3ek8?oc=5",
+      "published_at": "2027-01-01T10:05:23.000Z",
+      "headline_ko": "인도 루피화 2027년 출발 약세, 유가와 달러 강세 압박",
+      "summary_ko": "인도 루피화가 2027년 초 약세를 기록했으며, 유가 상승과 달러 강세가 주요 하락 요인으로 작용했다.",
+      "detail_ko": "루피화의 약세는 인도의 에너지 수입 의존도와 글로벌 달러 강세의 이중 압박을 받고 있음을 보여준다. 유가 상승은 인도의 에너지 수입 비용을 증가시켜 경상수지 적자를 악화시키는 요인이며, 동시에 Fed의 금리 인상 기대로 인한 달러 강세는 신흥시장 통화에 대한 하락 압력을 지속적으로 가하고 있다. 이러한 복합 요인들은 인도 중앙은행의 통화정책 운영을 더욱 어렵게 만들고 있다.",
+      "impact_ko": "루피화 약세 심화는 인도의 수입 물가를 상승시켜 인플레이션 압력을 높일 수 있으며, 이는 중앙은행의 금리 인상 필요성을 증대시킬 수 있다. 또한 외채 상환 부담 증가로 인한 기업 수익성 악화도 예상되며, 신흥시장 투자자들의 인도 자산 회피 심리를 강화할 가능성이 있다."
+    },
+    {
+      "headline": "Oil top gainer among commodities in 2026, precious metals take a beating - Reuters",
+      "summary": "Oil top gainer among commodities in 2026, precious metals take a beating  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaDNYbTN4T2VVNXAwOGlXdFZGVDY3Vnd3NlRjTGIydzN2QWN4Mkh5Yjc3OTVMT2QzOFN5SHc4OU1nUXdCLWNHSEY1WWY3Zm9teC1hSktqeURkekcyNENuUkxCVFhoMEVIZk5POVRGNHFwQjNqQ3RNdnQzbE5KM203TVltVHFjWTRMWEZmMzNFRWRwRTdzZmhxZHVEanNRODc4V1JPZXNNQmFkdDRrMjRCUVpUQ1piQ2duZUE?oc=5",
+      "published_at": "2026-12-31T20:21:17.000Z",
+      "headline_ko": "2026년 상품시장 최대 수익자는 유가, 귀금속은 약세",
+      "summary_ko": "2026년 한 해 동안 유가가 상품시장에서 최고의 수익률을 기록했으며, 귀금속은 상대적으로 약한 성과를 보였다.",
+      "detail_ko": "유가의 강세는 지정학적 긴장, 공급 제약, 그리고 글로벌 경제 회복에 대한 기대가 복합적으로 작용한 결과다. 반면 귀금속의 약세는 달러 강세와 실질금리 상승이 안전자산으로서의 매력을 감소시킨 영향으로 해석된다. 이는 2026년 투자자들이 인플레이션 헤지보다는 에너지 수급 불균형에 더 주목했음을 시사한다.",
+      "impact_ko": "유가의 지속적 강세는 에너지 수입국들의 인플레이션 압력을 높이고 경상수지 악화로 이어질 수 있다. 귀금속 약세는 인플레이션 헤지 수요 감소를 의미하며, 이는 투자자들이 향후 인플레이션을 제어 가능하다고 평가하고 있음을 반영할 수 있다. 상품 시장의 이러한 양극화는 산업별, 국가별 수익성 격차를 심화시킬 가능성이 있다."
+    },
+    {
+      "headline": "Oil surges 7% as Trump weighs resuming Iran strikes - Reuters",
+      "summary": "Oil surges 7% as Trump weighs resuming Iran strikes  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
+      "published_at": "2026-12-31T20:03:15.000Z",
+      "headline_ko": "유가 7% 급등, 트럼프의 이란 공습 재개 검토 배경",
+      "summary_ko": "유가가 7% 급등했으며, 트럼프 행정부가 이란에 대한 공습 재개를 검토하고 있는 지정학적 긴장이 주요 원인이다.",
+      "detail_ko": "이란에 대한 군사 행동 가능성은 중동 지역의 주요 석유 공급국에 대한 직접적 위협을 의미한다. 이는 글로벌 석유 공급 차질에 대한 우려를 촉발하며, 투자자들의 에너지 가격 상승 기대를 급속도로 높이는 요인으로 작용했다. 지정학적 리스크 프리미엄이 유가에 반영되면서 단기적 급등이 나타난 것으로 보인다.",
+      "impact_ko": "유가 급등은 글로벌 인플레이션 압력을 즉각적으로 높일 수 있으며, 특히 에너지 수입국들의 경제 성장률 하락으로 이어질 가능성이 있다. 중앙은행들의 금리 인상 필요성을 강화할 수 있으며, 이는 주식과 암호화폐 등 위험자산에 대한 추가 하락 압력으로 작용할 수 있다. 또한 항공사, 운송업 등 에너지 비용 민감 산업의 수익성 악화도 예상된다."
+    },
+    {
+      "headline": "Dollar posts best year in a decade - Reuters",
+      "summary": "Dollar posts best year in a decade  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xYkRGMk0zUFF1WFROX2QxZzVQeWRtSmtIMnoyRkRVU2FQWHBwVnU1MG5TMm0ybkdfM05aM3R4VlRienJzNWMwRnE1ZV9vbVJGVFMxZjdaWDM1LTJ0elI0VDJ3NVFQTU9zSDdNV2ctazNPeDBRbFBRRVJB?oc=5",
+      "published_at": "2026-12-31T19:52:41.000Z",
+      "headline_ko": "달러화 10년 만에 최고 연간 수익률 기록",
+      "summary_ko": "달러화가 2026년 한 해 동안 10년 만에 최고의 연간 수익률을 달성했다.",
+      "detail_ko": "달러 강세는 미국의 상대적으로 높은 금리, Fed의 금리 인상 기대, 그리고 글로벌 경제 불확실성 속 안전자산 선호 심리가 복합적으로 작용한 결과다. 특히 신흥시장 통화 대비 달러의 강세는 국제 자본 흐름이 미국으로 집중되고 있음을 의미한다. 이는 글로벌 금융 환경에서 미국의 상대적 위상 강화를 반영하고 있다.",
+      "impact_ko": "달러 강세 지속은 신흥시장 국가들의 외채 상환 부담을 증가시키고 자본 유출을 심화시킬 수 있다. 달러 표시 원자재 가격 상승으로 이어져 글로벌 인플레이션 압력을 높일 수 있으며, 미국 수출 경쟁력 약화로 인한 무역 불균형 심화도 예상된다. 또한 달러 강세는 금과 같은 달러 표시 자산의 상대적 매력을 감소시킬 수 있다."
+    },
+    {
+      "headline": "Traders expect three Fed rate hikes by June as inflation risks rise - Reuters",
+      "summary": "Traders expect three Fed rate hikes by June as inflation risks rise  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
+      "published_at": "2026-12-31T19:20:48.000Z",
+      "headline_ko": "트레이더들, 6월까지 Fed 금리 인상 3회 예상, 인플레이션 우려 증가",
+      "summary_ko": "시장 참여자들이 6월까지 연방준비제도의 금리 인상을 3회 예상하고 있으며, 이는 인플레이션 리스크 상승을 반영하고 있다.",
+      "detail_ko": "트레이더들의 금리 인상 기대 상향은 최근의 인플레이션 지표 악화와 유가 상승이 주요 배경이다. 이는 Fed가 물가 안정을 위해 더욱 공격적인 통화 긴축 기조를 취할 가능성을 시사한다. 시장의 이러한 평가는 인플레이션이 단순 일시적 현상이 아니라 구조적 문제로 인식되고 있음을 의미한다.",
+      "impact_ko": "금리 인상 기대 상향은 채권 수익률 상승과 주식 밸류에이션 압축으로 이어질 수 있으며, 특히 성장주와 기술주에 대한 하락 압력을 강화할 수 있다. 고금리 환경은 기업 차입 비용 증가와 소비자 구매력 약화로 인한 경제 성장 둔화를 초래할 수 있다. 또한 암호화폐 등 저금리 환경에서 선호되는 자산들의 추가 약세도 예상된다."
+    },
+    {
+      "headline": "Oil and copper jump as Trump imposes tariffs, US stocks pull back - Reuters",
+      "summary": "Oil and copper jump as Trump imposes tariffs, US stocks pull back  Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
+      "published_at": "2026-12-31T17:38:19.000Z",
+      "headline_ko": "트럼프의 관세 부과로 유가·구리 급등, 미국 주식은 후퇴",
+      "summary_ko": "트럼프 행정부의 관세 부과 조치로 유가와 구리 가격이 급등했으나, 미국 주식시장은 하락했다.",
+      "detail_ko": "관세 부과는 인플레이션 압력을 높이는 공급 측면의 충격으로 작용하며, 동시에 경제 성장 둔화 우려를 촉발한다. 유가와 구리 같은 원자재 가격 상승은 인플레이션 기대를 높이는 반면, 주식 시장의 하락은 경제 성장 둔화에 대한 우려를 반영하고 있다. 이는 '스태그플레이션' 우려가 시장에 확산되고 있음을 시사한다.",
+      "impact_ko": "관세로 인한 인플레이션 압력은 Fed의 금리 인상 필요성을 강화하여 주식 밸류에이션에 추가 압박을 가할 수 있다. 원자재 가격 상승은 제조업 기업들의 원가 부담을 증가시켜 수익성 악화로 이어질 수 있으며, 이는 기업 실적 부진으로 인한 주가 하락을 초래할 수 있다. 또한 글로벌 공급망 재편에 따른 불확실성 증대도 투자자 심리 악화 요인이 될 수 있다."
+    },
+    {
+      "headline": "Our top 10 things to watch in the stock market Thursday",
+      "summary": "Stocks are pointing to a lower open, while oil and copper prices are spiking.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/31/our-top-10-things-to-watch-in-the-stock-market-thursday.html",
+      "published_at": "2026-12-31T14:07:36.000Z",
+      "headline_ko": "목요일 주식시장 주목할 10대 이슈, 약세 전망 속 유가·구리 급등",
+      "summary_ko": "목요일 주식시장이 약세를 보일 것으로 예상되는 가운데, 유가와 구리 가격이 급등하고 있다.",
+      "detail_ko": "주식시장의 약세 전망은 앞서 언급된 금리 인상 기대, 인플레이션 우려, 그리고 관세 부과로 인한 경제 성장 둔화 우려가 복합적으로 작용한 결과다. 반면 유가와 구리의 급등은 지정학적 긴장과 공급 제약에 대한 시장의 우려를 반영하고 있다. 이는 투자자들이 인플레이션 헤지 자산으로서 원자재에 주목하고 있음을 의미한다.",
+      "impact_ko": "주식시장의 약세 심화는 투자자들의 위험자산 회피 심리를 강화하여 암호화폐 등 고위험 자산의 추가 하락으로 이어질 수 있다. 원자재 가격 급등은 에너지 및 원자재 관련 기업들의 수익성 개선으로 이어질 수 있으나, 이것이 전체 시장의 약세를 상쇄하기에는 부족할 가능성이 높다. 또한 원자재 가격 상승은 인플레이션 우려를 심화시켜 금리 인상 기대를 더욱 높일 수 있다."
+    }
+  ],
   "calendar": [
     {
       "date": "2027-01-26",
